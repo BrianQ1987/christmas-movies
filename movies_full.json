@@ -19427,7 +19427,7 @@
     "imdb_score": "7.1/10",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Bill Speers", "Toby Shelton", "Jun Falkenstein", "Alex Mann", "Bradley Raymond", "Toby Shelton"],
+    "director": ["Bill Speers", "Toby Shelton", "Bradley Raymond", "Jun Falkenstein", "Alex Mann", "Toby Shelton"],
     "cast": {
       "Kelsey Grammer": {
         "id": 7090,
@@ -32027,7 +32027,7 @@
     "added": 2020,
     "poster_path": "https://image.tmdb.org/t/p/original/A5kBQsHKbIptxJyELEpHQJROCRj.jpg",
     "title": "White Christmas",
-    "released": "1954-10-14",
+    "released": "1954-11-15",
     "duration": 120,
     "imdb_id": "tt0047673",
     "vote_average": "7.2",
