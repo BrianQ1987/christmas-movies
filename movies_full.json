@@ -1503,8 +1503,8 @@
     "genres": "Comedy",
     "imdb_score": "6.6/10",
     "meta_score": "59/100",
-    "platforms": "Plex",
-    "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
+    "platforms": ["Netflix", "Plex"],
+    "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Malcolm D. Lee",
     "cast": {
       "Terrence Howard": {
@@ -1570,7 +1570,7 @@
       "Millie Davis": {
         "id": 1274210,
         "character": "Hope",
-        "profile_path": "https://image.tmdb.org/t/p/original/bsGbF60FABFvieeYWtbnaxSQOwh.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/kjQiuMLLrpheJl3LRIp045Pd0bx.jpg"
       },
       "Shailene Garnett": {
         "id": 1208345,
@@ -2067,7 +2067,7 @@
     "plex": true,
     "watched": 2022,
     "added": 2022,
-    "poster_path": "https://image.tmdb.org/t/p/original/ra6flIBpcOHlVlfH1i3ow1U2LZv.jpg",
+    "poster_path": "https://image.tmdb.org/t/p/original/de7ca1V0CLkWnCySrZWgnwT2EiV.jpg",
     "title": "Black Christmas",
     "released": "2006-12-15",
     "duration": 92,
@@ -2083,42 +2083,42 @@
     "cast": {
       "Katie Cassidy": {
         "id": 55775,
-        "character": "Kelli Presley",
+        "character": "Kelli",
         "profile_path": "https://image.tmdb.org/t/p/original/v7cs7RFcfoiL8W1YRkZK5lBc57H.jpg"
       },
       "Michelle Trachtenberg": {
         "id": 49961,
-        "character": "Melissa Kitt",
-        "profile_path": "https://image.tmdb.org/t/p/original/8eb8ts6E7gM5SgEFn8VcXfGc39r.jpg"
+        "character": "Melissa",
+        "profile_path": "https://image.tmdb.org/t/p/original/5jrc309hMc5QPaXyS2sT1Bjcf3Q.jpg"
       },
       "Mary Elizabeth Winstead": {
         "id": 17628,
-        "character": "Heather Fitzgerald",
+        "character": "Heather",
         "profile_path": "https://image.tmdb.org/t/p/original/vQn6IGsClpyhV6KTba9EDqSK7e2.jpg"
-      },
-      "Lacey Chabert": {
-        "id": 22082,
-        "character": "Dana Mathis",
-        "profile_path": "https://image.tmdb.org/t/p/original/1q9Xe7QVi5oayhPMEiRPgd6FFKG.jpg"
       },
       "Oliver Hudson": {
         "id": 62692,
-        "character": "Kyle Autry",
+        "character": "Kyle",
         "profile_path": "https://image.tmdb.org/t/p/original/kvRmZBKs7xMZwsTu37adKPF8PKG.jpg"
+      },
+      "Lacey Chabert": {
+        "id": 22082,
+        "character": "Dana",
+        "profile_path": "https://image.tmdb.org/t/p/original/1q9Xe7QVi5oayhPMEiRPgd6FFKG.jpg"
       },
       "Kristen Cloke": {
         "id": 58392,
-        "character": "Leigh Colvin",
+        "character": "Leigh",
         "profile_path": "https://image.tmdb.org/t/p/original/9MTNs9kMX6OTR6SJwMkwG3EVTsN.jpg"
       },
       "Andrea Martin": {
         "id": 8263,
-        "character": "Barbara 'Ms. Mac' MacHenry",
+        "character": "Ms. Mac",
         "profile_path": "https://image.tmdb.org/t/p/original/lOP6nvTOvqpdHtEMfLCvNqUaRnp.jpg"
       },
       "Yan-Kay Crystal Lowe": {
         "id": 58393,
-        "character": "Lauren Hannon",
+        "character": "Lauren",
         "profile_path": "https://image.tmdb.org/t/p/original/bwkCmSXnXfh8ZYlfSeMQxilTGl5.jpg"
       },
       "Karin Konoval": {
@@ -2126,40 +2126,40 @@
         "character": "Billy's Mother",
         "profile_path": "https://image.tmdb.org/t/p/original/5e8YyNQjWre2UbExYBlJ7zva934.jpg"
       },
+      "Dean Friss": {
+        "id": 2052725,
+        "character": "Agnes (16 & 22 Years)",
+        "profile_path": "https://image.tmdb.org/t/p/original/de7ca1V0CLkWnCySrZWgnwT2EiV.jpg"
+      },
       "Robert Mann": {
         "id": 58397,
-        "character": "Billy Lenz - 20 & 35 Years",
+        "character": "Billy (20 & 35 Years)",
         "profile_path": "https://image.tmdb.org/t/p/original/yCvvDwpanGFi0Gi7XvFhH9zaTwR.jpg"
-      },
-      "Dean Friss": {
-        "id": 58396,
-        "character": "Agnes - 16 & 22 Years",
-        "profile_path": "https://image.tmdb.org/t/p/original/ra6flIBpcOHlVlfH1i3ow1U2LZv.jpg"
       },
       "Jessica Harmon": {
         "id": 58398,
-        "character": "Megan Helms",
+        "character": "Megan",
         "profile_path": "https://image.tmdb.org/t/p/original/wMHwn4zy2Esd5p4u2uDhGR5PSLy.jpg"
       },
       "Leela Savasta": {
         "id": 58399,
-        "character": "Clair Crosby",
+        "character": "Clair",
         "profile_path": "https://image.tmdb.org/t/p/original/fy8IIIOXCcZ75rYt6M3MapuPFSm.jpg"
+      },
+      "Kathleen Kole": {
+        "id": 58400,
+        "character": "Eve",
+        "profile_path": "https://image.tmdb.org/t/p/original/mKDk9yjoWzIoqc3gpNSBkhHhgFe.jpg"
       },
       "Cainan Wiebe": {
         "id": 58402,
-        "character": "Billy Lenz - 5 & 12 Years",
+        "character": "Billy (5 & 12 Years)",
         "profile_path": "https://image.tmdb.org/t/p/original/g40CsPXEusYqrA2dqfeM6LaZNSX.jpg"
       },
       "Christina Crivici": {
         "id": 2791021,
-        "character": "Agnes - 8 Years",
+        "character": "Agnes (8 Years)",
         "profile_path": "https://image.tmdb.org/t/p/original/uzGGDuwbzkYmcKpJ2igBOj9vN4T.jpg"
-      },
-      "Kathleen Kole": {
-        "id": 58400,
-        "character": "Eve Agnew",
-        "profile_path": "https://image.tmdb.org/t/p/original/mKDk9yjoWzIoqc3gpNSBkhHhgFe.jpg"
       },
       "Howard Siegel": {
         "id": 1366577,
@@ -2168,8 +2168,8 @@
       },
       "Peter Wilds": {
         "id": 1804861,
-        "character": "Frank Lenz",
-        "profile_path": "https://image.tmdb.org/t/p/original/ra6flIBpcOHlVlfH1i3ow1U2LZv.jpg"
+        "character": "Billy's Father",
+        "profile_path": "https://image.tmdb.org/t/p/original/de7ca1V0CLkWnCySrZWgnwT2EiV.jpg"
       },
       "Ron Selmour": {
         "id": 10874,
@@ -2188,7 +2188,7 @@
       },
       "Christian Sloan": {
         "id": 1508117,
-        "character": "Richard Steinmetz",
+        "character": "Patient",
         "profile_path": "https://image.tmdb.org/t/p/original/zNl5Voq9KGy2sDOlkIiFHiJfLlB.jpg"
       },
       "Alycia Purrott": {
@@ -2229,7 +2229,7 @@
       "Derek McIver": {
         "id": 1621622,
         "character": "Orderly",
-        "profile_path": "https://image.tmdb.org/t/p/original/ra6flIBpcOHlVlfH1i3ow1U2LZv.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/de7ca1V0CLkWnCySrZWgnwT2EiV.jpg"
       },
       "Evan Adams": {
         "id": 203677,
@@ -2258,8 +2258,8 @@
       },
       "Wendy Buss": {
         "id": 1961473,
-        "character": "Security (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/original/ra6flIBpcOHlVlfH1i3ow1U2LZv.jpg"
+        "character": "Security Guard (uncredited)",
+        "profile_path": "https://image.tmdb.org/t/p/original/de7ca1V0CLkWnCySrZWgnwT2EiV.jpg"
       }
     }
   },
@@ -4757,7 +4757,7 @@
       "Alan Arkin": {
         "id": 1903,
         "character": "Bucky Newport",
-        "profile_path": "https://image.tmdb.org/t/p/original/AoMhBzvWMy8bAz14KdbQ30SF0RZ.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/p4UB1MjbsdHEZCKCiEcvppHTTvd.jpg"
       },
       "Steve Martin": {
         "id": 67773,
@@ -7975,7 +7975,7 @@
       "Elizabeth Banks": {
         "id": 9281,
         "character": "Charlene",
-        "profile_path": "https://image.tmdb.org/t/p/original/hQ7IwCQjlpsBPSpnnjjhH3rjwSJ.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/wMDFt9PUdxJWBzTwixiBfNpeN89.jpg"
       },
       "Jeremy Swift": {
         "id": 3555,
@@ -19427,7 +19427,7 @@
     "imdb_score": "7.1/10",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Bill Speers", "Toby Shelton", "Bradley Raymond", "Jun Falkenstein", "Alex Mann", "Toby Shelton"],
+    "director": ["Alex Mann", "Toby Shelton", "Jun Falkenstein", "Bradley Raymond", "Bill Speers", "Toby Shelton"],
     "cast": {
       "Kelsey Grammer": {
         "id": 7090,
@@ -20226,8 +20226,8 @@
     "overview": "Six-year-old Susan Walker has doubts about childhood's most enduring miracle—Santa Claus. Her mother told her the secret about Santa a long time ago, but, after meeting a special department store Santa who's convinced he's the real thing, Susan is given the most precious gift of all—something to believe in.",
     "genres": ["Fantasy", "Drama", "Family"],
     "imdb_score": "6.7/10",
-    "platforms": ["Amazon Prime Video", "Disney Plus", "Plex"],
-    "logo_paths": ["/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "/5eZ872CghnHFLB1j8grszbrx0dx.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
+    "platforms": ["Amazon Prime Video", "Disney Plus", "Channel 4", "Plex"],
+    "logo_paths": ["/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "/5eZ872CghnHFLB1j8grszbrx0dx.png", "/kMT8p43W3BsXBe9mqCIPDNepser.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Les Mayfield",
     "cast": {
       "Richard Attenborough": {
@@ -24797,7 +24797,7 @@
       "Josh Hutcherson": {
         "id": 27972,
         "character": "Hero Boy (motion capture)",
-        "profile_path": "https://image.tmdb.org/t/p/original/f0eosZ1Fx0VBUyspq8K2f8sUSBn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/1ijWdbOzVHg1e0gulVBhfwSKDhZ.jpg"
       },
       "Daryl Sabara": {
         "id": 57675,
@@ -27169,7 +27169,7 @@
       "Alan Arkin": {
         "id": 1903,
         "character": "Bud Newman",
-        "profile_path": "https://image.tmdb.org/t/p/original/AoMhBzvWMy8bAz14KdbQ30SF0RZ.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/p4UB1MjbsdHEZCKCiEcvppHTTvd.jpg"
       },
       "Martin Short": {
         "id": 519,
@@ -28709,7 +28709,7 @@
       "Lily-Rose Depp": {
         "id": 1459885,
         "character": "Sophie",
-        "profile_path": "https://image.tmdb.org/t/p/original/pBv5Gz31kXaqNJFJEpihepzFncE.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/fulxfCO2UjDTVX3lhy4mup4wXqM.jpg"
       },
       "Lucy Punch": {
         "id": 66446,
@@ -30080,7 +30080,7 @@
       "James Ransone": {
         "id": 5296,
         "character": "Chester",
-        "profile_path": "https://image.tmdb.org/t/p/original/n1O0RnxKPfxvVJUh13Gr0pPGlvd.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/lFW3xZSQ2eWEbcqZbH7sCMTTQ51.jpg"
       },
       "Luiza Nersisyan": {
         "id": 1611671,
@@ -32201,18 +32201,8 @@
       },
       "Joan Bayley": {
         "id": 3842840,
-        "character": "Dancer",
+        "character": "Dancer (uncredited)",
         "profile_path": "https://image.tmdb.org/t/p/original/A5kBQsHKbIptxJyELEpHQJROCRj.jpg"
-      },
-      "Trudy Erwin": {
-        "id": 2015873,
-        "character": "Judy Haynes (Singing) (Uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/original/dMCqWJKXKvqF40wWiZ2jzJ9yyVS.jpg"
-      },
-      "Gloria Wood": {
-        "id": 937785,
-        "character": "Judy Haynes (Singing) (Uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/original/fNNN3Wpgo7dYNzPYXGpiHjOpm6T.jpg"
       }
     }
   },
@@ -32232,7 +32222,7 @@
     "imdb_score": "7.7/10",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
-    "director": ["Arthur Rankin Jr.", "Jules Bass"],
+    "director": ["Jules Bass", "Arthur Rankin Jr."],
     "cast": {
       "Shirley Booth": {
         "id": 113284,
