@@ -3955,7 +3955,7 @@
       "Paula Malcomson": {
         "id": 47533,
         "character": "Paula",
-        "profile_path": "https://image.tmdb.org/t/p/original/6KYxcoU4QvCmyXJ8OZ6rAMoXTR8.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/khHIFNOhMUBICBgimAIHvADqCcp.jpg"
       },
       "Terry Bamber": {
         "id": 1466183,
@@ -5864,8 +5864,8 @@
     "genres": ["Action", "Thriller"],
     "imdb_score": "8.2/10",
     "meta_score": "72/100",
-    "platforms": "Disney Plus",
-    "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+    "platforms": ["Disney Plus", "Channel 4"],
+    "logo_paths": ["/5eZ872CghnHFLB1j8grszbrx0dx.png", "/kMT8p43W3BsXBe9mqCIPDNepser.png"],
     "director": "John McTiernan",
     "cast": {
       "Bruce Willis": {
@@ -9805,8 +9805,8 @@
     "genres": ["Romance", "Comedy"],
     "imdb_score": "6.6/10",
     "meta_score": "69/100",
-    "platforms": "Plex",
-    "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
+    "platforms": ["Channel 4", "Plex"],
+    "logo_paths": ["/kMT8p43W3BsXBe9mqCIPDNepser.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Clea DuVall",
     "cast": {
       "Kristen Stewart": {
@@ -10330,8 +10330,8 @@
     "genres": ["Drama", "Comedy"],
     "imdb_score": "7.9/10",
     "meta_score": "82/100",
-    "platforms": "Plex",
-    "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
+    "platforms": ["Channel 4", "Plex"],
+    "logo_paths": ["/kMT8p43W3BsXBe9mqCIPDNepser.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Alexander Payne",
     "cast": {
       "Paul Giamatti": {
@@ -12870,8 +12870,8 @@
     "genres": ["Family", "Comedy", "Fantasy"],
     "imdb_score": "6.4/10",
     "meta_score": "46/100",
-    "platforms": ["Netflix", "Amazon Prime Video", "Disney Plus", "Plex"],
-    "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "/5eZ872CghnHFLB1j8grszbrx0dx.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
+    "platforms": ["Netflix", "Amazon Prime Video", "Disney Plus", "Channel 4", "Plex"],
+    "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "/5eZ872CghnHFLB1j8grszbrx0dx.png", "/kMT8p43W3BsXBe9mqCIPDNepser.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Ron Howard",
     "cast": {
       "Jim Carrey": {
@@ -19427,7 +19427,7 @@
     "imdb_score": "7.1/10",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Bill Speers", "Toby Shelton", "Jun Falkenstein", "Alex Mann", "Bradley Raymond", "Toby Shelton"],
+    "director": ["Alex Mann", "Toby Shelton", "Jun Falkenstein", "Bradley Raymond", "Bill Speers", "Toby Shelton"],
     "cast": {
       "Kelsey Grammer": {
         "id": 7090,
@@ -20804,10 +20804,10 @@
     "poster_path": "https://image.tmdb.org/t/p/original/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
     "title": "The Muppet Christmas Carol",
     "released": "1992-12-11",
-    "duration": 86,
+    "duration": 89,
     "imdb_id": "tt0104940",
     "vote_average": "7.5",
-    "overview": "A retelling of the classic Dickens tale of Ebenezer Scrooge, miser extraordinaire. He is held accountable for his dastardly ways during nighttime visitations by the Ghosts of Christmas Past, Present and Future.",
+    "overview": "'Tis the season for love, laughter, and one of the most cherished stories of all time! Join Kermit the Frog, Miss Piggy, and all the hilarious Muppets in this merry, magical version of Charles Dickens' classic tale of Ebenezer Scrooge, miser extraordinaire. One fateful Christmas Eve, Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, these Spirits open Scrooge's eyes --- and his heart --- to the true meaning of Christmas.",
     "genres": ["Music", "Comedy", "Family", "Fantasy", "Drama"],
     "imdb_score": "7.8/10",
     "meta_score": "64/100",
@@ -20818,7 +20818,7 @@
       "Michael Caine": {
         "id": 3895,
         "character": "Ebenezer Scrooge",
-        "profile_path": "https://image.tmdb.org/t/p/original/mhUhjRAoy8CNfThGn68ZMqVakbn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/fx6vcV7iTo2SNywQRPfh6v62wRR.jpg"
       },
       "Dave Goelz": {
         "id": 64181,
@@ -27088,7 +27088,7 @@
       "Valerie Tian": {
         "id": 82791,
         "character": "Elf (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/original/2EAMkz0z1pbr9weOY1Y7buy2AxV.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/ebgWjIvYjFRlWD8OR4zzKy4HbtZ.jpg"
       },
       "Anysha Berthot": {
         "id": 1414751,
@@ -28820,7 +28820,7 @@
       "Catalina Sandino Moreno": {
         "id": 5887,
         "character": "Saya",
-        "profile_path": "https://image.tmdb.org/t/p/original/m8lyfGSogiJn5z5i442WeovGSDU.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/ngXdX7EnGFC4dsPdQmDdfUxXDm6.jpg"
       },
       "Valeria Santaella": {
         "id": 3670024,
