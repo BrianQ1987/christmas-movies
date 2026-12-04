@@ -4772,7 +4772,7 @@
       "Marisa Tomei": {
         "id": 3141,
         "character": "Emma Newport",
-        "profile_path": "https://image.tmdb.org/t/p/original/5NCCKQooVCQD36R6JL3a1hOeBVn.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/fj6t3XEXFTfA3mxicQAK3uZDdow.jpg"
       },
       "Jake Lacy": {
         "id": 496470,
@@ -4926,8 +4926,6 @@
     "genres": ["Comedy", "Family"],
     "imdb_score": "5.6/10",
     "meta_score": "22/100",
-    "platforms": "Channel 4",
-    "logo_paths": "/kMT8p43W3BsXBe9mqCIPDNepser.png",
     "director": "Joe Roth",
     "cast": {
       "Tim Allen": {
@@ -6553,7 +6551,7 @@
     "imdb_id": "tt0075988",
     "vote_average": "6.9",
     "overview": "A poor otter family risks everything for the chance to win the cash prize of a talent contest for Christmas.",
-    "genres": ["Family", "Comedy", "Music", "TV Movie"],
+    "genres": ["Family", "Comedy", "Music", "TV Movie", "Drama"],
     "imdb_score": "8.2/10",
     "platforms": ["Amazon Prime Video", "Plex"],
     "logo_paths": ["/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
@@ -6718,7 +6716,7 @@
       "Sila Agavale": {
         "id": 277634,
         "character": "Howard",
-        "profile_path": "https://image.tmdb.org/t/p/original/yGmr4BKKyMMJo10KOAnmXwZSZgm.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/cHIXcUmjzotqoAo7AjhfRIxStA5.jpg"
       },
       "McKenzie Steele Foster": {
         "id": 3808103,
@@ -6809,7 +6807,7 @@
       "Rachel McAdams": {
         "id": 53714,
         "character": "Amy Stone",
-        "profile_path": "https://image.tmdb.org/t/p/original/2DPh6KoNg0p57vvGc6N468zr3ct.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/2zyOjda95OfAAsJvuwTV0UaznPZ.jpg"
       },
       "Craig T. Nelson": {
         "id": 8977,
@@ -8829,7 +8827,7 @@
       "Christina Milian": {
         "id": 37936,
         "character": "Kalia",
-        "profile_path": "https://image.tmdb.org/t/p/original/9aBvgyiWKk90pbCFMR1JBgwcriu.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/sdqxXFK7RHFhXAMUemBHy9vxh4N.jpg"
       },
       "Rachelle Wood": {
         "id": 207574,
@@ -10787,8 +10785,8 @@
     "genres": ["Comedy", "Romance"],
     "imdb_score": "7.0/10",
     "meta_score": "52/100",
-    "platforms": "Amazon Prime Video",
-    "logo_paths": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+    "platforms": ["Netflix", "Amazon Prime Video"],
+    "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"],
     "director": "Nancy Meyers",
     "cast": {
       "Cameron Diaz": {
@@ -12289,6 +12287,16 @@
         "id": 7908,
         "character": "Man Putting Money into Donation Bucket (uncredited)",
         "profile_path": "https://image.tmdb.org/t/p/original/mb2JbT8s6LIgaxj6QTph0NW1pmI.jpg"
+      },
+      "James Stewart": {
+        "id": 854,
+        "character": "George Bailey (archive footage) (uncredited)",
+        "profile_path": "https://image.tmdb.org/t/p/original/3CU3yG3rCTlG3SwxI9iUOzfHtfX.jpg"
+      },
+      "Donna Reed": {
+        "id": 17752,
+        "character": "Mary hatch (archive footage) (uncredited)",
+        "profile_path": "https://image.tmdb.org/t/p/original/gO2sb3qfGWn9beecguFErp0tlv9.jpg"
       }
     }
   },
@@ -17580,7 +17588,7 @@
       "Saoirse Ronan": {
         "id": 36592,
         "character": "Jo March",
-        "profile_path": "https://image.tmdb.org/t/p/original/9buDPdqKN9vbnQLLkHEinDtMrCG.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/4plcgNpHArZUTiYqgpQdGw4PZdT.jpg"
       },
       "Emma Watson": {
         "id": 10990,
@@ -17620,7 +17628,7 @@
       "James Norton": {
         "id": 1205278,
         "character": "John Brooke",
-        "profile_path": "https://image.tmdb.org/t/p/original/9aoZjSVw6jTvV4ioi7KdH1wfgC2.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/nOaet6NfoZGOtTRODlZLuaIM6kU.jpg"
       },
       "Louis Garrel": {
         "id": 16269,
@@ -19048,7 +19056,7 @@
       "Christina Milian": {
         "id": 37936,
         "character": "Layla",
-        "profile_path": "https://image.tmdb.org/t/p/original/9aBvgyiWKk90pbCFMR1JBgwcriu.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/sdqxXFK7RHFhXAMUemBHy9vxh4N.jpg"
       },
       "Devale Ellis": {
         "id": 1996085,
@@ -20818,7 +20826,7 @@
       "Michael Caine": {
         "id": 3895,
         "character": "Ebenezer Scrooge",
-        "profile_path": "https://image.tmdb.org/t/p/original/fx6vcV7iTo2SNywQRPfh6v62wRR.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/bVZRMlpjTAO2pJK6v90buFgVbSW.jpg"
       },
       "Dave Goelz": {
         "id": 64181,
@@ -24797,7 +24805,7 @@
       "Josh Hutcherson": {
         "id": 27972,
         "character": "Hero Boy (motion capture)",
-        "profile_path": "https://image.tmdb.org/t/p/original/1ijWdbOzVHg1e0gulVBhfwSKDhZ.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/uSwSFPpVTmTc4GHq1nPGHYJ8axD.jpg"
       },
       "Daryl Sabara": {
         "id": 57675,
@@ -31861,7 +31869,7 @@
       "Sandra Bullock": {
         "id": 18277,
         "character": "Lucy Eleanor Moderatz",
-        "profile_path": "https://image.tmdb.org/t/p/original/4rfjISL3Flx16jfiusXoHbpt87X.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/kBzlRpZoINxm8LornlnPsKvBcHt.jpg"
       },
       "Bill Pullman": {
         "id": 8984,
