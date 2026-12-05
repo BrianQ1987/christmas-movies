@@ -4767,7 +4767,7 @@
       "Olivia Wilde": {
         "id": 59315,
         "character": "Eleanor Cooper",
-        "profile_path": "https://image.tmdb.org/t/p/original/3C7ogDK7ZrpQezMxG8ILO2ILY9a.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/jYopRE6nhYGqpb64fVUKrbJVMy1.jpg"
       },
       "Marisa Tomei": {
         "id": 3141,
@@ -7286,7 +7286,7 @@
     "released": "1982-12-17",
     "duration": 188,
     "imdb_id": "tt0083922",
-    "vote_average": "7.8",
+    "vote_average": "7.7",
     "overview": "As children in the loving Ekdahl family, Fanny and Alexander enjoy a happy life with their parents, who run a theater company. After their father dies unexpectedly, however, the siblings end up in a joyless home when their mother, Emilie, marries a stern bishop. The bleak situation gradually grows worse as the bishop becomes more controlling, but dedicated relatives make a valiant attempt to aid Emilie, Fanny and Alexander.",
     "genres": ["Fantasy", "Drama", "Mystery"],
     "imdb_score": "8.1/10",
@@ -9634,7 +9634,7 @@
       "Karen Gillan": {
         "id": 543261,
         "character": "Nebula",
-        "profile_path": "https://image.tmdb.org/t/p/original/rWx8u4F4aYIqmjJDeMK78ysPsu0.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/qYx8CflXVq48nGKX1IJsDrAj0sT.jpg"
       },
       "Pom Klementieff": {
         "id": 139820,
@@ -10785,8 +10785,8 @@
     "genres": ["Comedy", "Romance"],
     "imdb_score": "7.0/10",
     "meta_score": "52/100",
-    "platforms": ["Netflix", "Amazon Prime Video"],
-    "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"],
+    "platforms": ["BBC iPlayer", "Netflix", "Amazon Prime Video"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/rK1KljqmbvO9HQa1PBFLILWah72.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"],
     "director": "Nancy Meyers",
     "cast": {
       "Cameron Diaz": {
@@ -19435,7 +19435,7 @@
     "imdb_score": "7.1/10",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Alex Mann", "Toby Shelton", "Jun Falkenstein", "Bradley Raymond", "Bill Speers", "Toby Shelton"],
+    "director": ["Bill Speers", "Toby Shelton", "Jun Falkenstein", "Alex Mann", "Bradley Raymond", "Toby Shelton"],
     "cast": {
       "Kelsey Grammer": {
         "id": 7090,
@@ -19895,7 +19895,7 @@
     "plex": true,
     "watched": 2020,
     "added": 2020,
-    "poster_path": "https://image.tmdb.org/t/p/original/csvpHmWBtpTvsPVvrqLDQJcX8hQ.jpg",
+    "poster_path": "https://image.tmdb.org/t/p/original/sxJ6LuJp1lCtwst9oBUcqxAhrvN.jpg",
     "title": "The Miracle on 34th Street",
     "released": "1955-12-14",
     "duration": 46,
@@ -19976,7 +19976,7 @@
       "Paul Smith": {
         "id": 2645109,
         "character": "Store Clerk",
-        "profile_path": "https://image.tmdb.org/t/p/original/csvpHmWBtpTvsPVvrqLDQJcX8hQ.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/sxJ6LuJp1lCtwst9oBUcqxAhrvN.jpg"
       },
       "Herbert Heyes": {
         "id": 82836,
@@ -19986,12 +19986,12 @@
       "Louis Towers": {
         "id": 1834870,
         "character": "Peter",
-        "profile_path": "https://image.tmdb.org/t/p/original/csvpHmWBtpTvsPVvrqLDQJcX8hQ.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/sxJ6LuJp1lCtwst9oBUcqxAhrvN.jpg"
       },
       "Earl Robie": {
         "id": 1326200,
         "character": "Tommy Mara Jr.",
-        "profile_path": "https://image.tmdb.org/t/p/original/csvpHmWBtpTvsPVvrqLDQJcX8hQ.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/sxJ6LuJp1lCtwst9oBUcqxAhrvN.jpg"
       }
     }
   },
@@ -25083,8 +25083,8 @@
     "overview": "Good-natured Reverend Henry Biggs finds that his marriage to choir mistress Julia is flagging, due to his constant absence caring for the deprived neighborhood they live in. On top of all this, his church is coming under threat from property developer Joe Hamilton. In desperation, Biggs prays to God for help – which arrives in the form of an angel named Dudley.",
     "genres": ["Family", "Fantasy", "Drama", "Comedy", "Romance"],
     "imdb_score": "5.8/10",
-    "platforms": "Disney Plus",
-    "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+    "platforms": ["BBC iPlayer", "Disney Plus"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/5eZ872CghnHFLB1j8grszbrx0dx.png"],
     "director": "Penny Marshall",
     "cast": {
       "Denzel Washington": {
@@ -32230,7 +32230,7 @@
     "imdb_score": "7.7/10",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
-    "director": ["Arthur Rankin Jr.", "Jules Bass"],
+    "director": ["Jules Bass", "Arthur Rankin Jr."],
     "cast": {
       "Shirley Booth": {
         "id": 113284,
