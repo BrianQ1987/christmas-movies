@@ -3102,6 +3102,7 @@
     "overview": "A young femme fatale realizes that the man she married is an incorrigible wastrel.",
     "genres": ["Crime", "Drama"],
     "imdb_score": "6.5/10",
+    "rt_score": "75%",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
     "director": "Robert Siodmak",
@@ -5313,8 +5314,8 @@
     "overview": "To save his daughter's Christmas, Andrew goes on a road trip with Dev, his neighbour from hell, to buy an elusive Sparklehoof the Unicorn Princess.",
     "genres": ["Comedy", "TV Movie"],
     "imdb_score": "6.8/10",
-    "platforms": "Netflix",
-    "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+    "platforms": ["Netflix", "Amazon Prime Video"],
+    "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"],
     "director": "Ben Palmer",
     "cast": {
       "Asim Chaudhry": {
@@ -5403,6 +5404,7 @@
     "overview": "Radio host Alan 'Dickie' Bird witnesses how an icecream van is attacked and destroyed by angry competitors. This leads him into the struggle between two Italian families over the icecream market of Glasgow.",
     "genres": "Comedy",
     "imdb_score": "6.6/10",
+    "rt_score": "100%",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
     "director": "Bill Forsyth",
@@ -7669,7 +7671,7 @@
       "Colleen Camp": {
         "id": 13023,
         "character": "Aunt Donna",
-        "profile_path": "https://image.tmdb.org/t/p/original/t1IbM9x1vJOzg02tQr68x9F4gI3.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/dGFq8Svh1oBRW9oRLbWfq6x9WAW.jpg"
       },
       "Jack Donner": {
         "id": 16052,
@@ -7684,7 +7686,7 @@
       "Skyler Gisondo": {
         "id": 61263,
         "character": "Connor McVie",
-        "profile_path": "https://image.tmdb.org/t/p/original/qsj3TrHFfkDGSEKHfxfMpBWAe7N.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/vyalCuJUUP7Ht1vMWZQzhOrscXV.jpg"
       },
       "Steve Wiebe": {
         "id": 76112,
@@ -11980,7 +11982,7 @@
       },
       "Tim Curry": {
         "id": 13472,
-        "character": "Concierge",
+        "character": "Mr. Hector",
         "profile_path": "https://image.tmdb.org/t/p/original/8ZsGg3N3OZgxshqLOtA2kl5ckOP.jpg"
       },
       "Devin Ratray": {
@@ -12020,7 +12022,7 @@
       },
       "Dana Ivey": {
         "id": 13314,
-        "character": "Desk Clerk",
+        "character": "Hester Stone",
         "profile_path": "https://image.tmdb.org/t/p/original/oQEeRwEb9w4TuSVp334OP9z6Ljm.jpg"
       },
       "Eddie Bracken": {
@@ -14836,8 +14838,8 @@
     "imdb_score": "5.8/10",
     "rt_score": "20%",
     "meta_score": "34/100",
-    "platforms": ["Amazon Prime Video", "Disney Plus"],
-    "logo_paths": ["/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "/5eZ872CghnHFLB1j8grszbrx0dx.png"],
+    "platforms": ["Amazon Prime Video", "Disney Plus", "Channel 4"],
+    "logo_paths": ["/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "/5eZ872CghnHFLB1j8grszbrx0dx.png", "/kMT8p43W3BsXBe9mqCIPDNepser.png"],
     "director": "Brian Levant",
     "cast": {
       "Arnold Schwarzenegger": {
@@ -19505,7 +19507,7 @@
     "rt_score": "50%",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Alex Mann", "Toby Shelton", "Jun Falkenstein", "Bradley Raymond", "Bill Speers", "Toby Shelton"],
+    "director": ["Bill Speers", "Toby Shelton", "Jun Falkenstein", "Alex Mann", "Bradley Raymond", "Toby Shelton"],
     "cast": {
       "Kelsey Grammer": {
         "id": 7090,
@@ -20900,7 +20902,7 @@
       "Michael Caine": {
         "id": 3895,
         "character": "Ebenezer Scrooge",
-        "profile_path": "https://image.tmdb.org/t/p/original/bVZRMlpjTAO2pJK6v90buFgVbSW.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/cxDHSm1hZ1HDTn0ihOvCdlsZDFU.jpg"
       },
       "Dave Goelz": {
         "id": 64181,
@@ -21573,6 +21575,7 @@
     "overview": "Years after her ship disappeared, a presumably dead woman returns home. To her shock, she finds her husband has remarried.",
     "genres": ["Comedy", "Romance"],
     "imdb_score": "7.2/10",
+    "rt_score": "83%",
     "meta_score": "63/100",
     "director": "Garson Kanin",
     "cast": {
@@ -23893,7 +23896,7 @@
     "released": "2024-12-05",
     "duration": 50,
     "imdb_id": "tt33427273",
-    "vote_average": "6.8",
+    "vote_average": "6.9",
     "overview": "Pop icon Sabrina Carpenter jingles all the bells in her first-ever variety music special full of holiday hits, unexpected duets and comedic cameos.",
     "genres": ["Music", "Comedy"],
     "imdb_score": "6.4/10",
@@ -23910,7 +23913,7 @@
       "Cara Delevingne": {
         "id": 1289968,
         "character": "Self",
-        "profile_path": "https://image.tmdb.org/t/p/original/aFXKZfBv6E0BeEFgkDDpsZIFpIv.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/c4tJZGeygZf0tX2VCyOqzxICijb.jpg"
       },
       "Chappell Roan": {
         "id": 4528424,
@@ -29682,6 +29685,7 @@
     "overview": "Gib, a beer-guzzling slob, and Alison, an uptight Ivy-Leaguer, are an unlikely duo stuck together on a cross-country trip during Christmas break. At first they get on each other's nerves but, as time passes, they find their divergent natures complement each other. Now they need to realize what they've already found before it's too late.",
     "genres": ["Comedy", "Romance"],
     "imdb_score": "7.0/10",
+    "rt_score": "81%",
     "meta_score": "76/100",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
@@ -30160,6 +30164,7 @@
     "overview": "It's Christmas Eve in Tinseltown and Sin-Dee is back on the block. Upon hearing that her pimp boyfriend hasn't been faithful during the 28 days she was locked up, the working girl and her best friend, Alexandra, embark on a mission to get to the bottom of the scandalous rumor. Their rip-roaring odyssey leads them through various subcultures of Los Angeles, including an Armenian family dealing with their own repercussions of infidelity.",
     "genres": ["Comedy", "Drama"],
     "imdb_score": "7.1/10",
+    "rt_score": "96%",
     "meta_score": "86/100",
     "platforms": ["Amazon Prime Video", "Plex"],
     "logo_paths": ["/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
@@ -31280,6 +31285,7 @@
     "overview": "When their regal matriarch falls ill, the troubled Vuillard family come together for a hesitant Christmastime reunion. Among them is rebellious ne'er-do-well Henri and the uptight Elizabeth. Together under the same roof for the first time in many years, their intricate, long denied resentments and yearnings emerge again.",
     "genres": ["Comedy", "Drama"],
     "imdb_score": "7.0/10",
+    "rt_score": "86%",
     "meta_score": "84/100",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
@@ -31436,6 +31442,7 @@
     "overview": "Bill Murray worries no one will show up to his TV show due to a massive snowstorm in New York City. Through luck and perseverance, guests arrive at Gotham’s Carlyle Hotel to help him — dancing and singing in holiday spirit.",
     "genres": ["Comedy", "Music", "TV Movie"],
     "imdb_score": "5.5/10",
+    "rt_score": "68%",
     "platforms": "Netflix",
     "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
     "director": "Sofia Coppola",
