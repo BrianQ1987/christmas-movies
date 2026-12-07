@@ -4649,6 +4649,21 @@
         "id": 55983,
         "character": "Kermit the Frog (voice)",
         "profile_path": "https://image.tmdb.org/t/p/original/93vzGW2kWwmAJ8HpbErzKMHXDME.jpg"
+      },
+      "Zachary Bennett": {
+        "id": 5918,
+        "character": "Jesse Jones",
+        "profile_path": "https://image.tmdb.org/t/p/original/oPDXrUQ70gK7NsCTcWeEtwGQSjX.jpg"
+      },
+      "Marsha Moreau": {
+        "id": 114943,
+        "character": "Jamie Jones",
+        "profile_path": "https://image.tmdb.org/t/p/original/d6vCW5OxKD7HyH77rCBiBHi8BvN.jpg"
+      },
+      "Jack Riley": {
+        "id": 62590,
+        "character": "Dad (uncredited)",
+        "profile_path": "https://image.tmdb.org/t/p/original/wxkTQp3bl50tRTD3KGDL3dqH3Y3.jpg"
       }
     }
   },
@@ -11601,7 +11616,7 @@
   "Home Alone": {
     "id": 771,
     "plex": false,
-    "watched": [2020, 2021, 2022, 2023, 2024, 2025],
+    "watched": [2020, 2021, 2022, 2023, 2024, 2025, 2026],
     "added": 2020,
     "poster_path": "https://image.tmdb.org/t/p/original/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
     "title": "Home Alone",
@@ -20892,7 +20907,7 @@
       "Michael Caine": {
         "id": 3895,
         "character": "Ebenezer Scrooge",
-        "profile_path": "https://image.tmdb.org/t/p/original/cxDHSm1hZ1HDTn0ihOvCdlsZDFU.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/bVZRMlpjTAO2pJK6v90buFgVbSW.jpg"
       },
       "Dave Goelz": {
         "id": 64181,
