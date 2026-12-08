@@ -2137,15 +2137,15 @@
         "character": "Billy's Mother",
         "profile_path": "https://image.tmdb.org/t/p/original/5e8YyNQjWre2UbExYBlJ7zva934.jpg"
       },
-      "Robert Mann": {
-        "id": 58397,
-        "character": "Billy (20 & 35 Years)",
-        "profile_path": "https://image.tmdb.org/t/p/original/yCvvDwpanGFi0Gi7XvFhH9zaTwR.jpg"
-      },
       "Dean Friss": {
         "id": 2052725,
         "character": "Agnes (16 & 22 Years)",
         "profile_path": "https://image.tmdb.org/t/p/original/de7ca1V0CLkWnCySrZWgnwT2EiV.jpg"
+      },
+      "Robert Mann": {
+        "id": 58397,
+        "character": "Billy (20 & 35 Years)",
+        "profile_path": "https://image.tmdb.org/t/p/original/yCvvDwpanGFi0Gi7XvFhH9zaTwR.jpg"
       },
       "Jessica Harmon": {
         "id": 58398,
@@ -4964,6 +4964,8 @@
     "imdb_score": "5.6/10",
     "rt_score": "5%",
     "meta_score": "22/100",
+    "platforms": "Channel 4",
+    "logo_paths": "/kMT8p43W3BsXBe9mqCIPDNepser.png",
     "director": "Joe Roth",
     "cast": {
       "Tim Allen": {
@@ -5183,7 +5185,7 @@
     "released": "2022-11-17",
     "duration": 91,
     "imdb_id": "tt15824322",
-    "vote_average": "5.9",
+    "vote_average": "5.8",
     "overview": "Feeling career burnout, pop star Angelina escapes to grant a young fan's wish in small-town New York, where she not only finds the inspiration to revitalize her career but also a shot at true love.",
     "genres": ["Romance", "Comedy"],
     "imdb_score": "5.6/10",
@@ -6661,7 +6663,7 @@
       "Lindsay Lohan": {
         "id": 49265,
         "character": "Sierra Belmont",
-        "profile_path": "https://image.tmdb.org/t/p/original/hwgyUEM7UuKTVhFcFoorx72pn1j.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/9orbe4F0T16K8P0hWqn6vd6czMj.jpg"
       },
       "Chord Overstreet": {
         "id": 232501,
@@ -9440,8 +9442,8 @@
     "imdb_score": "6.4/10",
     "rt_score": "60%",
     "meta_score": "51/100",
-    "platforms": ["Netflix", "Amazon Prime Video", "Disney Plus", "ITVX", "Plex"],
-    "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "/5eZ872CghnHFLB1j8grszbrx0dx.png", "/nIViE3wOPV5Jyv45T7hetHyG6iS.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
+    "platforms": ["BBC iPlayer", "Netflix", "Amazon Prime Video", "Disney Plus", "ITVX", "Plex"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/rK1KljqmbvO9HQa1PBFLILWah72.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "/5eZ872CghnHFLB1j8grszbrx0dx.png", "/nIViE3wOPV5Jyv45T7hetHyG6iS.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": ["Yarrow Cheney", "Scott Mosier"],
     "cast": {
       "Benedict Cumberbatch": {
@@ -11161,7 +11163,7 @@
       "Lindsay Lohan": {
         "id": 49265,
         "character": "Lindsay Lohan",
-        "profile_path": "https://image.tmdb.org/t/p/original/hwgyUEM7UuKTVhFcFoorx72pn1j.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/9orbe4F0T16K8P0hWqn6vd6czMj.jpg"
       }
     }
   },
@@ -15624,7 +15626,7 @@
       "Diaana Babnicova": {
         "id": 2812421,
         "character": "Young Jessica",
-        "profile_path": "https://image.tmdb.org/t/p/original/loGzfhm7zs8QrTMGelif0UcUUi2.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/zbAZYKj9VPbcbwjbHCgyEf8sQw0.jpg"
       },
       "Ria Calvin": {
         "id": 2855821,
@@ -19130,7 +19132,7 @@
       "Christina Milian": {
         "id": 37936,
         "character": "Layla",
-        "profile_path": "https://image.tmdb.org/t/p/original/txRX0NtRekqLXCMfzvB6XREenZr.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/wv3XWFSc3jIpv07dQyroRe0Geb4.jpg"
       },
       "Devale Ellis": {
         "id": 1996085,
@@ -20303,7 +20305,7 @@
     "plex": true,
     "watched": [2020, 2021, 2022, 2023, 2024],
     "added": 2020,
-    "poster_path": "https://image.tmdb.org/t/p/original/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg",
+    "poster_path": "https://image.tmdb.org/t/p/original/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg",
     "title": "Miracle on 34th Street",
     "released": "1994-11-18",
     "duration": 114,
@@ -20385,7 +20387,7 @@
       "Alvin Greenman": {
         "id": 1193327,
         "character": "The Doorman",
-        "profile_path": "https://image.tmdb.org/t/p/original/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg"
       },
       "Allison Janney": {
         "id": 19,
@@ -20420,12 +20422,12 @@
       "Mark Damiano II": {
         "id": 1532640,
         "character": "Daniel",
-        "profile_path": "https://image.tmdb.org/t/p/original/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg"
       },
       "Casey Wurzbach": {
         "id": 1645518,
         "character": "Grandson",
-        "profile_path": "https://image.tmdb.org/t/p/original/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg"
       },
       "Jennifer Morrison": {
         "id": 41421,
@@ -20440,7 +20442,7 @@
       "Samantha Krieger": {
         "id": 3489588,
         "character": "Sami",
-        "profile_path": "https://image.tmdb.org/t/p/original/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg"
       },
       "Horatio Sanz": {
         "id": 52117,
@@ -20450,12 +20452,12 @@
       "Lisa Sparrman": {
         "id": 3489589,
         "character": "Mrs. Collins",
-        "profile_path": "https://image.tmdb.org/t/p/original/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg"
       },
       "Kimberly Smith": {
         "id": 3327009,
         "character": "Court Clerk",
-        "profile_path": "https://image.tmdb.org/t/p/original/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg"
       },
       "Mike Bacarella": {
         "id": 141417,
@@ -20465,17 +20467,17 @@
       "Harve Kolzow": {
         "id": 1612821,
         "character": "Businessman",
-        "profile_path": "https://image.tmdb.org/t/p/original/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg"
       },
       "Bianca Rose Pucci": {
         "id": 3489590,
         "character": "Little Girl",
-        "profile_path": "https://image.tmdb.org/t/p/original/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg"
       },
       "Jimmy Joseph Meglio": {
         "id": 3489591,
         "character": "Little Boy",
-        "profile_path": "https://image.tmdb.org/t/p/original/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg"
       },
       "Hank Johnston": {
         "id": 2488321,
@@ -20485,7 +20487,7 @@
       "Margo Buchanan": {
         "id": 3489592,
         "character": "Another Mother",
-        "profile_path": "https://image.tmdb.org/t/p/original/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg"
       },
       "Bill Buell": {
         "id": 76764,
@@ -20495,17 +20497,17 @@
       "Ron Beattie": {
         "id": 3162385,
         "character": "Priest",
-        "profile_path": "https://image.tmdb.org/t/p/original/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg"
       },
       "Alexandra Michelle Stewart": {
         "id": 3489593,
         "character": "Child",
-        "profile_path": "https://image.tmdb.org/t/p/original/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg"
       },
       "Paige Walker Leavell": {
         "id": 3489595,
         "character": "Tricia",
-        "profile_path": "https://image.tmdb.org/t/p/original/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg"
       },
       "Rosanna Scotto": {
         "id": 1686558,
@@ -20515,12 +20517,12 @@
       "Michele Marsh": {
         "id": 161806,
         "character": "News Anchor",
-        "profile_path": "https://image.tmdb.org/t/p/original/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg"
       },
       "Joe Moskowitz": {
         "id": 3489596,
         "character": "News Anchor",
-        "profile_path": "https://image.tmdb.org/t/p/original/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg"
       },
       "Lester Holt": {
         "id": 945907,
@@ -20535,17 +20537,17 @@
       "Janet Kauss": {
         "id": 2636237,
         "character": "Newscaster",
-        "profile_path": "https://image.tmdb.org/t/p/original/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg"
       },
       "Eliza Harris": {
         "id": 2636238,
         "character": "Iceskater (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/original/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg"
       },
       "Melinda Chilton": {
         "id": 1270150,
         "character": "Reporter (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/original/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg"
       }
     }
   },
@@ -20657,25 +20659,35 @@
         "character": "Blanche Munchnik",
         "profile_path": "https://image.tmdb.org/t/p/original/5jbkrxx0uaymKDnv5EImUXxWQyN.jpg"
       },
-      "Rita Wilson": {
-        "id": 12931,
-        "character": "Catherine",
-        "profile_path": "https://image.tmdb.org/t/p/original/7esBuP4p3f5s6NUGk5nzZMkS7Z7.jpg"
-      },
-      "Juliette Lewis": {
-        "id": 3196,
-        "character": "Gracie Barzini",
-        "profile_path": "https://image.tmdb.org/t/p/original/sSGCW01aUsYlVQhuk3XSY7cl6Ww.jpg"
+      "Robert Klein": {
+        "id": 26715,
+        "character": "Mr. Lobel",
+        "profile_path": "https://image.tmdb.org/t/p/original/eZNiVyIMZSuyDmjIf7UaccpCJph.jpg"
       },
       "Anthony LaPaglia": {
         "id": 57829,
         "character": "Felix",
         "profile_path": "https://image.tmdb.org/t/p/original/31fRY01Dq2ebkx09FjuG5g3QW9G.jpg"
       },
+      "Juliette Lewis": {
+        "id": 3196,
+        "character": "Gracie Barzini",
+        "profile_path": "https://image.tmdb.org/t/p/original/sSGCW01aUsYlVQhuk3XSY7cl6Ww.jpg"
+      },
+      "Rob Reiner": {
+        "id": 3026,
+        "character": "Dr. Kinsky",
+        "profile_path": "https://image.tmdb.org/t/p/original/2nxxxj3aIU35eCOUEFBD0ireEhZ.jpg"
+      },
       "Adam Sandler": {
         "id": 19292,
         "character": "Louie",
         "profile_path": "https://image.tmdb.org/t/p/original/iTMnXrPfC1rmom6a9q4hy6YSJWG.jpg"
+      },
+      "Rita Wilson": {
+        "id": 12931,
+        "character": "Catherine",
+        "profile_path": "https://image.tmdb.org/t/p/original/7esBuP4p3f5s6NUGk5nzZMkS7Z7.jpg"
       },
       "Liev Schreiber": {
         "id": 23626,
@@ -20701,16 +20713,6 @@
         "id": 4758,
         "character": "Susan",
         "profile_path": "https://image.tmdb.org/t/p/original/aHJxw4cbpoxvi7LNbnuA1c6jPPO.jpg"
-      },
-      "Robert Klein": {
-        "id": 26715,
-        "character": "Mr. Lobel",
-        "profile_path": "https://image.tmdb.org/t/p/original/eZNiVyIMZSuyDmjIf7UaccpCJph.jpg"
-      },
-      "Rob Reiner": {
-        "id": 3026,
-        "character": "Dr. Kinsky",
-        "profile_path": "https://image.tmdb.org/t/p/original/2nxxxj3aIU35eCOUEFBD0ireEhZ.jpg"
       },
       "Steven Randazzo": {
         "id": 59281,
@@ -24623,7 +24625,7 @@
       "Lindsay Lohan": {
         "id": 49265,
         "character": "Avery",
-        "profile_path": "https://image.tmdb.org/t/p/original/hwgyUEM7UuKTVhFcFoorx72pn1j.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/9orbe4F0T16K8P0hWqn6vd6czMj.jpg"
       },
       "Ian Harding": {
         "id": 222089,
@@ -25658,8 +25660,8 @@
     "imdb_score": "6.2/10",
     "rt_score": "29%",
     "meta_score": "34/100",
-    "platforms": "Amazon Prime Video",
-    "logo_paths": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+    "platforms": ["Amazon Prime Video", "ITVX"],
+    "logo_paths": ["/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "/nIViE3wOPV5Jyv45T7hetHyG6iS.png"],
     "director": "Jake Kasdan",
     "cast": {
       "Dwayne Johnson": {
