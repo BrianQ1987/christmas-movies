@@ -2137,15 +2137,15 @@
         "character": "Billy's Mother",
         "profile_path": "https://image.tmdb.org/t/p/original/5e8YyNQjWre2UbExYBlJ7zva934.jpg"
       },
-      "Dean Friss": {
-        "id": 2052725,
-        "character": "Agnes (16 & 22 Years)",
-        "profile_path": "https://image.tmdb.org/t/p/original/de7ca1V0CLkWnCySrZWgnwT2EiV.jpg"
-      },
       "Robert Mann": {
         "id": 58397,
         "character": "Billy (20 & 35 Years)",
         "profile_path": "https://image.tmdb.org/t/p/original/yCvvDwpanGFi0Gi7XvFhH9zaTwR.jpg"
+      },
+      "Dean Friss": {
+        "id": 2052725,
+        "character": "Agnes (16 & 22 Years)",
+        "profile_path": "https://image.tmdb.org/t/p/original/de7ca1V0CLkWnCySrZWgnwT2EiV.jpg"
       },
       "Jessica Harmon": {
         "id": 58398,
@@ -4804,7 +4804,7 @@
       "Olivia Wilde": {
         "id": 59315,
         "character": "Eleanor Cooper",
-        "profile_path": "https://image.tmdb.org/t/p/original/jYopRE6nhYGqpb64fVUKrbJVMy1.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/uNJOdMesDWGiv5Y3O10D2Axu3Es.jpg"
       },
       "Marisa Tomei": {
         "id": 3141,
@@ -5329,8 +5329,8 @@
     "overview": "To save his daughter's Christmas, Andrew goes on a road trip with Dev, his neighbour from hell, to buy an elusive Sparklehoof the Unicorn Princess.",
     "genres": ["Comedy", "TV Movie"],
     "imdb_score": "6.8/10",
-    "platforms": ["Netflix", "Amazon Prime Video"],
-    "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"],
+    "platforms": ["Netflix", "Amazon Prime Video", "Disney Plus"],
+    "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "/5eZ872CghnHFLB1j8grszbrx0dx.png"],
     "director": "Ben Palmer",
     "cast": {
       "Asim Chaudhry": {
@@ -8878,7 +8878,7 @@
       "Christina Milian": {
         "id": 37936,
         "character": "Kalia",
-        "profile_path": "https://image.tmdb.org/t/p/original/sdqxXFK7RHFhXAMUemBHy9vxh4N.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/txRX0NtRekqLXCMfzvB6XREenZr.jpg"
       },
       "Rachelle Wood": {
         "id": 207574,
@@ -19130,7 +19130,7 @@
       "Christina Milian": {
         "id": 37936,
         "character": "Layla",
-        "profile_path": "https://image.tmdb.org/t/p/original/sdqxXFK7RHFhXAMUemBHy9vxh4N.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/txRX0NtRekqLXCMfzvB6XREenZr.jpg"
       },
       "Devale Ellis": {
         "id": 1996085,
@@ -19512,7 +19512,7 @@
     "rt_score": "50%",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Bill Speers", "Toby Shelton", "Bradley Raymond", "Jun Falkenstein", "Alex Mann", "Toby Shelton"],
+    "director": ["Bill Speers", "Toby Shelton", "Jun Falkenstein", "Alex Mann", "Bradley Raymond", "Toby Shelton"],
     "cast": {
       "Kelsey Grammer": {
         "id": 7090,
@@ -32445,7 +32445,7 @@
       "Daniel Mays": {
         "id": 1670,
         "character": "Geoff",
-        "profile_path": "https://image.tmdb.org/t/p/original/2qmA5mXnhA7Nelu2BTbJTvzq35u.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/nJMTSoRZeUCpSTQu1xf8wqhvLwC.jpg"
       },
       "Harriet Walter": {
         "id": 17477,
@@ -32581,7 +32581,7 @@
       "Daniel Mays": {
         "id": 1670,
         "character": "Geoff",
-        "profile_path": "https://image.tmdb.org/t/p/original/2qmA5mXnhA7Nelu2BTbJTvzq35u.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/nJMTSoRZeUCpSTQu1xf8wqhvLwC.jpg"
       },
       "Jane Krakowski": {
         "id": 13636,
