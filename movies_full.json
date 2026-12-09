@@ -8880,7 +8880,7 @@
       "Christina Milian": {
         "id": 37936,
         "character": "Kalia",
-        "profile_path": "https://image.tmdb.org/t/p/original/txRX0NtRekqLXCMfzvB6XREenZr.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/wv3XWFSc3jIpv07dQyroRe0Geb4.jpg"
       },
       "Rachelle Wood": {
         "id": 207574,
@@ -11162,8 +11162,13 @@
       },
       "Lindsay Lohan": {
         "id": 49265,
-        "character": "Lindsay Lohan",
+        "character": "Lindsay Lohan (uncredited)",
         "profile_path": "https://image.tmdb.org/t/p/original/9orbe4F0T16K8P0hWqn6vd6czMj.jpg"
+      },
+      "James Franco": {
+        "id": 17051,
+        "character": "James Franco (uncredited)",
+        "profile_path": "https://image.tmdb.org/t/p/original/bjmAntHGiibLZixH8nTNVBzaFQn.jpg"
       }
     }
   },
@@ -19514,7 +19519,7 @@
     "rt_score": "50%",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Bill Speers", "Toby Shelton", "Jun Falkenstein", "Alex Mann", "Bradley Raymond", "Toby Shelton"],
+    "director": ["Bill Speers", "Toby Shelton", "Bradley Raymond", "Jun Falkenstein", "Alex Mann", "Toby Shelton"],
     "cast": {
       "Kelsey Grammer": {
         "id": 7090,
@@ -23536,15 +23541,15 @@
         "character": "Noelle Kringle",
         "profile_path": "https://image.tmdb.org/t/p/original/i2HIJQcBsUQ3o9HwEeDwou45D60.jpg"
       },
-      "Shirley MacLaine": {
-        "id": 4090,
-        "character": "Elf Polly",
-        "profile_path": "https://image.tmdb.org/t/p/original/vU4QsP3GRj03S8Z92vrZfkdb7rO.jpg"
-      },
       "Bill Hader": {
         "id": 19278,
         "character": "Nick Kringle",
         "profile_path": "https://image.tmdb.org/t/p/original/qyT50vQ9PQIEctE1IxDTEsBKstU.jpg"
+      },
+      "Shirley MacLaine": {
+        "id": 4090,
+        "character": "Elf Polly",
+        "profile_path": "https://image.tmdb.org/t/p/original/vU4QsP3GRj03S8Z92vrZfkdb7rO.jpg"
       },
       "Kingsley Ben-Adir": {
         "id": 1417352,
@@ -30090,7 +30095,7 @@
         "character": "Depressed Donator",
         "profile_path": "https://image.tmdb.org/t/p/original/waP6Jym9QOROgkrTOSL5sipED47.jpg"
       },
-      "William Thomas, Jr.": {
+      "William Thomas Jr.": {
         "id": 1219408,
         "character": "Choir Director",
         "profile_path": "https://image.tmdb.org/t/p/original/8jHtvFpCOOqp2U2qwI3L3h10cUv.jpg"
