@@ -13307,6 +13307,230 @@
       }
     }
   },
+  "In a Holidaze": {
+    "id": 1588626,
+    "plex": false,
+    "watched": 2026,
+    "added": 2026,
+    "poster_path": "https://image.tmdb.org/t/p/original/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
+    "title": "In a Holidaze",
+    "released": "2026-12-02",
+    "duration": 107,
+    "imdb_id": "tt34691287",
+    "vote_average": "6.4",
+    "overview": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
+    "genres": ["Romance", "Comedy", "Fantasy"],
+    "platforms": "Netflix",
+    "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+    "director": "Tiffany Paulsen",
+    "cast": {
+      "Maddie Ziegler": {
+        "id": 1483976,
+        "character": "Mae",
+        "profile_path": "https://image.tmdb.org/t/p/original/uYMtRyQS78el5XRLLnGBfMhVhif.jpg"
+      },
+      "Graham Phillips": {
+        "id": 27103,
+        "character": "Andrew",
+        "profile_path": "https://image.tmdb.org/t/p/original/tDQQamh95HT4XcYJXyHzvT7QFE7.jpg"
+      },
+      "Rob Lowe": {
+        "id": 2879,
+        "character": "Benny",
+        "profile_path": "https://image.tmdb.org/t/p/original/uY0u865QqHqT0YBtwdBXFfVI6Hr.jpg"
+      },
+      "Elias Kacavas": {
+        "id": 3411159,
+        "character": "Theo",
+        "profile_path": "https://image.tmdb.org/t/p/original/4KzuVpFgp1MOzRBdOAfyIYS4blE.jpg"
+      },
+      "Patton Oswalt": {
+        "id": 10872,
+        "character": "Dan",
+        "profile_path": "https://image.tmdb.org/t/p/original/ljQvjbPmcIAl205Lb2Mu4CW8WO7.jpg"
+      },
+      "Jackie Sandler": {
+        "id": 60959,
+        "character": "Elyse",
+        "profile_path": "https://image.tmdb.org/t/p/original/7oLSJ2Ewlzg75m9dm2N9GqDQXvk.jpg"
+      },
+      "Gil Bellows": {
+        "id": 6575,
+        "character": "Ricky",
+        "profile_path": "https://image.tmdb.org/t/p/original/eCOIv2nSGnWTHdn88NoMyNOKWyR.jpg"
+      },
+      "Andrea Anders": {
+        "id": 1216355,
+        "character": "Rita",
+        "profile_path": "https://image.tmdb.org/t/p/original/qFIuWcEunEnFsS82wkEP2aVrj9B.jpg"
+      },
+      "Christopher Shyer": {
+        "id": 83777,
+        "character": "Simon",
+        "profile_path": "https://image.tmdb.org/t/p/original/svguxf1N6xDWNAA4hSyQrn7OM0A.jpg"
+      },
+      "Samer Salem": {
+        "id": 2765502,
+        "character": "Julien",
+        "profile_path": "https://image.tmdb.org/t/p/original/pfxFWXTau3vZF4MHQMN8TMDOpKG.jpg"
+      },
+      "Luke Roessler": {
+        "id": 1848567,
+        "character": "Myles",
+        "profile_path": "https://image.tmdb.org/t/p/original/adDpsZfRtPOPJNZMHmPQ3kj2SyZ.jpg"
+      },
+      "Milana Wan": {
+        "id": 3818265,
+        "character": "Zuzu",
+        "profile_path": "https://image.tmdb.org/t/p/original/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg"
+      },
+      "Meredith Salenger": {
+        "id": 18706,
+        "character": "Summer",
+        "profile_path": "https://image.tmdb.org/t/p/original/8lOt7vQQkrZWmjg0STb4D7umIta.jpg"
+      },
+      "Yoshie Bancroft": {
+        "id": 1256639,
+        "character": "Flight Attendant",
+        "profile_path": "https://image.tmdb.org/t/p/original/gcTJ9kwbmVYeYahwiJSys8uI8jJ.jpg"
+      },
+      "Joelle Farrow": {
+        "id": 2136722,
+        "character": "Astrid",
+        "profile_path": "https://image.tmdb.org/t/p/original/54P0woheWFrqkYanhQlDN5Nwb1u.jpg"
+      },
+      "Adam Greydon Reid": {
+        "id": 939457,
+        "character": "Therapist",
+        "profile_path": "https://image.tmdb.org/t/p/original/dmAWl70msENG4VfETN5WNBA6fdW.jpg"
+      },
+      "Lauren McGibbon": {
+        "id": 1705512,
+        "character": "Waitress",
+        "profile_path": "https://image.tmdb.org/t/p/original/wVr9FGXRk3RJniTb3wH4g6lwDQi.jpg"
+      },
+      "Jacob Tazelaar": {
+        "id": 2675212,
+        "character": "Tattoo Artist",
+        "profile_path": "https://image.tmdb.org/t/p/original/irW556io4EYMKZMuEAWqCwx43Yz.jpg"
+      },
+      "Stephen Tobolowsky": {
+        "id": 537,
+        "character": "Pilot (voice)",
+        "profile_path": "https://image.tmdb.org/t/p/original/uL8yfcm0dCFYFQt052kczVQVvac.jpg"
+      },
+      "Queen Throngkumpol": {
+        "id": 6713171,
+        "character": "Mother on Plane",
+        "profile_path": "https://image.tmdb.org/t/p/original/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg"
+      },
+      "Carlo Yu": {
+        "id": 1840900,
+        "character": "Father",
+        "profile_path": "https://image.tmdb.org/t/p/original/wjeTWyM4qu5fiF45GipxokH79Z5.jpg"
+      },
+      "Jason Burkart": {
+        "id": 1368520,
+        "character": "Santa Hat",
+        "profile_path": "https://image.tmdb.org/t/p/original/mpnyAPpkDG2PxhZCwJmMqb6oNjr.jpg"
+      },
+      "Rina Pellerin": {
+        "id": 4091628,
+        "character": "Singing Mother",
+        "profile_path": "https://image.tmdb.org/t/p/original/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg"
+      },
+      "Jacob Woike": {
+        "id": 3127356,
+        "character": "Singing Father",
+        "profile_path": "https://image.tmdb.org/t/p/original/lD35Zf29dQ1xBxCr41OQA7Dbff6.jpg"
+      },
+      "Ezra Everest Aro": {
+        "id": 6713173,
+        "character": "Toddler",
+        "profile_path": "https://image.tmdb.org/t/p/original/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg"
+      },
+      "Ian Billye Lambert": {
+        "id": 6311817,
+        "character": "Singing Kid #1",
+        "profile_path": "https://image.tmdb.org/t/p/original/e7drLJBaKtRp6baBX81EsJRwO6O.jpg"
+      },
+      "Miles Haggis": {
+        "id": 6713176,
+        "character": "Singing Kid #2",
+        "profile_path": "https://image.tmdb.org/t/p/original/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg"
+      },
+      "Eric Jin": {
+        "id": 6713177,
+        "character": "Caroller #1",
+        "profile_path": "https://image.tmdb.org/t/p/original/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg"
+      },
+      "Giuliana Kim": {
+        "id": 6713179,
+        "character": "Caroller #2",
+        "profile_path": "https://image.tmdb.org/t/p/original/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg"
+      },
+      "Diba Bogzaran": {
+        "id": 6713182,
+        "character": "Caroller #3",
+        "profile_path": "https://image.tmdb.org/t/p/original/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg"
+      },
+      "Myles Hemy-Bain": {
+        "id": 6713185,
+        "character": "Caroller #4",
+        "profile_path": "https://image.tmdb.org/t/p/original/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg"
+      },
+      "Aliyah McLachlan": {
+        "id": 6713187,
+        "character": "Young Mae",
+        "profile_path": "https://image.tmdb.org/t/p/original/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg"
+      },
+      "Nolan Raitt": {
+        "id": 6713188,
+        "character": "Young Andrew",
+        "profile_path": "https://image.tmdb.org/t/p/original/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg"
+      },
+      "Sébastien Duncan": {
+        "id": 5205422,
+        "character": "Young Theo",
+        "profile_path": "https://image.tmdb.org/t/p/original/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg"
+      },
+      "Charles Jarman": {
+        "id": 1356646,
+        "character": "Husband",
+        "profile_path": "https://image.tmdb.org/t/p/original/luiErSVjm42RvRZbqZQ6uKYztkW.jpg"
+      },
+      "Michelle Russell": {
+        "id": 6713226,
+        "character": "Wife",
+        "profile_path": "https://image.tmdb.org/t/p/original/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg"
+      },
+      "Danyella Angel": {
+        "id": 1884158,
+        "character": "Shopper #1",
+        "profile_path": "https://image.tmdb.org/t/p/original/c8b8yBtfQ9Y2jHtvv67qlxgo5oM.jpg"
+      },
+      "Callum Gow": {
+        "id": 3219709,
+        "character": "Shopper #2",
+        "profile_path": "https://image.tmdb.org/t/p/original/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg"
+      },
+      "Adam Sandler": {
+        "id": 19292,
+        "character": "Victor (uncredited)",
+        "profile_path": "https://image.tmdb.org/t/p/original/iTMnXrPfC1rmom6a9q4hy6YSJWG.jpg"
+      },
+      "Jordy": {
+        "id": 6722071,
+        "character": "Miso",
+        "profile_path": "https://image.tmdb.org/t/p/original/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg"
+      },
+      "Audrey": {
+        "id": 6722074,
+        "character": "Therapist's Cat",
+        "profile_path": "https://image.tmdb.org/t/p/original/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg"
+      }
+    }
+  },
   "In the Good Old Summertime": {
     "id": 25698,
     "plex": true,
