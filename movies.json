@@ -350,7 +350,7 @@
     "Little Women (1933)": {
         "id": 39938,
         "plex": true,
-        "watched": [2020],
+        "watched": [2020, 2025],
         "added": 2020
     },
     "Little Women (1949)": {
@@ -892,5 +892,11 @@
         "plex": false,
         "watched": [2026],
         "added": 2026
+    },
+    "Merv": {
+        "id": 1255775,
+        "plex": false,
+        "watched": [2025],
+        "added": 2025
     }
 }
