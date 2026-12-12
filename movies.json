@@ -898,5 +898,29 @@
         "plex": false,
         "watched": [2025],
         "added": 2025
+    },
+    "The Christmas Chronicles": {
+        "id": 527435,
+        "plex": false,
+        "watched": [2026],
+        "added": 2026
+    },
+    "The Christmas Chronicles 2": {
+        "id": 654028,
+        "plex": false,
+        "watched": [2026],
+        "added": 2026
+    },
+    "National Lampoon's Christmas Vacation": {
+        "id": 5825,
+        "plex": true,
+        "watched": [2026],
+        "added": 2026   
+    },
+    "Jingle Jangle": {
+        "id": 622855,
+        "plex": false,
+        "watched": [2020, 2026],
+        "added": 2020
     }
 }
