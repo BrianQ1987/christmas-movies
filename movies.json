@@ -302,7 +302,7 @@
     "Jingle Jangle": {
         "id": 622855,
         "plex": false,
-        "watched": [2020],
+        "watched": [2020, 2026],
         "added": 2020
     },
     "John Denver and The Muppets: A Christmas Together": {
@@ -916,11 +916,5 @@
         "plex": true,
         "watched": [2026],
         "added": 2026   
-    },
-    "Jingle Jangle": {
-        "id": 622855,
-        "plex": false,
-        "watched": [2020, 2026],
-        "added": 2020
     }
 }
