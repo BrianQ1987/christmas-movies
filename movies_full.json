@@ -2776,6 +2776,445 @@
       }
     }
   },
+  "The Christmas Chronicles": {
+    "id": 527435,
+    "plex": false,
+    "watched": 2026,
+    "added": 2026,
+    "poster_path": "https://image.tmdb.org/t/p/original/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg",
+    "title": "The Christmas Chronicles",
+    "released": "2018-11-22",
+    "duration": 104,
+    "imdb_id": "tt2990140",
+    "vote_average": "7.1",
+    "overview": "Siblings Kate and Teddy try to prove Santa Claus is real, but when they accidentally cause his sleigh to crash, they have to save Christmas.",
+    "genres": ["Comedy", "Adventure", "Family", "Fantasy"],
+    "imdb_score": "7.0/10",
+    "rt_score": "67%",
+    "meta_score": "52/100",
+    "platforms": "Netflix",
+    "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+    "director": "Clay Kaytis",
+    "cast": {
+      "Darby Camp": {
+        "id": 1696017,
+        "character": "Kate Pierce",
+        "profile_path": "https://image.tmdb.org/t/p/original/bAKZukutoDPpd7CvZ0KxEOE0A7n.jpg"
+      },
+      "Judah Lewis": {
+        "id": 1538780,
+        "character": "Teddy Pierce",
+        "profile_path": "https://image.tmdb.org/t/p/original/ekyNhCu18vYgJjt8MHrS9KsOqtD.jpg"
+      },
+      "Kurt Russell": {
+        "id": 6856,
+        "character": "Santa Claus",
+        "profile_path": "https://image.tmdb.org/t/p/original/6g1d98oH4miG4k0ZiZWmF3Dt0bO.jpg"
+      },
+      "Martin Roach": {
+        "id": 5921,
+        "character": "Dave Poveda",
+        "profile_path": "https://image.tmdb.org/t/p/original/tTyxAqRDIhyfqRQjM2Opeo42ESc.jpg"
+      },
+      "Lamorne Morris": {
+        "id": 1181327,
+        "character": "Mikey Jameson",
+        "profile_path": "https://image.tmdb.org/t/p/original/9qPDnMsF7JbYSSn1K9yryFBmmXl.jpg"
+      },
+      "Kimberly Williams-Paisley": {
+        "id": 70696,
+        "character": "Claire Pierce",
+        "profile_path": "https://image.tmdb.org/t/p/original/eTI5HvnVZoaFgdwERtboGJfREhD.jpg"
+      },
+      "Oliver Hudson": {
+        "id": 62692,
+        "character": "Doug Pierce",
+        "profile_path": "https://image.tmdb.org/t/p/original/kvRmZBKs7xMZwsTu37adKPF8PKG.jpg"
+      },
+      "Tony Nappo": {
+        "id": 76528,
+        "character": "Charlie Plummer",
+        "profile_path": "https://image.tmdb.org/t/p/original/eRcYYtMvLmypURncfQqVA43BZYD.jpg"
+      },
+      "Vella Lovell": {
+        "id": 1579806,
+        "character": "Wendy",
+        "profile_path": "https://image.tmdb.org/t/p/original/parPBtWN9ooQ8E2s31rm7XiYda4.jpg"
+      },
+      "Lauren Collins": {
+        "id": 88620,
+        "character": "Woman at Another Table",
+        "profile_path": "https://image.tmdb.org/t/p/original/qQD7iQZObGSw1zherrXQEAfLlKe.jpg"
+      },
+      "Steven Van Zandt": {
+        "id": 107622,
+        "character": "Wolfie",
+        "profile_path": "https://image.tmdb.org/t/p/original/okh4QNQrGG647y5HnGSXAFFoIlp.jpg"
+      },
+      "Goldie Hawn": {
+        "id": 18892,
+        "character": "Mrs. Claus",
+        "profile_path": "https://image.tmdb.org/t/p/original/fz4VjpUJO5i0BHhEgLs9HAUD2fJ.jpg"
+      },
+      "Tom Kane": {
+        "id": 71535,
+        "character": "The Narrator",
+        "profile_path": "https://image.tmdb.org/t/p/original/sq49aVP56G50Nr5kCL7Ove6Z9jE.jpg"
+      },
+      "David Kohlsmith": {
+        "id": 1994215,
+        "character": "5 Year Old Teddy",
+        "profile_path": "https://image.tmdb.org/t/p/original/mSB1lVOqBmPyaEB7vWvgFsqSesi.jpg"
+      },
+      "Jack Bona": {
+        "id": 2182045,
+        "character": "8 / 10 Year Old Teddy",
+        "profile_path": "https://image.tmdb.org/t/p/original/q01ATOYMTO7wYMSUGiD7YMYqebu.jpg"
+      },
+      "Paskal Vaklev": {
+        "id": 1206086,
+        "character": "Teddy's Friend #1",
+        "profile_path": "https://image.tmdb.org/t/p/original/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg"
+      },
+      "Abel Tekeste": {
+        "id": 2182047,
+        "character": "Teddy's Friend #2",
+        "profile_path": "https://image.tmdb.org/t/p/original/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg"
+      },
+      "Jameson Kraemer": {
+        "id": 1482610,
+        "character": "Freddy",
+        "profile_path": "https://image.tmdb.org/t/p/original/ActECoFGR79aFjDqB5Thofq4c3B.jpg"
+      },
+      "Solla Park": {
+        "id": 2182048,
+        "character": "Min-Ju",
+        "profile_path": "https://image.tmdb.org/t/p/original/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg"
+      },
+      "Seth Mohan": {
+        "id": 2182049,
+        "character": "Vijay",
+        "profile_path": "https://image.tmdb.org/t/p/original/gnhx3z8RREc7R74o07kbnGSY0Hg.jpg"
+      },
+      "Kayla Lakhani": {
+        "id": 2182052,
+        "character": "Beena",
+        "profile_path": "https://image.tmdb.org/t/p/original/96mOrGZtZoEwUaNlxtJKLMsIPfg.jpg"
+      },
+      "Glen McDonald": {
+        "id": 1903971,
+        "character": "Larry",
+        "profile_path": "https://image.tmdb.org/t/p/original/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg"
+      },
+      "Danielle Bourgon": {
+        "id": 1323876,
+        "character": "Sheila",
+        "profile_path": "https://image.tmdb.org/t/p/original/sc5047vKNM6IsTSiQT3cQBeLfjA.jpg"
+      },
+      "Chai Valladares": {
+        "id": 2182058,
+        "character": "Valet",
+        "profile_path": "https://image.tmdb.org/t/p/original/sjaK9AgywMhSgSW5bfVG93NOAUH.jpg"
+      },
+      "Jonathan Kim": {
+        "id": 2182061,
+        "character": "Korean Student #1",
+        "profile_path": "https://image.tmdb.org/t/p/original/kS7uYgSLniIa63472TsePPqwLlq.jpg"
+      },
+      "John Koo": {
+        "id": 2182082,
+        "character": "Korean Student #2",
+        "profile_path": "https://image.tmdb.org/t/p/original/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg"
+      },
+      "Ish Morris": {
+        "id": 1251990,
+        "character": "Thug #1",
+        "profile_path": "https://image.tmdb.org/t/p/original/9bZJdjRXjFdbXc6vm8UD92SvIEy.jpg"
+      },
+      "Jeremy Raymond": {
+        "id": 1051473,
+        "character": "Thug #2",
+        "profile_path": "https://image.tmdb.org/t/p/original/w4JdhkIW1dNTmvqyfpckQtkL7Nw.jpg"
+      },
+      "Chris LeBlanc": {
+        "id": 557808,
+        "character": "Thug #3",
+        "profile_path": "https://image.tmdb.org/t/p/original/8HWw3EhMpbH2WqBUI62mBIuuTMC.jpg"
+      },
+      "Debra Wilson": {
+        "id": 83105,
+        "character": "Lars",
+        "profile_path": "https://image.tmdb.org/t/p/original/3anRgUtqohXRNM6HtwGl1ZFgCS8.jpg"
+      },
+      "Kari Wahlgren": {
+        "id": 116315,
+        "character": "Jojo",
+        "profile_path": "https://image.tmdb.org/t/p/original/kc0BOnSdzCfq8w9qoNVEm5K12x1.jpg"
+      },
+      "Debi Derryberry": {
+        "id": 73016,
+        "character": "Fleck",
+        "profile_path": "https://image.tmdb.org/t/p/original/aCVgHnvGBw7ssZA9kl1Pnr5pJjU.jpg"
+      },
+      "Michael Yurchak": {
+        "id": 112322,
+        "character": "Bjorn",
+        "profile_path": "https://image.tmdb.org/t/p/original/idmYf76JkZvVYf4A2Iv56f47otK.jpg"
+      },
+      "Jessica Lowe": {
+        "id": 1428395,
+        "character": "Mina",
+        "profile_path": "https://image.tmdb.org/t/p/original/vnqHQ43u3QsW5X2KDjxvl0uhOJA.jpg"
+      },
+      "Jeff Teravainen": {
+        "id": 1492757,
+        "character": "Vincent",
+        "profile_path": "https://image.tmdb.org/t/p/original/clyllXlVyS1i1sHs18K5rR9RATC.jpg"
+      },
+      "Elizabeth Phoenix Caro": {
+        "id": 2110585,
+        "character": "Alicia Sanchez",
+        "profile_path": "https://image.tmdb.org/t/p/original/kzc3t6eLqlbpwqp3wUfIgcoSiri.jpg"
+      },
+      "Andrew Morgado": {
+        "id": 80823,
+        "character": "Hugg / Additional Voices (voice)",
+        "profile_path": "https://image.tmdb.org/t/p/original/or0uFYnXsFs5td9GYRukUN56sRy.jpg"
+      },
+      "Elena Khan": {
+        "id": 1710808,
+        "character": "Gangster",
+        "profile_path": "https://image.tmdb.org/t/p/original/jWc8RS2R1Zlu3SUiTg1YBdd6etF.jpg"
+      },
+      "Jesse Gervasi": {
+        "id": 2901870,
+        "character": "3 Year Old Teddy",
+        "profile_path": "https://image.tmdb.org/t/p/original/ncXW5NuXsKqtjMsNwUgui0VyADI.jpg"
+      }
+    }
+  },
+  "The Christmas Chronicles 2": {
+    "id": 654028,
+    "plex": false,
+    "watched": 2026,
+    "added": 2026,
+    "poster_path": "https://image.tmdb.org/t/p/original/6sG0kbEvAi3RRLcGGU5h8l3qAPa.jpg",
+    "title": "The Christmas Chronicles: Part Two",
+    "released": "2020-11-18",
+    "duration": 112,
+    "imdb_id": "tt11057644",
+    "vote_average": "6.5",
+    "overview": "Kate Pierce is reluctantly spending Christmas with her mom’s new boyfriend and his son Jack. But when the North Pole and Christmas are threatened to be destroyed, Kate and Jack are unexpectedly pulled into a new adventure with Santa Claus.",
+    "genres": ["Family", "Fantasy", "Adventure", "Comedy"],
+    "imdb_score": "6.0/10",
+    "rt_score": "66%",
+    "meta_score": "51/100",
+    "platforms": "Netflix",
+    "logo_paths": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+    "director": "Chris Columbus",
+    "cast": {
+      "Darby Camp": {
+        "id": 1696017,
+        "character": "Kate Pierce",
+        "profile_path": "https://image.tmdb.org/t/p/original/bAKZukutoDPpd7CvZ0KxEOE0A7n.jpg"
+      },
+      "Kurt Russell": {
+        "id": 6856,
+        "character": "Santa Claus",
+        "profile_path": "https://image.tmdb.org/t/p/original/6g1d98oH4miG4k0ZiZWmF3Dt0bO.jpg"
+      },
+      "Goldie Hawn": {
+        "id": 18892,
+        "character": "Mrs. Claus",
+        "profile_path": "https://image.tmdb.org/t/p/original/fz4VjpUJO5i0BHhEgLs9HAUD2fJ.jpg"
+      },
+      "Jahzir Bruno": {
+        "id": 2241218,
+        "character": "Jack Booker",
+        "profile_path": "https://image.tmdb.org/t/p/original/hOcGEUz1QUsNUTCTIwOpSRn5olP.jpg"
+      },
+      "Julian Dennison": {
+        "id": 1139349,
+        "character": "Belsnickel",
+        "profile_path": "https://image.tmdb.org/t/p/original/zSFwaT2osi7D2G0vFetub4yCDwi.jpg"
+      },
+      "Judah Lewis": {
+        "id": 1538780,
+        "character": "Teddy Pierce",
+        "profile_path": "https://image.tmdb.org/t/p/original/ekyNhCu18vYgJjt8MHrS9KsOqtD.jpg"
+      },
+      "Darlene Love": {
+        "id": 14313,
+        "character": "Grace",
+        "profile_path": "https://image.tmdb.org/t/p/original/baTsmaZZhZyeBdwWtHcB5Q3rBq2.jpg"
+      },
+      "Tyrese Gibson": {
+        "id": 8169,
+        "character": "Bob Booker",
+        "profile_path": "https://image.tmdb.org/t/p/original/jxoy4fbXNKFQtBdK73cLXEz3ufS.jpg"
+      },
+      "Sunny Suljic": {
+        "id": 1444880,
+        "character": "Doug Pierce",
+        "profile_path": "https://image.tmdb.org/t/p/original/fxb9jNnldL1ctwigTaNEA6mpJRj.jpg"
+      },
+      "Kimberly Williams-Paisley": {
+        "id": 70696,
+        "character": "Claire Pierce",
+        "profile_path": "https://image.tmdb.org/t/p/original/eTI5HvnVZoaFgdwERtboGJfREhD.jpg"
+      },
+      "Patrick Gallagher": {
+        "id": 17837,
+        "character": "Security Guard",
+        "profile_path": "https://image.tmdb.org/t/p/original/vdw2xswPj6jbmwiedvpCSmj3d2.jpg"
+      },
+      "Malcolm McDowell": {
+        "id": 56890,
+        "character": "Hakan",
+        "profile_path": "https://image.tmdb.org/t/p/original/hL8ep4Hqj6izX7IlzE7Bbcfq62w.jpg"
+      },
+      "Violet Columbus": {
+        "id": 1507605,
+        "character": "Cashier",
+        "profile_path": "https://image.tmdb.org/t/p/original/6sG0kbEvAi3RRLcGGU5h8l3qAPa.jpg"
+      },
+      "Tricia Munford": {
+        "id": 1879749,
+        "character": "Harriet",
+        "profile_path": "https://image.tmdb.org/t/p/original/shCg5xrZlGg5Hj7PCtP9xsaUp89.jpg"
+      },
+      "Christy St. John": {
+        "id": 1704843,
+        "character": "Susie",
+        "profile_path": "https://image.tmdb.org/t/p/original/f0vrAbqRZ3oHdEosyFE50Atik3K.jpg"
+      },
+      "Danny Dworkis": {
+        "id": 1366704,
+        "character": "Salvation Army Santa",
+        "profile_path": "https://image.tmdb.org/t/p/original/kfbkBEYZzVtH2XzQNhfahVYyIAR.jpg"
+      },
+      "Seth Whittaker": {
+        "id": 1371172,
+        "character": "Irritated Passenger",
+        "profile_path": "https://image.tmdb.org/t/p/original/5lxEUN8fd9FLafPqDkimaTORicC.jpg"
+      },
+      "Andrew Morgado": {
+        "id": 80823,
+        "character": "Hugg (voice)",
+        "profile_path": "https://image.tmdb.org/t/p/original/or0uFYnXsFs5td9GYRukUN56sRy.jpg"
+      },
+      "Debi Derryberry": {
+        "id": 73016,
+        "character": "Speck / Fleck (voice)",
+        "profile_path": "https://image.tmdb.org/t/p/original/aCVgHnvGBw7ssZA9kl1Pnr5pJjU.jpg"
+      },
+      "Jessica Lowe": {
+        "id": 1428395,
+        "character": "Mina (voice)",
+        "profile_path": "https://image.tmdb.org/t/p/original/vnqHQ43u3QsW5X2KDjxvl0uhOJA.jpg"
+      },
+      "Michael Yurchak": {
+        "id": 112322,
+        "character": "Bjorn (voice)",
+        "profile_path": "https://image.tmdb.org/t/p/original/idmYf76JkZvVYf4A2Iv56f47otK.jpg"
+      },
+      "Kari Wahlgren": {
+        "id": 116315,
+        "character": "Jojo (voice)",
+        "profile_path": "https://image.tmdb.org/t/p/original/kc0BOnSdzCfq8w9qoNVEm5K12x1.jpg"
+      },
+      "Camille Marty": {
+        "id": 2636188,
+        "character": "Minor #1",
+        "profile_path": "https://image.tmdb.org/t/p/original/1hj1VszUbmhc0CdRecO43uYo0Sx.jpg"
+      },
+      "Brady Droulis": {
+        "id": 2884882,
+        "character": "Minor #2",
+        "profile_path": "https://image.tmdb.org/t/p/original/fSFg6oGkQ6MeSdcpdQxBo0on3i4.jpg"
+      },
+      "Noah Sullivan": {
+        "id": 2884883,
+        "character": "Minor #3",
+        "profile_path": "https://image.tmdb.org/t/p/original/6sG0kbEvAi3RRLcGGU5h8l3qAPa.jpg"
+      },
+      "Mario Renato Dela Peña Viderique": {
+        "id": 2884884,
+        "character": "Mexican Santa Claus",
+        "profile_path": "https://image.tmdb.org/t/p/original/6sG0kbEvAi3RRLcGGU5h8l3qAPa.jpg"
+      },
+      "Quinton Guyton": {
+        "id": 2534809,
+        "character": "Customer",
+        "profile_path": "https://image.tmdb.org/t/p/original/6sG0kbEvAi3RRLcGGU5h8l3qAPa.jpg"
+      },
+      "Anakaren Robles Ruis": {
+        "id": 2884885,
+        "character": "Concierge",
+        "profile_path": "https://image.tmdb.org/t/p/original/6sG0kbEvAi3RRLcGGU5h8l3qAPa.jpg"
+      },
+      "Prince Nii Engmann": {
+        "id": 2739554,
+        "character": "Choirmaster",
+        "profile_path": "https://image.tmdb.org/t/p/original/kYkxvunSLXXPmYlshOAskbY1sB6.jpg"
+      },
+      "Joshua Blumhagen": {
+        "id": 2114584,
+        "character": "Dancer",
+        "profile_path": "https://image.tmdb.org/t/p/original/dMfvr2Wd32V5tJQIFhOcybWJa7S.jpg"
+      },
+      "Milaina Chanel": {
+        "id": 2863740,
+        "character": "Dancer",
+        "profile_path": "https://image.tmdb.org/t/p/original/1NRZA6SZGbxzRXjrbpfGdq32g6t.jpg"
+      },
+      "Amanda Cleghorn": {
+        "id": 1848416,
+        "character": "Dancer",
+        "profile_path": "https://image.tmdb.org/t/p/original/u1wpqYe30oFSeiNFEEi6iij4I1r.jpg"
+      },
+      "Serena Crouse": {
+        "id": 2535865,
+        "character": "Dancer",
+        "profile_path": "https://image.tmdb.org/t/p/original/3ZZWttVgpThaNXOIbOx1pyPpcUv.jpg"
+      },
+      "Justine Gera": {
+        "id": 2739557,
+        "character": "Dancer",
+        "profile_path": "https://image.tmdb.org/t/p/original/uTj90KR5dfbytKaj3Yw9QTlhh91.jpg"
+      },
+      "Andrew Kyrzyk": {
+        "id": 2863741,
+        "character": "Dancer",
+        "profile_path": "https://image.tmdb.org/t/p/original/zu6B1YDz0Wc5R7suzvuf36BJDr3.jpg"
+      },
+      "Michel Issa Rubio": {
+        "id": 1820201,
+        "character": "Dancer",
+        "profile_path": "https://image.tmdb.org/t/p/original/dy6huJc4XluH3tCpcuDxadOjGgQ.jpg"
+      },
+      "Romy Sanchez": {
+        "id": 2863742,
+        "character": "Dancer",
+        "profile_path": "https://image.tmdb.org/t/p/original/oQzRow5SfJlqb6png3qBeIykCxx.jpg"
+      },
+      "Tessa Tamura": {
+        "id": 2739567,
+        "character": "Dancer",
+        "profile_path": "https://image.tmdb.org/t/p/original/AcIh3A5eKBZ84tFIiXmaFbmE1Ee.jpg"
+      },
+      "Megan Serena Trainer": {
+        "id": 2557041,
+        "character": "Dancer",
+        "profile_path": "https://image.tmdb.org/t/p/original/zcbXgZLpqatenya4LdG1lej6ISZ.jpg"
+      },
+      "Teya Wild": {
+        "id": 1398169,
+        "character": "Dancer",
+        "profile_path": "https://image.tmdb.org/t/p/original/hHQVY2FsbDLDjH9oWmhQC6b0hDk.jpg"
+      }
+    }
+  },
   "Christmas Eve in Miller's Point": {
     "id": 1073650,
     "plex": true,
@@ -15780,7 +16219,7 @@
   "Jingle Jangle": {
     "id": 622855,
     "plex": false,
-    "watched": 2020,
+    "watched": [2020, 2026],
     "added": 2020,
     "poster_path": "https://image.tmdb.org/t/p/original/5RbyHIVydD3Krmec1LlUV7rRjet.jpg",
     "title": "Jingle Jangle: A Christmas Journey",
@@ -16719,8 +17158,8 @@
     "imdb_score": "6.5/10",
     "rt_score": "46%",
     "meta_score": "50/100",
-    "platforms": ["BBC iPlayer", "Amazon Prime Video", "Plex"],
-    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
+    "platforms": ["BBC iPlayer", "Netflix", "Amazon Prime Video", "Plex"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/rK1KljqmbvO9HQa1PBFLILWah72.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Paul Feig",
     "cast": {
       "Emilia Clarke": {
@@ -16741,7 +17180,7 @@
       "Emma Thompson": {
         "id": 7056,
         "character": "Petra Andrich",
-        "profile_path": "https://image.tmdb.org/t/p/original/zQ0hWHh3tzaOOziPbABQI8s9WCu.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/xVrrH7dAoeotune3TWjv5Tr3F3U.jpg"
       },
       "Lydia Leonard": {
         "id": 82807,
@@ -18301,7 +18740,7 @@
       "Emma Thompson": {
         "id": 7056,
         "character": "Karen",
-        "profile_path": "https://image.tmdb.org/t/p/original/zQ0hWHh3tzaOOziPbABQI8s9WCu.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/xVrrH7dAoeotune3TWjv5Tr3F3U.jpg"
       },
       "Liam Neeson": {
         "id": 3896,
@@ -19930,7 +20369,7 @@
     "rt_score": "50%",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Bill Speers", "Toby Shelton", "Jun Falkenstein", "Alex Mann", "Bradley Raymond", "Toby Shelton"],
+    "director": ["Bill Speers", "Toby Shelton", "Bradley Raymond", "Jun Falkenstein", "Alex Mann", "Toby Shelton"],
     "cast": {
       "Kelsey Grammer": {
         "id": 7090,
@@ -22211,6 +22650,168 @@
         "id": 2597335,
         "character": "Minor Role (uncredited)",
         "profile_path": "https://image.tmdb.org/t/p/original/wbftX5szA2gFb2yk3POgPJc0sn6.jpg"
+      }
+    }
+  },
+  "National Lampoon's Christmas Vacation": {
+    "id": 5825,
+    "plex": true,
+    "watched": 2026,
+    "added": 2026,
+    "poster_path": "https://image.tmdb.org/t/p/original/oat42hUw8XzKYUmfy0YLAxYd484.jpg",
+    "title": "National Lampoon's Christmas Vacation",
+    "released": "1989-11-30",
+    "duration": 97,
+    "imdb_id": "tt0097958",
+    "vote_average": "7.2",
+    "overview": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon.",
+    "genres": "Comedy",
+    "imdb_score": "7.5/10",
+    "rt_score": "72%",
+    "meta_score": "49/100",
+    "platforms": "Plex",
+    "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
+    "director": "Jeremiah S. Chechik",
+    "cast": {
+      "Chevy Chase": {
+        "id": 54812,
+        "character": "Clark Griswold",
+        "profile_path": "https://image.tmdb.org/t/p/original/A1X2BvR8vEXvwXdJa5uYAYVCO2k.jpg"
+      },
+      "Beverly D'Angelo": {
+        "id": 821,
+        "character": "Ellen Griswold",
+        "profile_path": "https://image.tmdb.org/t/p/original/8fYQIA8dAaA4GOTxOFSKIvTqzi.jpg"
+      },
+      "Juliette Lewis": {
+        "id": 3196,
+        "character": "Audrey Griswold",
+        "profile_path": "https://image.tmdb.org/t/p/original/sSGCW01aUsYlVQhuk3XSY7cl6Ww.jpg"
+      },
+      "Johnny Galecki": {
+        "id": 16478,
+        "character": "Rusty Griswold",
+        "profile_path": "https://image.tmdb.org/t/p/original/5zTHvvKpR9VUkzHxGnbrdB51Kyc.jpg"
+      },
+      "John Randolph": {
+        "id": 18649,
+        "character": "Clark Griswold Sr.",
+        "profile_path": "https://image.tmdb.org/t/p/original/lJzBpptZD3d39y9WpNk7i7ibvOc.jpg"
+      },
+      "Diane Ladd": {
+        "id": 6587,
+        "character": "Nora",
+        "profile_path": "https://image.tmdb.org/t/p/original/l09hDywACsXFkmSy7d8V2YJiRNW.jpg"
+      },
+      "E.G. Marshall": {
+        "id": 5249,
+        "character": "Art",
+        "profile_path": "https://image.tmdb.org/t/p/original/psimeVoRk64DV7UNm4cLQylRFy2.jpg"
+      },
+      "Doris Roberts": {
+        "id": 45863,
+        "character": "Francis",
+        "profile_path": "https://image.tmdb.org/t/p/original/bfJjsAKKRqUhm1lh2QC8u2atrov.jpg"
+      },
+      "Julia Louis-Dreyfus": {
+        "id": 15886,
+        "character": "Margo Chester",
+        "profile_path": "https://image.tmdb.org/t/p/original/iEfHQNrVbVFesDPjdySom9nqsFg.jpg"
+      },
+      "Randy Quaid": {
+        "id": 1811,
+        "character": "Cousin Eddie",
+        "profile_path": "https://image.tmdb.org/t/p/original/rGWvDokcMLIwck10dKIutSoTM9r.jpg"
+      },
+      "Miriam Flynn": {
+        "id": 35109,
+        "character": "Cousin Catherine",
+        "profile_path": "https://image.tmdb.org/t/p/original/8o4nFOpCPrgJRhrUMHoouT1E9X3.jpg"
+      },
+      "Mae Questel": {
+        "id": 58530,
+        "character": "Aunt Bethany",
+        "profile_path": "https://image.tmdb.org/t/p/original/zfp1CPl6YSY8gQIv1syr1mn8UMM.jpg"
+      },
+      "Nicholas Guest": {
+        "id": 36821,
+        "character": "Todd Chester",
+        "profile_path": "https://image.tmdb.org/t/p/original/dSA11Xw5JX7uJ3SSFWc1eimtoY4.jpg"
+      },
+      "Cody Burger": {
+        "id": 45864,
+        "character": "Rocky",
+        "profile_path": "https://image.tmdb.org/t/p/original/oat42hUw8XzKYUmfy0YLAxYd484.jpg"
+      },
+      "Ellen Hamilton Latzen": {
+        "id": 45865,
+        "character": "Ruby Sue",
+        "profile_path": "https://image.tmdb.org/t/p/original/vy6vtjiFleUTaNoigSBpg8gg0We.jpg"
+      },
+      "William Hickey": {
+        "id": 21282,
+        "character": "Uncle Lewis",
+        "profile_path": "https://image.tmdb.org/t/p/original/sqqmvSkDK6vDNrmEgUAjzWztg9c.jpg"
+      },
+      "Sam McMurray": {
+        "id": 5176,
+        "character": "Bill",
+        "profile_path": "https://image.tmdb.org/t/p/original/pbZSG0hprUcRkUF3q4NUUzvQX3E.jpg"
+      },
+      "Nicolette Scorsese": {
+        "id": 106731,
+        "character": "Mary",
+        "profile_path": "https://image.tmdb.org/t/p/original/i0PWIBj2dZQm76uepLhMO1188HS.jpg"
+      },
+      "Keith MacKechnie": {
+        "id": 239021,
+        "character": "Delivery Boy",
+        "profile_path": "https://image.tmdb.org/t/p/original/hJmHkQBYOSAewwZOcJVtyafDne8.jpg"
+      },
+      "Brian Doyle-Murray": {
+        "id": 1535,
+        "character": "Frank Shirley",
+        "profile_path": "https://image.tmdb.org/t/p/original/3RFH00449ppcwA0tkD1uqDvP865.jpg"
+      },
+      "Natalija Nogulich": {
+        "id": 65017,
+        "character": "Helen Shirley",
+        "profile_path": "https://image.tmdb.org/t/p/original/axKrCucnVBd3Jdgrmse0GNlbaeC.jpg"
+      },
+      "Tony Epper": {
+        "id": 161285,
+        "character": "Bozo #1",
+        "profile_path": "https://image.tmdb.org/t/p/original/bIFX8XhlrDdO5vhr9selbFD5cz5.jpg"
+      },
+      "Billy Hank Hooker": {
+        "id": 2299954,
+        "character": "Bozo #2",
+        "profile_path": "https://image.tmdb.org/t/p/original/oat42hUw8XzKYUmfy0YLAxYd484.jpg"
+      },
+      "Alexander Folk": {
+        "id": 9299,
+        "character": "SWAT Officer",
+        "profile_path": "https://image.tmdb.org/t/p/original/3cqtgkwDeSuM8aRPEavvPLXZ0H0.jpg"
+      },
+      "Jeremy Roberts": {
+        "id": 15372,
+        "character": "Cop",
+        "profile_path": "https://image.tmdb.org/t/p/original/rzfw2DlAljEsgeWmHHWVwZnMtvj.jpg"
+      },
+      "Woody Weaver": {
+        "id": 2439899,
+        "character": "Cop",
+        "profile_path": "https://image.tmdb.org/t/p/original/oat42hUw8XzKYUmfy0YLAxYd484.jpg"
+      },
+      "Michael Kaufman": {
+        "id": 1656369,
+        "character": "Young Executive",
+        "profile_path": "https://image.tmdb.org/t/p/original/oat42hUw8XzKYUmfy0YLAxYd484.jpg"
+      },
+      "Doug Llewelyn": {
+        "id": 178650,
+        "character": "Parade Announcer (voice)",
+        "profile_path": "https://image.tmdb.org/t/p/original/oat42hUw8XzKYUmfy0YLAxYd484.jpg"
       }
     }
   },
@@ -26831,7 +27432,7 @@
     "duration": 108,
     "imdb_id": "tt0089961",
     "vote_average": "6.3",
-    "overview": "In ancient times, a man named Claus, who delivers toys in his small village, fulfils his destiny to become Santa Claus after meeting an expert toy-making elf, Patch, in the North Pole. In the present day, Santa Claus has become overwhelmed by his workload, and the disgruntled Patch flees the workshop to New York City. There, Patch unknowingly threatens the fate of Christmas by taking a job at a failing toy company run by a scheming businessman.",
+    "overview": "In ancient times, a man named Claus, who delivers toys in his small village, fulfills his destiny to become Santa Claus after meeting an expert toy-making elf, Patch, in the North Pole. In the present day, Santa Claus has become overwhelmed by his workload, and the disgruntled Patch flees the workshop to New York City. There, Patch unknowingly threatens the fate of Christmas by taking a job at a failing toy company run by a scheming businessman.",
     "genres": ["Family", "Fantasy", "Adventure"],
     "imdb_score": "6.3/10",
     "rt_score": "22%",
@@ -32772,7 +33373,7 @@
     "rt_score": "90%",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
-    "director": ["Jules Bass", "Arthur Rankin Jr."],
+    "director": ["Arthur Rankin Jr.", "Jules Bass"],
     "cast": {
       "Shirley Booth": {
         "id": 113284,
