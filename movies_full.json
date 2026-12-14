@@ -1359,7 +1359,7 @@
     "released": "1958-12-25",
     "duration": 106,
     "imdb_id": "tt0051406",
-    "vote_average": "6.5",
+    "vote_average": "6.6",
     "overview": "Gillian Holroyd, a modern-day witch, becomes smitten with her handsome upstairs neighbor, Shep Henderson. Using her magical powers, she casts a love spell on him, only to face unexpected complications when genuine feelings emerge, threatening her supernatural abilities.",
     "genres": ["Comedy", "Fantasy", "Romance"],
     "imdb_score": "6.8/10",
@@ -9324,7 +9324,7 @@
       "Christina Milian": {
         "id": 37936,
         "character": "Kalia",
-        "profile_path": "https://image.tmdb.org/t/p/original/sdqxXFK7RHFhXAMUemBHy9vxh4N.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/u49HmLUgZ4I8yeozWBsKLyao0Gw.jpg"
       },
       "Rachelle Wood": {
         "id": 207574,
@@ -13761,7 +13761,7 @@
     "released": "2026-12-02",
     "duration": 107,
     "imdb_id": "tt34691287",
-    "vote_average": "6.2",
+    "vote_average": "6.3",
     "overview": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
     "genres": ["Romance", "Comedy", "Fantasy"],
     "platforms": "Netflix",
@@ -19805,7 +19805,7 @@
       "Christina Milian": {
         "id": 37936,
         "character": "Layla",
-        "profile_path": "https://image.tmdb.org/t/p/original/sdqxXFK7RHFhXAMUemBHy9vxh4N.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/u49HmLUgZ4I8yeozWBsKLyao0Gw.jpg"
       },
       "Devale Ellis": {
         "id": 1996085,
@@ -20369,7 +20369,7 @@
     "rt_score": "50%",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Bill Speers", "Toby Shelton", "Jun Falkenstein", "Alex Mann", "Bradley Raymond", "Toby Shelton"],
+    "director": ["Alex Mann", "Toby Shelton", "Jun Falkenstein", "Bradley Raymond", "Bill Speers", "Toby Shelton"],
     "cast": {
       "Kelsey Grammer": {
         "id": 7090,
@@ -22818,7 +22818,7 @@
   "Natitvity!": {
     "id": 49522,
     "plex": false,
-    "watched": [2021, 2022, 2024],
+    "watched": [2021, 2022, 2024, 2026],
     "added": 2021,
     "poster_path": "https://image.tmdb.org/t/p/original/2APY35DdgOmQIJlVpnjI7Kanjyb.jpg",
     "title": "Nativity!",
