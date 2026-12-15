@@ -2720,8 +2720,8 @@
     "genres": ["Animation", "Family", "Comedy", "TV Movie"],
     "imdb_score": "8.3/10",
     "rt_score": "94%",
-    "platforms": "Apple TV",
-    "logo_paths": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
+    "platforms": ["Amazon Prime Video", "Apple TV"],
+    "logo_paths": ["/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"],
     "director": "Bill Melendez",
     "cast": {
       "Peter Robbins": {
@@ -7779,7 +7779,7 @@
     "released": "1982-12-17",
     "duration": 188,
     "imdb_id": "tt0083922",
-    "vote_average": "7.8",
+    "vote_average": "7.7",
     "overview": "As children in the loving Ekdahl family, Fanny and Alexander enjoy a happy life with their parents, who run a theater company. After their father dies unexpectedly, however, the siblings end up in a joyless home when their mother, Emilie, marries a stern bishop. The bleak situation gradually grows worse as the bishop becomes more controlling, but dedicated relatives make a valiant attempt to aid Emilie, Fanny and Alexander.",
     "genres": ["Fantasy", "Drama", "Mystery"],
     "imdb_score": "8.1/10",
@@ -10536,7 +10536,7 @@
       "Lena Dunham": {
         "id": 139135,
         "character": "Carson",
-        "profile_path": "https://image.tmdb.org/t/p/original/nRMeKctDpp5vgYCbrFXEmrAch6k.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/qII1QOuKOiGUT5OxDf7c90bakYA.jpg"
       },
       "Joe Swanberg": {
         "id": 40863,
@@ -13761,7 +13761,7 @@
     "released": "2026-12-02",
     "duration": 107,
     "imdb_id": "tt34691287",
-    "vote_average": "6.3",
+    "vote_average": "6.2",
     "overview": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
     "genres": ["Romance", "Comedy", "Fantasy"],
     "platforms": "Netflix",
@@ -20369,7 +20369,7 @@
     "rt_score": "50%",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Alex Mann", "Toby Shelton", "Jun Falkenstein", "Bradley Raymond", "Bill Speers", "Toby Shelton"],
+    "director": ["Bill Speers", "Toby Shelton", "Jun Falkenstein", "Alex Mann", "Bradley Raymond", "Toby Shelton"],
     "cast": {
       "Kelsey Grammer": {
         "id": 7090,
@@ -21752,7 +21752,7 @@
     "duration": 86,
     "imdb_id": "tt0104940",
     "vote_average": "7.5",
-    "overview": "'Tis the season for love, laughter, and one of the most cherished stories of all time! Join Kermit the Frog, Miss Piggy, and all the hilarious Muppets in this merry, magical version of Charles Dickens' classic tale of Ebenezer Scrooge, miser extraordinaire. One fateful Christmas Eve, Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, these Spirits open Scrooge's eyes --- and his heart --- to the true meaning of Christmas.",
+    "overview": "The Muppets' rendition of Charles Dickens' classic tale puts a unique twist on that fateful Christmas Eve, when Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes --- and his heart --- to the true meaning of Christmas.",
     "genres": ["Music", "Comedy", "Family", "Fantasy", "Drama"],
     "imdb_score": "7.8/10",
     "rt_score": "79%",
@@ -25882,8 +25882,8 @@
     "imdb_score": "6.6/10",
     "rt_score": "55%",
     "meta_score": "61/100",
-    "platforms": "Plex",
-    "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
+    "platforms": ["Amazon Prime Video", "Plex"],
+    "logo_paths": ["/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Robert Zemeckis",
     "cast": {
       "Tom Hanks": {
@@ -28789,7 +28789,7 @@
     "released": "1970-11-05",
     "duration": 114,
     "imdb_id": "tt0066344",
-    "vote_average": "6.8",
+    "vote_average": "6.9",
     "overview": "A musical adaptation of Charles Dickens' classic ghost tale starring Albert Finney.",
     "genres": ["Fantasy", "Drama", "Family"],
     "imdb_score": "7.5/10",
@@ -32305,7 +32305,7 @@
     "released": "2008-05-21",
     "duration": 152,
     "imdb_id": "tt0993789",
-    "vote_average": "6.8",
+    "vote_average": "6.7",
     "overview": "When their regal matriarch falls ill, the troubled Vuillard family come together for a hesitant Christmastime reunion. Among them is rebellious ne'er-do-well Henri and the uptight Elizabeth. Together under the same roof for the first time in many years, their intricate, long denied resentments and yearnings emerge again.",
     "genres": ["Comedy", "Drama"],
     "imdb_score": "7.0/10",
@@ -33010,7 +33010,7 @@
       "Sandra Bullock": {
         "id": 18277,
         "character": "Lucy Eleanor Moderatz",
-        "profile_path": "https://image.tmdb.org/t/p/original/kBzlRpZoINxm8LornlnPsKvBcHt.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/5pyso6iXs4nGz55tCOU6AfmPspZ.jpg"
       },
       "Bill Pullman": {
         "id": 8984,
