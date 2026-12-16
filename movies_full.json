@@ -1359,7 +1359,7 @@
     "released": "1958-12-25",
     "duration": 106,
     "imdb_id": "tt0051406",
-    "vote_average": "6.6",
+    "vote_average": "6.5",
     "overview": "Gillian Holroyd, a modern-day witch, becomes smitten with her handsome upstairs neighbor, Shep Henderson. Using her magical powers, she casts a love spell on him, only to face unexpected complications when genuine feelings emerge, threatening her supernatural abilities.",
     "genres": ["Comedy", "Fantasy", "Romance"],
     "imdb_score": "6.8/10",
@@ -2720,8 +2720,8 @@
     "genres": ["Animation", "Family", "Comedy", "TV Movie"],
     "imdb_score": "8.3/10",
     "rt_score": "94%",
-    "platforms": ["Amazon Prime Video", "Apple TV"],
-    "logo_paths": ["/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"],
+    "platforms": "Apple TV",
+    "logo_paths": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png",
     "director": "Bill Melendez",
     "cast": {
       "Peter Robbins": {
@@ -6697,8 +6697,8 @@
     "imdb_score": "7.1/10",
     "rt_score": "85%",
     "meta_score": "66/100",
-    "platforms": "Plex",
-    "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
+    "platforms": ["ITVX", "Plex"],
+    "logo_paths": ["/nIViE3wOPV5Jyv45T7hetHyG6iS.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Jon Favreau",
     "cast": {
       "Will Ferrell": {
@@ -12418,7 +12418,7 @@
     "cast": {
       "Macaulay Culkin": {
         "id": 11510,
-        "character": "Kevn",
+        "character": "The Globglogabgalab",
         "profile_path": "https://image.tmdb.org/t/p/original/5We9Y4zUJ5TUnRgfmkzWQx0mLIF.jpg"
       },
       "Joe Pesci": {
@@ -12443,7 +12443,7 @@
       },
       "Brenda Fricker": {
         "id": 18345,
-        "character": "Pigeon Lady",
+        "character": "Pigeon Lady ( did you poop today?)",
         "profile_path": "https://image.tmdb.org/t/p/original/qE1d7gjcH0dvrS5RViNmagCjb85.jpg"
       },
       "Tim Curry": {
@@ -14231,7 +14231,7 @@
     "released": "1947-04-17",
     "duration": 115,
     "imdb_id": "tt0039502",
-    "vote_average": "7.2",
+    "vote_average": "7.1",
     "overview": "A New Yorker hobo moves into a mansion and along the way he gathers friends to live in the house with him. Before he knows it, he is living with the actual home owners.",
     "genres": ["Comedy", "Romance", "Music"],
     "imdb_score": "7.6/10",
@@ -19392,7 +19392,7 @@
       "Rebecca Staab": {
         "id": 88168,
         "character": "Barb Lin",
-        "profile_path": "https://image.tmdb.org/t/p/original/AavKqTvgAjqoJHFc4xOipmZJXiV.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/2wF9Bu7F9jclCn64xEpo1fqIPsD.jpg"
       },
       "Harry Shum Jr.": {
         "id": 232499,
@@ -25882,8 +25882,8 @@
     "imdb_score": "6.6/10",
     "rt_score": "55%",
     "meta_score": "61/100",
-    "platforms": ["Amazon Prime Video", "Plex"],
-    "logo_paths": ["/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
+    "platforms": ["Netflix", "Amazon Prime Video", "Plex"],
+    "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Robert Zemeckis",
     "cast": {
       "Tom Hanks": {
@@ -26969,7 +26969,7 @@
       "Gary Peebles": {
         "id": 2260935,
         "character": "Guard",
-        "profile_path": "https://image.tmdb.org/t/p/original/mSjrV4nWtAWxmFG61zJIsHtbMld.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/iMdAuMbSeVohbLVCBFrdQs0f53e.jpg"
       },
       "Marti Matulis": {
         "id": 1287088,
@@ -28789,7 +28789,7 @@
     "released": "1970-11-05",
     "duration": 114,
     "imdb_id": "tt0066344",
-    "vote_average": "6.9",
+    "vote_average": "6.8",
     "overview": "A musical adaptation of Charles Dickens' classic ghost tale starring Albert Finney.",
     "genres": ["Fantasy", "Drama", "Family"],
     "imdb_score": "7.5/10",
@@ -29002,7 +29002,7 @@
       "Graham Armitage": {
         "id": 202288,
         "character": "Party Guest (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/original/kp2DD3CxcuAqELpdWgO8FciidFR.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/4pfoYiHv0MeTQSdWYYLKyvBMmbx.jpg"
       },
       "James Cossins": {
         "id": 33109,
