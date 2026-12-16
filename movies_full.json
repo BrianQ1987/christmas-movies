@@ -2287,7 +2287,7 @@
     "vote_average": "4.5",
     "overview": "A group of sorority pledges are stalked by a stranger during their Christmas break. That is until the young women discover that the killer is part of an underground campus conspiracy.",
     "genres": ["Horror", "Mystery"],
-    "imdb_score": "3.5/10",
+    "imdb_score": "3.6/10",
     "rt_score": "40%",
     "meta_score": "49/100",
     "platforms": ["Netflix", "Amazon Prime Video", "Disney Plus", "Plex"],
@@ -3225,7 +3225,7 @@
     "released": "2024-11-08",
     "duration": 107,
     "imdb_id": "tt25052668",
-    "vote_average": "5.3",
+    "vote_average": "5.2",
     "overview": "A family gathers on Christmas Eve for what could be the last holiday in their ancestral home. As the night wears on and tensions arise, one of the teenagers sneaks out with her friends to claim the wintry suburb for her own.",
     "genres": ["Drama", "Comedy"],
     "imdb_score": "5.5/10",
@@ -3659,7 +3659,7 @@
       "Neal Dodd": {
         "id": 1329836,
         "character": "Minister (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/original/nTrumh0ynfCuB8AT0DxRAgtXvOI.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/7EXeBO21llG7f3wy5oHmJvqOdy.jpg"
       },
       "Eddie Dunn": {
         "id": 133342,
@@ -5420,7 +5420,7 @@
       "Jamie Lee Curtis": {
         "id": 8944,
         "character": "Nora Krank",
-        "profile_path": "https://image.tmdb.org/t/p/original/eWKubKAAssRzmFwCZKh1mdYqGCH.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/eb0lIt32WwrjtCULe5z6l9eBf06.jpg"
       },
       "Dan Aykroyd": {
         "id": 707,
@@ -9584,7 +9584,7 @@
     "duration": 106,
     "imdb_id": "tt0087363",
     "vote_average": "7.1",
-    "overview": "After receiving an exotic small animal as a Christmas gift, a young man inadvertently breaks three important rules concerning his new pet, which unleashes a horde of malevolently mischievous creatures on a small town.",
+    "overview": "A struggling inventor gifts his son a mysterious creature for Christmas, warning him to follow three strict care rules. Once those rules are broken, the adorable pet spawns a horde of mischievous, reptilian monsters that tear apart their quiet town on Christmas Eve.",
     "genres": ["Fantasy", "Horror", "Comedy"],
     "imdb_score": "7.3/10",
     "rt_score": "87%",
@@ -10139,7 +10139,7 @@
       "Pom Klementieff": {
         "id": 139820,
         "character": "Mantis",
-        "profile_path": "https://image.tmdb.org/t/p/original/hfUKAI2kXTMMWjno0i4sLPJud5N.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/6Jih1fz178231Ne1eg3WNBQ9vnJ.jpg"
       },
       "Vin Diesel": {
         "id": 12835,
@@ -10825,7 +10825,7 @@
     "released": "2023-10-27",
     "duration": 133,
     "imdb_id": "tt14849194",
-    "vote_average": "7.6",
+    "vote_average": "7.7",
     "overview": "A curmudgeonly instructor at a New England prep school is forced to remain on campus during Christmas break to babysit the handful of students with nowhere to go. Eventually, he forms an unlikely bond with one of them — a damaged, brainy troublemaker — and with the school’s head cook, who has just lost a son in Vietnam.",
     "genres": ["Drama", "Comedy"],
     "imdb_score": "7.9/10",
@@ -18326,8 +18326,8 @@
     "imdb_score": "7.7/10",
     "rt_score": "95%",
     "meta_score": "91/100",
-    "platforms": "Plex",
-    "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
+    "platforms": ["BBC iPlayer", "Plex"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Greta Gerwig",
     "cast": {
       "Saoirse Ronan": {
@@ -18740,7 +18740,7 @@
       "Emma Thompson": {
         "id": 7056,
         "character": "Karen",
-        "profile_path": "https://image.tmdb.org/t/p/original/xVrrH7dAoeotune3TWjv5Tr3F3U.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/zQ0hWHh3tzaOOziPbABQI8s9WCu.jpg"
       },
       "Liam Neeson": {
         "id": 3896,
@@ -20369,7 +20369,7 @@
     "rt_score": "50%",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Bill Speers", "Toby Shelton", "Jun Falkenstein", "Alex Mann", "Bradley Raymond", "Toby Shelton"],
+    "director": ["Alex Mann", "Toby Shelton", "Jun Falkenstein", "Bradley Raymond", "Bill Speers", "Toby Shelton"],
     "cast": {
       "Kelsey Grammer": {
         "id": 7090,
@@ -23970,7 +23970,7 @@
       "Joseph Gordon-Levitt": {
         "id": 24045,
         "character": "Ethan",
-        "profile_path": "https://image.tmdb.org/t/p/original/z2FA8js799xqtfiFjBTicFYdfk.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/dhv9f3AaozOjpvjAwVzOWlmmT2V.jpg"
       },
       "Seth Rogen": {
         "id": 19274,
@@ -31836,7 +31836,7 @@
       "Jamie Lee Curtis": {
         "id": 8944,
         "character": "Ophelia",
-        "profile_path": "https://image.tmdb.org/t/p/original/eWKubKAAssRzmFwCZKh1mdYqGCH.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/eb0lIt32WwrjtCULe5z6l9eBf06.jpg"
       },
       "Paul Gleason": {
         "id": 7675,
