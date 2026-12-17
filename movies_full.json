@@ -6073,8 +6073,8 @@
     "imdb_score": "5.1/10",
     "rt_score": "6%",
     "meta_score": "28/100",
-    "platforms": ["Netflix", "Amazon Prime Video", "Disney Plus"],
-    "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "/5eZ872CghnHFLB1j8grszbrx0dx.png"],
+    "platforms": ["Netflix", "Amazon Prime Video"],
+    "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"],
     "director": "John Whitesell",
     "cast": {
       "Danny DeVito": {
@@ -7902,7 +7902,7 @@
       "Carl Billquist": {
         "id": 139088,
         "character": "Police Superintendent Jespersson",
-        "profile_path": "https://image.tmdb.org/t/p/original/v6IPM42oFBKwp4QTU5ajlV6r0LA.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/b6dacQtnsBOcfPda7R0SfH58cJJ.jpg"
       },
       "Axel Düberg": {
         "id": 48574,
@@ -12227,7 +12227,7 @@
       "Gerry Becker": {
         "id": 19468,
         "character": "Officer #1",
-        "profile_path": "https://image.tmdb.org/t/p/original/il1r1Iym5WFJyo8SQon60aqu4nC.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/qU9Zh8AFTgAIx623j5bFb3Lba7L.jpg"
       },
       "Victor Cole": {
         "id": 2021322,
@@ -12448,7 +12448,7 @@
       },
       "Tim Curry": {
         "id": 13472,
-        "character": "Mr. Hector",
+        "character": "Concierge",
         "profile_path": "https://image.tmdb.org/t/p/original/8ZsGg3N3OZgxshqLOtA2kl5ckOP.jpg"
       },
       "Devin Ratray": {
@@ -12488,7 +12488,7 @@
       },
       "Dana Ivey": {
         "id": 13314,
-        "character": "Hester Stone",
+        "character": "Desk Clerk",
         "profile_path": "https://image.tmdb.org/t/p/original/oQEeRwEb9w4TuSVp334OP9z6Ljm.jpg"
       },
       "Eddie Bracken": {
@@ -17782,7 +17782,7 @@
     "released": "1949-03-10",
     "duration": 121,
     "imdb_id": "tt0041594",
-    "vote_average": "7.4",
+    "vote_average": "7.3",
     "overview": "Four sisters come of age in America in the aftermath of the Civil War.",
     "genres": ["Romance", "Drama", "Family"],
     "imdb_score": "7.2/10",
@@ -20369,7 +20369,7 @@
     "rt_score": "50%",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Bill Speers", "Toby Shelton", "Jun Falkenstein", "Alex Mann", "Bradley Raymond", "Toby Shelton"],
+    "director": ["Bill Speers", "Toby Shelton", "Bradley Raymond", "Jun Falkenstein", "Alex Mann", "Toby Shelton"],
     "cast": {
       "Kelsey Grammer": {
         "id": 7090,
@@ -27356,7 +27356,7 @@
     "duration": 52,
     "imdb_id": "tt0058536",
     "vote_average": "7.4",
-    "overview": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector. They run into the Abominable Snowman and find a whole island of misfit toys. Rudolph vows to see if he can get Santa to help the toys, and he goes back to the North Pole on Christmas Eve. But Santa's sleigh is fogged in. But when Santa looks over Rudolph, he gets a very bright idea...",
+    "overview": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector.",
     "genres": ["Animation", "Family", "Adventure", "Fantasy"],
     "imdb_score": "8.0/10",
     "rt_score": "95%",
