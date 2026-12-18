@@ -27,7 +27,7 @@
       "Neil Patrick Harris": {
         "id": 41686,
         "character": "Adult Jake Doyle / Narrator",
-        "profile_path": "https://image.tmdb.org/t/p/original/r2twLWLwDpKJ7JyhWsD1YsL7rJV.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/rpdnM30mpwVapsQhwV2dLNEmFEL.jpg"
       },
       "Steve Zahn": {
         "id": 18324,
@@ -880,7 +880,7 @@
     "plex": false,
     "watched": 2020,
     "added": 2020,
-    "poster_path": "https://image.tmdb.org/t/p/original/yF7SNheAGWavNnjbAronedwjC1N.jpg",
+    "poster_path": "https://image.tmdb.org/t/p/original/brELZkSbkLrcCXJ0xt5hQUMXhut.jpg",
     "title": "Arthur Christmas",
     "released": "2011-11-10",
     "duration": 97,
@@ -1003,7 +1003,7 @@
       "Kevin Cecil": {
         "id": 1213320,
         "character": "Elf (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/yF7SNheAGWavNnjbAronedwjC1N.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/brELZkSbkLrcCXJ0xt5hQUMXhut.jpg"
       },
       "Kevin Eldon": {
         "id": 39185,
@@ -1023,7 +1023,7 @@
       "Pete Jack": {
         "id": 1723939,
         "character": "Elf (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/yF7SNheAGWavNnjbAronedwjC1N.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/brELZkSbkLrcCXJ0xt5hQUMXhut.jpg"
       },
       "Danny John-Jules": {
         "id": 115787,
@@ -1043,7 +1043,7 @@
       "Seamus Malone": {
         "id": 1454715,
         "character": "Elf (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/yF7SNheAGWavNnjbAronedwjC1N.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/brELZkSbkLrcCXJ0xt5hQUMXhut.jpg"
       },
       "Kris Pearn": {
         "id": 1046494,
@@ -1053,7 +1053,7 @@
       "Alan Short": {
         "id": 1457505,
         "character": "Elf (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/yF7SNheAGWavNnjbAronedwjC1N.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/brELZkSbkLrcCXJ0xt5hQUMXhut.jpg"
       },
       "Sarah Smith": {
         "id": 208113,
@@ -1068,12 +1068,12 @@
       "Ryan Patrick Donahoe": {
         "id": 1723940,
         "character": "Pedro (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/yF7SNheAGWavNnjbAronedwjC1N.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/brELZkSbkLrcCXJ0xt5hQUMXhut.jpg"
       },
       "Finlay Duff": {
         "id": 1723941,
         "character": "French Boy (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/yF7SNheAGWavNnjbAronedwjC1N.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/brELZkSbkLrcCXJ0xt5hQUMXhut.jpg"
       },
       "Rich Hall": {
         "id": 131512,
@@ -1088,7 +1088,7 @@
       "Donnie Long": {
         "id": 1723942,
         "character": "Reporter (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/yF7SNheAGWavNnjbAronedwjC1N.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/brELZkSbkLrcCXJ0xt5hQUMXhut.jpg"
       },
       "Jerry Lambert": {
         "id": 61113,
@@ -1108,7 +1108,7 @@
       "Ian Ashpitel": {
         "id": 1233367,
         "character": "UNFITA OPS (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/yF7SNheAGWavNnjbAronedwjC1N.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/brELZkSbkLrcCXJ0xt5hQUMXhut.jpg"
       },
       "Julia Davis": {
         "id": 1836,
@@ -4665,7 +4665,7 @@
       "Melinda Dillon": {
         "id": 4778,
         "character": "Mother",
-        "profile_path": "https://image.tmdb.org/t/p/original/biM3R6qURBprG9U8tIvpOk8WjOw.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/xOBEsfiszsXefeE5n031pMNQCcI.jpg"
       },
       "Darren McGavin": {
         "id": 7333,
@@ -7785,8 +7785,8 @@
     "imdb_score": "8.1/10",
     "rt_score": "100%",
     "meta_score": "100/100",
-    "platforms": ["BBC iPlayer", "Plex"],
-    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
+    "platforms": ["BBC iPlayer", "BBC iPlayer", "Plex"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Ingmar Bergman",
     "cast": {
       "Pernilla Allwin": {
@@ -9828,7 +9828,7 @@
         "character": "Robby the Robot (voice) (uncredited)",
         "profile_path": "https://image.tmdb.org/t/p/original/1sw4jELkh93AbxtQtOHLhULaCf7.jpg"
       },
-      "Dean Rader Duval": {
+      "Dean Rader-Duval": {
         "id": 1279744,
         "character": "Ron (uncredited)",
         "profile_path": "https://image.tmdb.org/t/p/original/pzZcVAnAdY6xRuWZqjv1DHUBxrf.jpg"
@@ -11290,8 +11290,8 @@
     "imdb_score": "7.0/10",
     "rt_score": "52%",
     "meta_score": "52/100",
-    "platforms": ["BBC iPlayer", "Netflix", "Amazon Prime Video"],
-    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/rK1KljqmbvO9HQa1PBFLILWah72.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"],
+    "platforms": ["BBC iPlayer", "Netflix", "Amazon Prime Video", "BBC iPlayer"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/rK1KljqmbvO9HQa1PBFLILWah72.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png"],
     "director": "Nancy Meyers",
     "cast": {
       "Cameron Diaz": {
@@ -11631,8 +11631,8 @@
     "genres": ["Comedy", "Romance", "Drama"],
     "imdb_score": "7.1/10",
     "meta_score": "63/100",
-    "platforms": "BBC iPlayer",
-    "logo_paths": "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png",
+    "platforms": ["BBC iPlayer", "BBC iPlayer"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png"],
     "director": "Don Hartman",
     "cast": {
       "Robert Mitchum": {
@@ -13374,7 +13374,7 @@
     "plex": true,
     "watched": [2020, 2021, 2023],
     "added": 2020,
-    "poster_path": "https://image.tmdb.org/t/p/original/8Cb5eOuidzi2l3oBA093WazikHR.jpg",
+    "poster_path": "https://image.tmdb.org/t/p/original/1WZbbPApEivA421gCOluuzMMKCk.jpg",
     "title": "How the Grinch Stole Christmas",
     "released": "2000-11-17",
     "duration": 105,
@@ -13477,7 +13477,7 @@
       "Michael Dahlen": {
         "id": 2156088,
         "character": "Customer",
-        "profile_path": "https://image.tmdb.org/t/p/original/8Cb5eOuidzi2l3oBA093WazikHR.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/1WZbbPApEivA421gCOluuzMMKCk.jpg"
       },
       "David Costabile": {
         "id": 82167,
@@ -13567,7 +13567,7 @@
       "Gavin Grazer": {
         "id": 38572,
         "character": "Yodeler",
-        "profile_path": "https://image.tmdb.org/t/p/original/8Cb5eOuidzi2l3oBA093WazikHR.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/1WZbbPApEivA421gCOluuzMMKCk.jpg"
       },
       "Walter Franks": {
         "id": 1214179,
@@ -13582,7 +13582,7 @@
       "Clayton Martinez": {
         "id": 2056078,
         "character": "Cook",
-        "profile_path": "https://image.tmdb.org/t/p/original/8Cb5eOuidzi2l3oBA093WazikHR.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/1WZbbPApEivA421gCOluuzMMKCk.jpg"
       },
       "Q'orianka Kilcher": {
         "id": 69225,
@@ -13602,12 +13602,12 @@
       "Grainger Esch": {
         "id": 2827735,
         "character": "Near Miss Who",
-        "profile_path": "https://image.tmdb.org/t/p/original/8Cb5eOuidzi2l3oBA093WazikHR.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/1WZbbPApEivA421gCOluuzMMKCk.jpg"
       },
       "Eva Burkley": {
         "id": 2084679,
         "character": "Pudding Chef",
-        "profile_path": "https://image.tmdb.org/t/p/original/8Cb5eOuidzi2l3oBA093WazikHR.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/1WZbbPApEivA421gCOluuzMMKCk.jpg"
       },
       "Rick Baker": {
         "id": 16178,
@@ -13617,7 +13617,7 @@
       "Bill Sturgeon": {
         "id": 1286358,
         "character": "Puppeteer",
-        "profile_path": "https://image.tmdb.org/t/p/original/8Cb5eOuidzi2l3oBA093WazikHR.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/1WZbbPApEivA421gCOluuzMMKCk.jpg"
       },
       "Mark Setrakian": {
         "id": 2360767,
@@ -13627,7 +13627,7 @@
       "Jurgen Heimann": {
         "id": 2468874,
         "character": "Puppeteer",
-        "profile_path": "https://image.tmdb.org/t/p/original/8Cb5eOuidzi2l3oBA093WazikHR.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/1WZbbPApEivA421gCOluuzMMKCk.jpg"
       },
       "Tim Blaney": {
         "id": 1036563,
@@ -13637,7 +13637,7 @@
       "Charles Croughwell": {
         "id": 9654,
         "character": "Balloon Who",
-        "profile_path": "https://image.tmdb.org/t/p/original/8Cb5eOuidzi2l3oBA093WazikHR.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/1WZbbPApEivA421gCOluuzMMKCk.jpg"
       },
       "Frank Welker": {
         "id": 15831,
@@ -14791,7 +14791,7 @@
       "Joel McHale": {
         "id": 74949,
         "character": "David Carruthers",
-        "profile_path": "https://image.tmdb.org/t/p/original/7iwIiaYhIPaiAyiaZOc2Gl1ZAY4.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/jFtqHLCrmGSIJtwdxloO3KM98iC.jpg"
       },
       "Katharine Isabelle": {
         "id": 27136,
@@ -14911,8 +14911,8 @@
     "imdb_score": "8.6/10",
     "rt_score": "94%",
     "meta_score": "89/100",
-    "platforms": "Plex",
-    "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
+    "platforms": ["ITVX", "Plex"],
+    "logo_paths": ["/nIViE3wOPV5Jyv45T7hetHyG6iS.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Frank Capra",
     "cast": {
       "James Stewart": {
@@ -17158,8 +17158,8 @@
     "imdb_score": "6.5/10",
     "rt_score": "46%",
     "meta_score": "50/100",
-    "platforms": ["BBC iPlayer", "Netflix", "Amazon Prime Video", "Plex"],
-    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/rK1KljqmbvO9HQa1PBFLILWah72.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
+    "platforms": ["BBC iPlayer", "Netflix", "Amazon Prime Video", "BBC iPlayer", "Plex"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/rK1KljqmbvO9HQa1PBFLILWah72.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Paul Feig",
     "cast": {
       "Emilia Clarke": {
@@ -17310,7 +17310,7 @@
       "Anna Calder-Marshall": {
         "id": 43543,
         "character": "Dora",
-        "profile_path": "https://image.tmdb.org/t/p/original/3SirMyLWytJDRRpgEZh8A5QRGOX.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/sqMiCiWSNxqdoSNauvUao2hGlD1.jpg"
       },
       "Leon Delroy Williams": {
         "id": 1695900,
@@ -18326,8 +18326,8 @@
     "imdb_score": "7.7/10",
     "rt_score": "95%",
     "meta_score": "91/100",
-    "platforms": ["BBC iPlayer", "Plex"],
-    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
+    "platforms": ["BBC iPlayer", "BBC iPlayer", "Plex"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Greta Gerwig",
     "cast": {
       "Saoirse Ronan": {
@@ -20369,7 +20369,7 @@
     "rt_score": "50%",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Bill Speers", "Toby Shelton", "Jun Falkenstein", "Alex Mann", "Bradley Raymond", "Toby Shelton"],
+    "director": ["Alex Mann", "Toby Shelton", "Jun Falkenstein", "Bradley Raymond", "Bill Speers", "Toby Shelton"],
     "cast": {
       "Kelsey Grammer": {
         "id": 7090,
@@ -20835,7 +20835,7 @@
     "released": "1955-12-14",
     "duration": 46,
     "imdb_id": "tt0048378",
-    "vote_average": "5.8",
+    "vote_average": "5.7",
     "overview": "One Kris Kringle, a department-store Santa Claus, causes quite a commotion by suggesting customers go to a rival store for their purchases. But this is nothing to the stir he causes by announcing that he is not merely a make-believe St. Nick, but the real thing.",
     "genres": ["TV Movie", "Family", "Drama", "Romance"],
     "imdb_score": "6.0/10",
@@ -22830,8 +22830,8 @@
     "genres": ["Comedy", "Family"],
     "imdb_score": "6.5/10",
     "rt_score": "54%",
-    "platforms": ["BBC iPlayer", "Netflix", "Disney Plus"],
-    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/rK1KljqmbvO9HQa1PBFLILWah72.png", "/5eZ872CghnHFLB1j8grszbrx0dx.png"],
+    "platforms": ["BBC iPlayer", "Netflix", "Disney Plus", "BBC iPlayer"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/rK1KljqmbvO9HQa1PBFLILWah72.png", "/5eZ872CghnHFLB1j8grszbrx0dx.png", "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png"],
     "director": "Debbie Isitt",
     "cast": {
       "Martin Freeman": {
@@ -23476,8 +23476,8 @@
     "genres": ["Comedy", "Family"],
     "imdb_score": "5.4/10",
     "rt_score": "33%",
-    "platforms": ["BBC iPlayer", "Amazon Prime Video", "Disney Plus"],
-    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "/5eZ872CghnHFLB1j8grszbrx0dx.png"],
+    "platforms": ["BBC iPlayer", "Amazon Prime Video", "Disney Plus", "BBC iPlayer"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "/5eZ872CghnHFLB1j8grszbrx0dx.png", "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png"],
     "director": "Debbie Isitt",
     "cast": {
       "David Tennant": {
@@ -23757,8 +23757,8 @@
     "genres": ["Comedy", "Family"],
     "imdb_score": "3.6/10",
     "rt_score": "15%",
-    "platforms": ["BBC iPlayer", "Amazon Prime Video", "Disney Plus"],
-    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "/5eZ872CghnHFLB1j8grszbrx0dx.png"],
+    "platforms": ["BBC iPlayer", "Amazon Prime Video", "Disney Plus", "BBC iPlayer"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "/5eZ872CghnHFLB1j8grszbrx0dx.png", "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png"],
     "director": "Debbie Isitt",
     "cast": {
       "Martin Clunes": {
@@ -23853,8 +23853,8 @@
     "genres": ["Family", "Comedy"],
     "imdb_score": "4.2/10",
     "rt_score": "0%",
-    "platforms": ["BBC iPlayer", "Amazon Prime Video", "Plex"],
-    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
+    "platforms": ["BBC iPlayer", "Amazon Prime Video", "BBC iPlayer", "Plex"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Debbie Isitt",
     "cast": {
       "Daniel Boys": {
@@ -26198,8 +26198,8 @@
     "genres": ["Family", "Fantasy", "Drama", "Comedy", "Romance"],
     "imdb_score": "5.8/10",
     "rt_score": "61%",
-    "platforms": ["BBC iPlayer", "Disney Plus"],
-    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/5eZ872CghnHFLB1j8grszbrx0dx.png"],
+    "platforms": ["BBC iPlayer", "Disney Plus", "BBC iPlayer"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/5eZ872CghnHFLB1j8grszbrx0dx.png", "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png"],
     "director": "Penny Marshall",
     "cast": {
       "Denzel Washington": {
@@ -27426,7 +27426,7 @@
     "plex": true,
     "watched": 2020,
     "added": 2020,
-    "poster_path": "https://image.tmdb.org/t/p/original/tZvGQF2623FD0MZgvOy18J5d7x5.jpg",
+    "poster_path": "https://image.tmdb.org/t/p/original/wFWq809B2N0K4hC3zxHQbQaxQgp.jpg",
     "title": "Santa Claus: The Movie",
     "released": "1985-10-29",
     "duration": 108,
@@ -27538,47 +27538,47 @@
       "Judith Morse": {
         "id": 2050545,
         "character": "Miss Abruzzi",
-        "profile_path": "https://image.tmdb.org/t/p/original/tZvGQF2623FD0MZgvOy18J5d7x5.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/wFWq809B2N0K4hC3zxHQbQaxQgp.jpg"
       },
       "Jerry Harte": {
         "id": 1270880,
         "character": "Senate Chairman",
-        "profile_path": "https://image.tmdb.org/t/p/original/tZvGQF2623FD0MZgvOy18J5d7x5.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/wFWq809B2N0K4hC3zxHQbQaxQgp.jpg"
       },
       "Paul Aspland": {
         "id": 1650785,
         "character": "Reporter",
-        "profile_path": "https://image.tmdb.org/t/p/original/tZvGQF2623FD0MZgvOy18J5d7x5.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/wFWq809B2N0K4hC3zxHQbQaxQgp.jpg"
       },
       "Sally Cranfield": {
         "id": 2050546,
         "character": "Reporter",
-        "profile_path": "https://image.tmdb.org/t/p/original/tZvGQF2623FD0MZgvOy18J5d7x5.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/wFWq809B2N0K4hC3zxHQbQaxQgp.jpg"
       },
       "Michael Drew": {
         "id": 2050547,
         "character": "Reporter",
-        "profile_path": "https://image.tmdb.org/t/p/original/tZvGQF2623FD0MZgvOy18J5d7x5.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/wFWq809B2N0K4hC3zxHQbQaxQgp.jpg"
       },
       "Walter Goodman": {
         "id": 2050548,
         "character": "Street Corner Santa",
-        "profile_path": "https://image.tmdb.org/t/p/original/tZvGQF2623FD0MZgvOy18J5d7x5.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/wFWq809B2N0K4hC3zxHQbQaxQgp.jpg"
       },
       "John Cassady": {
         "id": 176093,
         "character": "Wino",
-        "profile_path": "https://image.tmdb.org/t/p/original/tZvGQF2623FD0MZgvOy18J5d7x5.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/wFWq809B2N0K4hC3zxHQbQaxQgp.jpg"
       },
       "Ronald Fernee": {
         "id": 2050549,
         "character": "Policeman",
-        "profile_path": "https://image.tmdb.org/t/p/original/tZvGQF2623FD0MZgvOy18J5d7x5.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/wFWq809B2N0K4hC3zxHQbQaxQgp.jpg"
       },
       "Michael A. Ross": {
         "id": 1769508,
         "character": "Policeman",
-        "profile_path": "https://image.tmdb.org/t/p/original/tZvGQF2623FD0MZgvOy18J5d7x5.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/wFWq809B2N0K4hC3zxHQbQaxQgp.jpg"
       },
       "Morgan Deare": {
         "id": 1591754,
@@ -27588,7 +27588,7 @@
       "Roy Evans": {
         "id": 159057,
         "character": "Village Leader (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/original/tZvGQF2623FD0MZgvOy18J5d7x5.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/wFWq809B2N0K4hC3zxHQbQaxQgp.jpg"
       },
       "Caroline John": {
         "id": 79931,
@@ -33185,8 +33185,8 @@
     "imdb_score": "7.6/10",
     "rt_score": "75%",
     "meta_score": "56/100",
-    "platforms": ["BBC iPlayer", "Plex"],
-    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
+    "platforms": ["BBC iPlayer", "BBC iPlayer", "Plex"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Michael Curtiz",
     "cast": {
       "Bing Crosby": {
