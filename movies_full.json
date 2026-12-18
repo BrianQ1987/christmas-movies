@@ -1335,7 +1335,7 @@
       "Janet Dey": {
         "id": 2158703,
         "character": "Bar Patron (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/original/rfClLIyeHqpMofmrPY8DaLe4z9x.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/qyRyrRzCCxW7Q9F9aVpWJSeSZv0.jpg"
       },
       "Cloris Leachman": {
         "id": 9599,
@@ -1359,7 +1359,7 @@
     "released": "1958-12-25",
     "duration": 106,
     "imdb_id": "tt0051406",
-    "vote_average": "6.5",
+    "vote_average": "6.6",
     "overview": "Gillian Holroyd, a modern-day witch, becomes smitten with her handsome upstairs neighbor, Shep Henderson. Using her magical powers, she casts a love spell on him, only to face unexpected complications when genuine feelings emerge, threatening her supernatural abilities.",
     "genres": ["Comedy", "Fantasy", "Romance"],
     "imdb_score": "6.8/10",
@@ -9895,6 +9895,11 @@
         "character": "The Grinch (voice)",
         "profile_path": "https://image.tmdb.org/t/p/original/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg"
       },
+      "Cameron Seely": {
+        "id": 1952744,
+        "character": "Cindy-Lou Who (voice)",
+        "profile_path": "https://image.tmdb.org/t/p/original/btT8UCFUlhDR1NE4bFc2kj9gYWF.jpg"
+      },
       "Rashida Jones": {
         "id": 80591,
         "character": "Donna Who (voice)",
@@ -9905,10 +9910,10 @@
         "character": "Bricklebaum (voice)",
         "profile_path": "https://image.tmdb.org/t/p/original/vHPhDGc1om91TzoIQ4zMscpNmxF.jpg"
       },
-      "Cameron Seely": {
-        "id": 1952744,
-        "character": "Cindy-Lou Who (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/btT8UCFUlhDR1NE4bFc2kj9gYWF.jpg"
+      "Sam Lavagnino": {
+        "id": 1328978,
+        "character": "Ozzy (voice)",
+        "profile_path": "https://image.tmdb.org/t/p/original/tfzwa6S8h8GYeNts1x5wQz66eTs.jpg"
       },
       "Angela Lansbury": {
         "id": 14730,
@@ -9924,11 +9929,6 @@
         "id": 1379104,
         "character": "Axl (voice)",
         "profile_path": "https://image.tmdb.org/t/p/original/lmys7pUzYvdX1IsHRpr9OjH1U5A.jpg"
-      },
-      "Sam Lavagnino": {
-        "id": 1328978,
-        "character": "Ozzy (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/tfzwa6S8h8GYeNts1x5wQz66eTs.jpg"
       },
       "Scarlett Estevez": {
         "id": 1512021,
@@ -13637,7 +13637,7 @@
       "Charles Croughwell": {
         "id": 9654,
         "character": "Balloon Who",
-        "profile_path": "https://image.tmdb.org/t/p/original/b07qb8NrxvKqO62oz0VQA8iYsK4.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/8Cb5eOuidzi2l3oBA093WazikHR.jpg"
       },
       "Frank Welker": {
         "id": 15831,
@@ -13761,7 +13761,7 @@
     "released": "2026-12-02",
     "duration": 107,
     "imdb_id": "tt34691287",
-    "vote_average": "6.2",
+    "vote_average": "6.1",
     "overview": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
     "genres": ["Romance", "Comedy", "Fantasy"],
     "platforms": "Netflix",
@@ -14137,7 +14137,7 @@
       "Liza Minnelli": {
         "id": 66776,
         "character": "Veronica and Andrew's Daughter (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/original/1oGwXBirjCwPOfi2Qib9ZLFCTM4.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/9t7BfVwIY51fj3gjqCKrQXhMU4Q.jpg"
       },
       "Howard M. Mitchell": {
         "id": 1005425,
@@ -17782,7 +17782,7 @@
     "released": "1949-03-10",
     "duration": 121,
     "imdb_id": "tt0041594",
-    "vote_average": "7.3",
+    "vote_average": "7.4",
     "overview": "Four sisters come of age in America in the aftermath of the Civil War.",
     "genres": ["Romance", "Drama", "Family"],
     "imdb_score": "7.2/10",
@@ -18320,7 +18320,7 @@
     "released": "2019-12-25",
     "duration": 135,
     "imdb_id": "tt3281548",
-    "vote_average": "7.9",
+    "vote_average": "7.8",
     "overview": "Four sisters come of age in America in the aftermath of the Civil War.",
     "genres": ["Drama", "Romance"],
     "imdb_score": "7.7/10",
@@ -18373,7 +18373,7 @@
       "James Norton": {
         "id": 1205278,
         "character": "John Brooke",
-        "profile_path": "https://image.tmdb.org/t/p/original/nOaet6NfoZGOtTRODlZLuaIM6kU.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/4E4aDcAzBfm3XElnieSDsWEwApx.jpg"
       },
       "Louis Garrel": {
         "id": 16269,
@@ -20369,7 +20369,7 @@
     "rt_score": "50%",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Bill Speers", "Toby Shelton", "Bradley Raymond", "Jun Falkenstein", "Alex Mann", "Toby Shelton"],
+    "director": ["Bill Speers", "Toby Shelton", "Jun Falkenstein", "Alex Mann", "Bradley Raymond", "Toby Shelton"],
     "cast": {
       "Kelsey Grammer": {
         "id": 7090,
@@ -33373,7 +33373,7 @@
     "rt_score": "90%",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
-    "director": ["Arthur Rankin Jr.", "Jules Bass"],
+    "director": ["Jules Bass", "Arthur Rankin Jr."],
     "cast": {
       "Shirley Booth": {
         "id": 113284,
