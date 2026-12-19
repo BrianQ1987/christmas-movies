@@ -271,7 +271,7 @@
     "released": "2022-09-08",
     "duration": 99,
     "imdb_id": "tt14456350",
-    "vote_average": "7.5",
+    "vote_average": "7.4",
     "overview": "Two strangers believe in love but never seem to be able to find its true meaning. In a wild twist of events, fate puts each in the other's path on one stormy New Year's Eve.",
     "genres": ["Romance", "Comedy"],
     "imdb_score": "6.4/10",
@@ -2626,7 +2626,7 @@
       "Brooke Shields": {
         "id": 15110,
         "character": "Sophie",
-        "profile_path": "https://image.tmdb.org/t/p/original/tm2iLtt1NCQHStgePHAuu3v7dQZ.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/cNG7hZbVuMLwAu7zT9wUozw3YrI.jpg"
       },
       "Cary Elwes": {
         "id": 2130,
@@ -5273,7 +5273,7 @@
       "Timothée Chalamet": {
         "id": 1190668,
         "character": "Charlie Cooper",
-        "profile_path": "https://image.tmdb.org/t/p/original/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/qCAkCMPFFi54o2wJLR4VSFebsuI.jpg"
       },
       "Blake Baumgartner": {
         "id": 1931911,
@@ -6572,7 +6572,7 @@
       "Betty Carvalho": {
         "id": 161408,
         "character": "Paulina",
-        "profile_path": "https://image.tmdb.org/t/p/original/oBGi5ZQE9fsfkyBvGbYNXHlFUFd.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg"
       },
       "Kip Waldo": {
         "id": 1116526,
@@ -8534,7 +8534,7 @@
       "Keith Kupferer": {
         "id": 1313093,
         "character": "Salvation Army Santa",
-        "profile_path": "https://image.tmdb.org/t/p/original/8iYC1mkinpTGXF39FiKRYLlkwtQ.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/opdMkJNp1NGkHIyCAikMuH6LfVl.jpg"
       },
       "Craig J. Harris": {
         "id": 1071645,
@@ -9583,7 +9583,7 @@
     "released": "1984-06-08",
     "duration": 106,
     "imdb_id": "tt0087363",
-    "vote_average": "7.1",
+    "vote_average": "7.2",
     "overview": "A struggling inventor gifts his son a mysterious creature for Christmas, warning him to follow three strict care rules. Once those rules are broken, the adorable pet spawns a horde of mischievous, reptilian monsters that tear apart their quiet town on Christmas Eve.",
     "genres": ["Fantasy", "Horror", "Comedy"],
     "imdb_score": "7.3/10",
@@ -18358,7 +18358,7 @@
       "Timothée Chalamet": {
         "id": 1190668,
         "character": "Laurie",
-        "profile_path": "https://image.tmdb.org/t/p/original/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/qCAkCMPFFi54o2wJLR4VSFebsuI.jpg"
       },
       "Tracy Letts": {
         "id": 72638,
@@ -19404,6 +19404,11 @@
         "character": "Chelsea Lin",
         "profile_path": "https://image.tmdb.org/t/p/original/mC2jcUUd8I9eyRm1liQiMA63Vvm.jpg"
       },
+      "Althea Kaye": {
+        "id": 3054658,
+        "character": "Grandma June Lyn",
+        "profile_path": "https://image.tmdb.org/t/p/original/issJnV3iSZCMxUHXJPnqC56d7PE.jpg"
+      },
       "Matty Finochio": {
         "id": 440439,
         "character": "Lee",
@@ -19473,11 +19478,6 @@
         "id": 1240662,
         "character": "Conan",
         "profile_path": "https://image.tmdb.org/t/p/original/rfGU59PgYlCGlIIJYCChyofJfqe.jpg"
-      },
-      "Althea Kaye": {
-        "id": 3054658,
-        "character": "Grandma June Lyn",
-        "profile_path": "https://image.tmdb.org/t/p/original/issJnV3iSZCMxUHXJPnqC56d7PE.jpg"
       },
       "Wonita Joy": {
         "id": 2526726,
@@ -20125,8 +20125,8 @@
     "imdb_score": "5.5/10",
     "rt_score": "32%",
     "meta_score": "40/100",
-    "platforms": ["BBC iPlayer", "Amazon Prime Video"],
-    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"],
+    "platforms": ["BBC iPlayer", "Amazon Prime Video", "BBC iPlayer"],
+    "logo_paths": ["/vi6XJCpJ9GpAPD3rDSRzMC812Z.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "/vi6XJCpJ9GpAPD3rDSRzMC812Z.png"],
     "director": "Jessica Swale",
     "cast": {
       "Zooey Deschanel": {
@@ -20369,7 +20369,7 @@
     "rt_score": "50%",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Alex Mann", "Toby Shelton", "Jun Falkenstein", "Bradley Raymond", "Bill Speers", "Toby Shelton"],
+    "director": ["Bill Speers", "Toby Shelton", "Jun Falkenstein", "Alex Mann", "Bradley Raymond", "Toby Shelton"],
     "cast": {
       "Kelsey Grammer": {
         "id": 7090,
@@ -24157,11 +24157,6 @@
         "character": "Party Attendee & Pro Athlete Girlfriend (uncredited)",
         "profile_path": "https://image.tmdb.org/t/p/original/vLkUxJs6EVv4NYoJyGK5XnhCioi.jpg"
       },
-      "Marija Skangale": {
-        "id": 1371014,
-        "character": "Snow Globe Dancer (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/original/8PaG5QxtlQQeaeRJ7r1tOMv14tm.jpg"
-      },
       "Bill Walters": {
         "id": 1290726,
         "character": "Christmas Bartender (uncredited)",
@@ -24920,7 +24915,7 @@
     "released": "2024-12-05",
     "duration": 50,
     "imdb_id": "tt33427273",
-    "vote_average": "6.9",
+    "vote_average": "6.8",
     "overview": "Pop icon Sabrina Carpenter jingles all the bells in her first-ever variety music special full of holiday hits, unexpected duets and comedic cameos.",
     "genres": ["Music", "Comedy"],
     "imdb_score": "6.4/10",
