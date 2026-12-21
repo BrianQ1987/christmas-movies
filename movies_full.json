@@ -3056,7 +3056,7 @@
       "Sunny Suljic": {
         "id": 1444880,
         "character": "Doug Pierce",
-        "profile_path": "https://image.tmdb.org/t/p/original/fxb9jNnldL1ctwigTaNEA6mpJRj.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/ls9JrQfu9FQvV70uIIin3Sksi5l.jpg"
       },
       "Kimberly Williams-Paisley": {
         "id": 70696,
@@ -9681,7 +9681,7 @@
       "Jonathan Banks": {
         "id": 783,
         "character": "Deputy Brent",
-        "profile_path": "https://image.tmdb.org/t/p/original/lIZZPQLEstz7DkETN4Q9fHp7jjV.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/bswk26L13PvY4iMTwUTAsepXCLv.jpg"
       },
       "Glynn Turman": {
         "id": 114674,
@@ -9905,10 +9905,10 @@
         "character": "Bricklebaum (voice)",
         "profile_path": "https://image.tmdb.org/t/p/original/vHPhDGc1om91TzoIQ4zMscpNmxF.jpg"
       },
-      "Sam Lavagnino": {
-        "id": 1328978,
-        "character": "Ozzy (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/tfzwa6S8h8GYeNts1x5wQz66eTs.jpg"
+      "Tristan O'Hare": {
+        "id": 2175113,
+        "character": "Groopert (voice)",
+        "profile_path": "https://image.tmdb.org/t/p/original/jyC9EWzQRpevwqBsgMFTrF7TbDB.jpg"
       },
       "Angela Lansbury": {
         "id": 14730,
@@ -9929,6 +9929,11 @@
         "id": 1512021,
         "character": "Izzy (voice)",
         "profile_path": "https://image.tmdb.org/t/p/original/eGZsZRPJ0aUBGaght37a3pQXEjs.jpg"
+      },
+      "Sam Lavagnino": {
+        "id": 1328978,
+        "character": "Ozzy (voice)",
+        "profile_path": "https://image.tmdb.org/t/p/original/tfzwa6S8h8GYeNts1x5wQz66eTs.jpg"
       },
       "Michael Beattie": {
         "id": 73476,
@@ -9974,11 +9979,6 @@
         "id": 2032819,
         "character": "Additional Voices (Voice)",
         "profile_path": "https://image.tmdb.org/t/p/original/pZVuPYnznhEQ8z5Lin9iOzwILET.jpg"
-      },
-      "Tristan O'Hare": {
-        "id": 2175113,
-        "character": "Groopert (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/jyC9EWzQRpevwqBsgMFTrF7TbDB.jpg"
       },
       "Doug Burch": {
         "id": 168874,
@@ -10144,7 +10144,7 @@
       "Bradley Cooper": {
         "id": 51329,
         "character": "Rocket (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/5Dhy50qOMOHfR1NZifKIfffjV9X.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/vRjKkbaH5ZARDnflEyVLY966J5I.jpg"
       },
       "Sean Gunn": {
         "id": 51663,
@@ -20364,7 +20364,7 @@
     "rt_score": "50%",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Alex Mann", "Toby Shelton", "Jun Falkenstein", "Bradley Raymond", "Bill Speers", "Toby Shelton"],
+    "director": ["Bill Speers", "Toby Shelton", "Jun Falkenstein", "Alex Mann", "Bradley Raymond", "Toby Shelton"],
     "cast": {
       "Kelsey Grammer": {
         "id": 7090,
@@ -21687,7 +21687,7 @@
       "Stockard Channing": {
         "id": 8893,
         "character": "Miss Adelaide",
-        "profile_path": "https://image.tmdb.org/t/p/original/fsk0HkOVKtdcbHfsc99bQvMJep3.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/pDQqG8rG9KwZAPRDm34PukYtkmH.jpg"
       },
       "Kevin Clash": {
         "id": 77156,
@@ -24736,7 +24736,7 @@
       "Angela Moore": {
         "id": 1449399,
         "character": "Shelter Worker",
-        "profile_path": "https://image.tmdb.org/t/p/original/cPlZik5dw5M5dpNNweSh48UQlEi.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/5IHo72PYmaG0W9B6zUs5wS9F6Jz.jpg"
       },
       "Viola Abley": {
         "id": 3176670,
@@ -25872,8 +25872,8 @@
     "imdb_score": "6.6/10",
     "rt_score": "55%",
     "meta_score": "61/100",
-    "platforms": ["Netflix", "Amazon Prime Video", "Plex"],
-    "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
+    "platforms": ["Netflix", "Amazon Prime Video", "ITVX", "Plex"],
+    "logo_paths": ["/rK1KljqmbvO9HQa1PBFLILWah72.png", "/gMZdpavHmxFNnLpMHwVxfqeux2g.png", "/nIViE3wOPV5Jyv45T7hetHyG6iS.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Robert Zemeckis",
     "cast": {
       "Tom Hanks": {
@@ -25909,7 +25909,7 @@
       "Josh Hutcherson": {
         "id": 27972,
         "character": "Hero Boy (motion capture)",
-        "profile_path": "https://image.tmdb.org/t/p/original/uSwSFPpVTmTc4GHq1nPGHYJ8axD.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/1ijWdbOzVHg1e0gulVBhfwSKDhZ.jpg"
       },
       "Daryl Sabara": {
         "id": 57675,
@@ -27426,8 +27426,8 @@
     "genres": ["Family", "Fantasy", "Adventure"],
     "imdb_score": "6.3/10",
     "rt_score": "22%",
-    "platforms": "Plex",
-    "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
+    "platforms": ["ITVX", "Plex"],
+    "logo_paths": ["/nIViE3wOPV5Jyv45T7hetHyG6iS.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Jeannot Szwarc",
     "cast": {
       "Dudley Moore": {
@@ -27714,12 +27714,12 @@
       },
       "Lindsay Lupien": {
         "id": 2441652,
-        "character": "Kid Two",
+        "character": "Kid #2",
         "profile_path": "https://image.tmdb.org/t/p/original/hvV2rI60qOYELT7tHHLpxtafnBZ.jpg"
       },
       "Alexandra Petrocci": {
         "id": 2441653,
-        "character": "Kid Three",
+        "character": "Kid #3",
         "profile_path": "https://image.tmdb.org/t/p/original/hvV2rI60qOYELT7tHHLpxtafnBZ.jpg"
       },
       "Jesse Collins": {
@@ -27779,12 +27779,12 @@
       },
       "Brett Moon": {
         "id": 2441657,
-        "character": "Elf One",
+        "character": "Elf #1",
         "profile_path": "https://image.tmdb.org/t/p/original/hvV2rI60qOYELT7tHHLpxtafnBZ.jpg"
       },
       "Ryan Moon": {
         "id": 2441658,
-        "character": "Elf Two",
+        "character": "Elf #2",
         "profile_path": "https://image.tmdb.org/t/p/original/hvV2rI60qOYELT7tHHLpxtafnBZ.jpg"
       },
       "Jack Newman": {
@@ -27799,17 +27799,17 @@
       },
       "Micha Jackson": {
         "id": 2747360,
-        "character": "Child One",
+        "character": "Child #1",
         "profile_path": "https://image.tmdb.org/t/p/original/hvV2rI60qOYELT7tHHLpxtafnBZ.jpg"
       },
       "Cody Jones": {
         "id": 59197,
-        "character": "Child Two",
+        "character": "Child #2",
         "profile_path": "https://image.tmdb.org/t/p/original/hvV2rI60qOYELT7tHHLpxtafnBZ.jpg"
       },
       "Kenny Vadas": {
         "id": 1239446,
-        "character": "E.L.F.S. Leader",
+        "character": "ELFS Leader",
         "profile_path": "https://image.tmdb.org/t/p/original/hvV2rI60qOYELT7tHHLpxtafnBZ.jpg"
       },
       "Brian Reilly": {
@@ -27844,17 +27844,17 @@
       },
       "Ivanka Kotalto": {
         "id": 2747364,
-        "character": "E.L.F.S. #2",
+        "character": "ELFS #2",
         "profile_path": "https://image.tmdb.org/t/p/original/hvV2rI60qOYELT7tHHLpxtafnBZ.jpg"
       },
       "Todd Davis": {
         "id": 2744852,
-        "character": "E.L.F.S. #3",
+        "character": "ELFS #3",
         "profile_path": "https://image.tmdb.org/t/p/original/hvV2rI60qOYELT7tHHLpxtafnBZ.jpg"
       },
       "Marc Pichette": {
         "id": 2747365,
-        "character": "E.L.F.S. #4",
+        "character": "ELFS #4",
         "profile_path": "https://image.tmdb.org/t/p/original/hvV2rI60qOYELT7tHHLpxtafnBZ.jpg"
       },
       "John Pasquin": {
@@ -27899,12 +27899,12 @@
       },
       "Frank Welker": {
         "id": 15831,
-        "character": "Reindeer Voices (voice)",
+        "character": "Reindeers (voice)",
         "profile_path": "https://image.tmdb.org/t/p/original/aC37aQtsfZZDZN5y3paDTLJJHCi.jpg"
       },
       "Kerrigan Mahan": {
         "id": 158322,
-        "character": "Reindeer Voices (voice)",
+        "character": "Reindeers (voice)",
         "profile_path": "https://image.tmdb.org/t/p/original/nms8sNmjLhEJtbbr5Ji1fPebudi.jpg"
       },
       "Bob Dermer": {
@@ -27949,19 +27949,9 @@
         "character": "Scott Calvin / Santa / Toy Santa",
         "profile_path": "https://image.tmdb.org/t/p/original/k8XPNHBO459FaqkqqM4tfX5GMKk.jpg"
       },
-      "Judge Reinhold": {
-        "id": 777,
-        "character": "Neil Miller",
-        "profile_path": "https://image.tmdb.org/t/p/original/6R0vCxzSx1CaDAM9y9ZgmejUdiL.jpg"
-      },
-      "Wendy Crewson": {
-        "id": 19957,
-        "character": "Laura Miller",
-        "profile_path": "https://image.tmdb.org/t/p/original/6hplkzK8KV5Cw8Z8SVKwlt3nU5I.jpg"
-      },
       "Elizabeth Mitchell": {
         "id": 31167,
-        "character": "Carol Newman",
+        "character": "Carol",
         "profile_path": "https://image.tmdb.org/t/p/original/tpagVmiCbOQ8CPiRxF5MuZGfZGV.jpg"
       },
       "David Krumholtz": {
@@ -27973,6 +27963,16 @@
         "id": 27564,
         "character": "Charlie Calvin",
         "profile_path": "https://image.tmdb.org/t/p/original/huFLxPMJIPpOFDzdQR7JeQ4Nnr.jpg"
+      },
+      "Judge Reinhold": {
+        "id": 777,
+        "character": "Neil Miller",
+        "profile_path": "https://image.tmdb.org/t/p/original/6R0vCxzSx1CaDAM9y9ZgmejUdiL.jpg"
+      },
+      "Wendy Crewson": {
+        "id": 19957,
+        "character": "Laura Miller",
+        "profile_path": "https://image.tmdb.org/t/p/original/6hplkzK8KV5Cw8Z8SVKwlt3nU5I.jpg"
       },
       "Spencer Breslin": {
         "id": 35654,
@@ -28209,19 +28209,14 @@
         "character": "Elf (uncredited)",
         "profile_path": "https://image.tmdb.org/t/p/original/ebgWjIvYjFRlWD8OR4zzKy4HbtZ.jpg"
       },
-      "Anysha Berthot": {
-        "id": 1414751,
-        "character": "Molly Elf (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/original/2EAMkz0z1pbr9weOY1Y7buy2AxV.jpg"
-      },
       "Vinicius Zorin-Machado": {
         "id": 1221119,
         "character": "Restaurant Patron (uncredited)",
         "profile_path": "https://image.tmdb.org/t/p/original/tBNRr4wV9UgVxQKoeqztJimg9gN.jpg"
       },
-      "Frank Meschkuleit": {
-        "id": 1232230,
-        "character": "Additional Performances (puppeteer)",
+      "Anysha Berthot": {
+        "id": 1414751,
+        "character": "Molly Elf (uncredited)",
         "profile_path": "https://image.tmdb.org/t/p/original/2EAMkz0z1pbr9weOY1Y7buy2AxV.jpg"
       }
     }
@@ -28256,6 +28251,11 @@
         "character": "Mrs. Claus / Carol",
         "profile_path": "https://image.tmdb.org/t/p/original/tpagVmiCbOQ8CPiRxF5MuZGfZGV.jpg"
       },
+      "Eric Lloyd": {
+        "id": 27564,
+        "character": "Charlie",
+        "profile_path": "https://image.tmdb.org/t/p/original/huFLxPMJIPpOFDzdQR7JeQ4Nnr.jpg"
+      },
       "Judge Reinhold": {
         "id": 777,
         "character": "Neil Miller",
@@ -28265,16 +28265,6 @@
         "id": 19957,
         "character": "Laura Miller",
         "profile_path": "https://image.tmdb.org/t/p/original/6hplkzK8KV5Cw8Z8SVKwlt3nU5I.jpg"
-      },
-      "Ann-Margret": {
-        "id": 13567,
-        "character": "Sylvia Newman",
-        "profile_path": "https://image.tmdb.org/t/p/original/z20lA2EyYbLcZn5GV1deMQDUCEc.jpg"
-      },
-      "Eric Lloyd": {
-        "id": 27564,
-        "character": "Charlie",
-        "profile_path": "https://image.tmdb.org/t/p/original/huFLxPMJIPpOFDzdQR7JeQ4Nnr.jpg"
       },
       "Spencer Breslin": {
         "id": 35654,
@@ -28286,15 +28276,20 @@
         "character": "Lucy Miller",
         "profile_path": "https://image.tmdb.org/t/p/original/rjwfUdZYb1P7y2DR8pekZ5tusHZ.jpg"
       },
-      "Alan Arkin": {
-        "id": 1903,
-        "character": "Bud Newman",
-        "profile_path": "https://image.tmdb.org/t/p/original/p4UB1MjbsdHEZCKCiEcvppHTTvd.jpg"
-      },
       "Martin Short": {
         "id": 519,
         "character": "Jack Frost",
         "profile_path": "https://image.tmdb.org/t/p/original/vWoZIOk7K8TSKu1IN90akswsWjZ.jpg"
+      },
+      "Ann-Margret": {
+        "id": 13567,
+        "character": "Sylvia Newman",
+        "profile_path": "https://image.tmdb.org/t/p/original/z20lA2EyYbLcZn5GV1deMQDUCEc.jpg"
+      },
+      "Alan Arkin": {
+        "id": 1903,
+        "character": "Bud Newman",
+        "profile_path": "https://image.tmdb.org/t/p/original/p4UB1MjbsdHEZCKCiEcvppHTTvd.jpg"
       },
       "Abigail Breslin": {
         "id": 17140,
@@ -33363,7 +33358,7 @@
     "rt_score": "90%",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
-    "director": ["Arthur Rankin Jr.", "Jules Bass"],
+    "director": ["Jules Bass", "Arthur Rankin Jr."],
     "cast": {
       "Shirley Booth": {
         "id": 113284,
