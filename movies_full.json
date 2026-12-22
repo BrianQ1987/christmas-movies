@@ -13756,7 +13756,7 @@
     "released": "2026-12-02",
     "duration": 107,
     "imdb_id": "tt34691287",
-    "vote_average": "6.1",
+    "vote_average": "6",
     "overview": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
     "genres": ["Romance", "Comedy", "Fantasy"],
     "platforms": "Netflix",
@@ -15880,7 +15880,7 @@
       "Trish Gates": {
         "id": 59688,
         "character": "Store Clerk (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/original/pxKv4n08bSIPT4gAOvRySuAIpaA.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/xPxPAVrhYOZn0NuHhWREJlER5Wk.jpg"
       },
       "Dan Griffin": {
         "id": 1753519,
@@ -20045,7 +20045,7 @@
       "Emily Hall": {
         "id": 2209427,
         "character": "Sienna Holden",
-        "profile_path": "https://image.tmdb.org/t/p/original/8ksIocdmnyV1M82SkrqoDpze3TO.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/fe4ehQNufF6uPbPCwdP4DoTiKBp.jpg"
       },
       "Bert Cardozo": {
         "id": 2664949,
@@ -20364,7 +20364,7 @@
     "rt_score": "50%",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Bill Speers", "Toby Shelton", "Jun Falkenstein", "Alex Mann", "Bradley Raymond", "Toby Shelton"],
+    "director": ["Alex Mann", "Toby Shelton", "Jun Falkenstein", "Bradley Raymond", "Bill Speers", "Toby Shelton"],
     "cast": {
       "Kelsey Grammer": {
         "id": 7090,
@@ -29059,7 +29059,7 @@
       "Jessie Buckley": {
         "id": 1498158,
         "character": "Isabel Fezziwig (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/uyi0mJEN3a8FzT5Tdpzy35ESACf.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/7iUfpW6pTAwK2dkL47Y2rrNTlRs.jpg"
       },
       "Johnny Flynn": {
         "id": 137108,
@@ -33358,7 +33358,7 @@
     "rt_score": "90%",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
-    "director": ["Jules Bass", "Arthur Rankin Jr."],
+    "director": ["Arthur Rankin Jr.", "Jules Bass"],
     "cast": {
       "Shirley Booth": {
         "id": 113284,
