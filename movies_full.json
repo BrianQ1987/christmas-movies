@@ -2786,7 +2786,7 @@
     "released": "2018-11-22",
     "duration": 104,
     "imdb_id": "tt2990140",
-    "vote_average": "7.2",
+    "vote_average": "7.1",
     "overview": "Siblings Kate and Teddy try to prove Santa Claus is real, but when they accidentally cause his sleigh to crash, they have to save Christmas.",
     "genres": ["Comedy", "Adventure", "Family", "Fantasy"],
     "imdb_score": "7.0/10",
@@ -5771,7 +5771,7 @@
     "released": "2018-12-24",
     "duration": 53,
     "imdb_id": "tt9217716",
-    "vote_average": "6.6",
+    "vote_average": "6.5",
     "overview": "To save his daughter's Christmas, Andrew goes on a road trip with Dev, his neighbour from hell, to buy an elusive Sparklehoof the Unicorn Princess.",
     "genres": ["Comedy", "TV Movie"],
     "imdb_score": "6.8/10",
@@ -7137,7 +7137,7 @@
       "Sean J. Dillingham": {
         "id": 105260,
         "character": "Ralph",
-        "profile_path": "https://image.tmdb.org/t/p/original/gpdZBNZJ8Q5cItXI7j7okC2kKsk.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/3HenJKbO4RtFSBBXwsRSjH0qKcf.jpg"
       },
       "Bus Riley": {
         "id": 1184606,
@@ -7299,7 +7299,7 @@
       "Rachel McAdams": {
         "id": 53714,
         "character": "Amy Stone",
-        "profile_path": "https://image.tmdb.org/t/p/original/2zyOjda95OfAAsJvuwTV0UaznPZ.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/2DPh6KoNg0p57vvGc6N468zr3ct.jpg"
       },
       "Craig T. Nelson": {
         "id": 8977,
@@ -13756,7 +13756,7 @@
     "released": "2026-12-02",
     "duration": 107,
     "imdb_id": "tt34691287",
-    "vote_average": "6",
+    "vote_average": "6.1",
     "overview": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
     "genres": ["Romance", "Comedy", "Fantasy"],
     "platforms": "Netflix",
@@ -21362,7 +21362,7 @@
       "Rosanna Scotto": {
         "id": 1686558,
         "character": "News Anchor",
-        "profile_path": "https://image.tmdb.org/t/p/original/jiDviqcQeGxwBiBg55b9VW93lqX.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/u9YGnDH3CwPAnxei8tKbmIW44uh.jpg"
       },
       "Michele Marsh": {
         "id": 161806,
@@ -26265,7 +26265,7 @@
       "Helmar Augustus Cooper": {
         "id": 172109,
         "character": "Johnson Keeley",
-        "profile_path": "https://image.tmdb.org/t/p/original/efKsgT9exH72BJbE4s68XzSoXUZ.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/z1mU4g9poAgoDQRNLcfNdj3iiMs.jpg"
       },
       "Jernard Burks": {
         "id": 55275,
@@ -27316,7 +27316,7 @@
       "Paul Power": {
         "id": 151891,
         "character": "Nightclub Patron (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/original/kPeGe9VApDwwWgUSRiUCch7Huj7.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/5XycMi4Ic0DjEAOz3M1anbYc1TZ.jpg"
       },
       "Rad Robinson": {
         "id": 584151,
@@ -32290,7 +32290,7 @@
     "released": "2008-05-21",
     "duration": 152,
     "imdb_id": "tt0993789",
-    "vote_average": "6.7",
+    "vote_average": "6.8",
     "overview": "When their regal matriarch falls ill, the troubled Vuillard family come together for a hesitant Christmastime reunion. Among them is rebellious ne'er-do-well Henri and the uptight Elizabeth. Together under the same roof for the first time in many years, their intricate, long denied resentments and yearnings emerge again.",
     "genres": ["Comedy", "Drama"],
     "imdb_score": "7.0/10",
@@ -33358,7 +33358,7 @@
     "rt_score": "90%",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
-    "director": ["Arthur Rankin Jr.", "Jules Bass"],
+    "director": ["Jules Bass", "Arthur Rankin Jr."],
     "cast": {
       "Shirley Booth": {
         "id": 113284,
