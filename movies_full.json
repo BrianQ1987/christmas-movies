@@ -2081,11 +2081,11 @@
     "poster_path": "https://image.tmdb.org/t/p/original/de7ca1V0CLkWnCySrZWgnwT2EiV.jpg",
     "title": "Black Christmas",
     "released": "2006-12-15",
-    "duration": 92,
+    "duration": 90,
     "imdb_id": "tt0454082",
     "vote_average": "5.2",
     "overview": "As the residents of sorority house Pi Kappa Sigma prepare for the festive season, a stranger begins a series of obscene phone calls with dubious intentions...",
-    "genres": "Horror",
+    "genres": ["Horror", "Thriller"],
     "imdb_score": "4.7/10",
     "meta_score": "22/100",
     "platforms": "Plex",
@@ -3225,7 +3225,7 @@
     "released": "2024-11-08",
     "duration": 107,
     "imdb_id": "tt25052668",
-    "vote_average": "5.2",
+    "vote_average": "5.3",
     "overview": "A family gathers on Christmas Eve for what could be the last holiday in their ancestral home. As the night wears on and tensions arise, one of the teenagers sneaks out with her friends to claim the wintry suburb for her own.",
     "genres": ["Drama", "Comedy"],
     "imdb_score": "5.5/10",
@@ -12683,7 +12683,7 @@
       },
       "Michael Hansen": {
         "id": 2021331,
-        "character": "Airport Driver",
+        "character": "Airport Van Driver",
         "profile_path": "https://image.tmdb.org/t/p/original/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg"
       },
       "Michael Goldfinger": {
@@ -12788,7 +12788,7 @@
       },
       "Donald Trump": {
         "id": 33663,
-        "character": "Donald Trump (uncredited)",
+        "character": "Donald Trump",
         "profile_path": "https://image.tmdb.org/t/p/original/oDmVFoqIzxOyZejGjy3J5QrUmjM.jpg"
       },
       "Frank Oz": {
@@ -13334,7 +13334,7 @@
     "released": "1966-12-18",
     "duration": 25,
     "imdb_id": "tt0060345",
-    "vote_average": "7.5",
+    "vote_average": "7.6",
     "overview": "Bitter and hateful, the Grinch is irritated at the thought of a nearby village having a happy time celebrating Christmas. Disguised as Santa Claus, with his dog made to look like a reindeer, he decides to raid the village to steal all the Christmas things.",
     "genres": ["Animation", "Family", "Comedy"],
     "imdb_score": "8.3/10",
@@ -20357,14 +20357,14 @@
     "released": "1999-10-31",
     "duration": 66,
     "imdb_id": "tt0238414",
-    "vote_average": "7.1",
+    "vote_average": "7.2",
     "overview": "Mickey, Minnie, and their famous friends Goofy, Donald, Daisy and Pluto gather together to reminisce about the love, magic and surprises in three wonder-filled stories of Christmas past.",
     "genres": ["Animation", "Family", "Comedy"],
     "imdb_score": "7.1/10",
     "rt_score": "50%",
     "platforms": "Disney Plus",
     "logo_paths": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-    "director": ["Alex Mann", "Toby Shelton", "Jun Falkenstein", "Bradley Raymond", "Bill Speers", "Toby Shelton"],
+    "director": ["Bill Speers", "Toby Shelton", "Bradley Raymond", "Jun Falkenstein", "Alex Mann", "Toby Shelton"],
     "cast": {
       "Kelsey Grammer": {
         "id": 7090,
@@ -26183,7 +26183,7 @@
     "released": "1996-12-13",
     "duration": 123,
     "imdb_id": "tt0117372",
-    "vote_average": "5.8",
+    "vote_average": "5.9",
     "overview": "Good-natured Reverend Henry Biggs finds that his marriage to choir mistress Julia is flagging, due to his constant absence caring for the deprived neighborhood they live in. On top of all this, his church is coming under threat from property developer Joe Hamilton. In desperation, Biggs prays to God for help – which arrives in the form of an angel named Dudley.",
     "genres": ["Family", "Fantasy", "Drama", "Comedy", "Romance"],
     "imdb_score": "5.8/10",
@@ -27362,12 +27362,12 @@
       "Billie Mae Richards": {
         "id": 105638,
         "character": "Rudolph (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/xjAElUhXuc7zFJPj3qUHjcySNsE.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/mnFyJ80WVBOBZf5qyHtBP4irmgM.jpg"
       },
       "Larry D. Mann": {
         "id": 144604,
         "character": "Yukon Cornelius (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/xjAElUhXuc7zFJPj3qUHjcySNsE.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/TIBQnmTwXetCxHUn8cYjnZgDrd.jpg"
       },
       "Paul Soles": {
         "id": 1215283,
@@ -27377,22 +27377,22 @@
       "Stan Francis": {
         "id": 144605,
         "character": "Santa Claus / King Moonracer (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/xjAElUhXuc7zFJPj3qUHjcySNsE.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/yC7JkW65PYaEQ7DDJi7vhZwiUn5.jpg"
       },
       "Alfie Scopp": {
         "id": 949253,
         "character": "Charlie-in-the-Box / Other Reindeer (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/xjAElUhXuc7zFJPj3qUHjcySNsE.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/y9EXbtXpY9MgkJOUz60JyZmDiGI.jpg"
       },
       "Janis Orenstein": {
         "id": 1126836,
         "character": "Clarice (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/xjAElUhXuc7zFJPj3qUHjcySNsE.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/jrMzIAZlKTcIMegppq5mtOolgGW.jpg"
       },
       "Paul Kligman": {
         "id": 1012146,
         "character": "Donner / Clarice's Father / Comet the Coach (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/xjAElUhXuc7zFJPj3qUHjcySNsE.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/5ca4ROVyr07iA9ZZIoz8jcQ7jYa.jpg"
       },
       "Carl Banas": {
         "id": 219027,
@@ -33358,7 +33358,7 @@
     "rt_score": "90%",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
-    "director": ["Jules Bass", "Arthur Rankin Jr."],
+    "director": ["Arthur Rankin Jr.", "Jules Bass"],
     "cast": {
       "Shirley Booth": {
         "id": 113284,
