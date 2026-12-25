@@ -7779,7 +7779,7 @@
     "released": "1982-12-17",
     "duration": 188,
     "imdb_id": "tt0083922",
-    "vote_average": "7.8",
+    "vote_average": "7.7",
     "overview": "As children in the loving Ekdahl family, Fanny and Alexander enjoy a happy life with their parents, who run a theater company. After their father dies unexpectedly, however, the siblings end up in a joyless home when their mother, Emilie, marries a stern bishop. The bleak situation gradually grows worse as the bishop becomes more controlling, but dedicated relatives make a valiant attempt to aid Emilie, Fanny and Alexander.",
     "genres": ["Fantasy", "Drama", "Mystery"],
     "imdb_score": "8.1/10",
@@ -12458,7 +12458,7 @@
       },
       "Rob Schneider": {
         "id": 60949,
-        "character": "Cedric",
+        "character": "Bellman",
         "profile_path": "https://image.tmdb.org/t/p/original/nGHHon86e0rxVV1GVMRuKheqf6L.jpg"
       },
       "Michael C. Maronna": {
@@ -13396,7 +13396,7 @@
       },
       "Jeffrey Tambor": {
         "id": 4175,
-        "character": "Mayor Augustus Maywho",
+        "character": "May Who",
         "profile_path": "https://image.tmdb.org/t/p/original/e4IkxsEo5O4oUWrIpXlEhWa6lqB.jpg"
       },
       "Christine Baranski": {
@@ -13428,11 +13428,6 @@
         "id": 13924,
         "character": "Clarnella",
         "profile_path": "https://image.tmdb.org/t/p/original/hX99KTTCFxB4a2rB1SpDbr8imrK.jpg"
-      },
-      "Bryce Dallas Howard": {
-        "id": 18997,
-        "character": "Surprised Who",
-        "profile_path": "https://image.tmdb.org/t/p/original/6yhDkPXythZavS6Wk57XQ2sg5AW.jpg"
       },
       "Lacey Kohl": {
         "id": 168415,
@@ -13628,6 +13623,11 @@
         "id": 1036563,
         "character": "Puppeteer",
         "profile_path": "https://image.tmdb.org/t/p/original/t0KK9MfZTgpLHYWDit18exJlhgW.jpg"
+      },
+      "Bryce Dallas Howard": {
+        "id": 18997,
+        "character": "Surprised Who",
+        "profile_path": "https://image.tmdb.org/t/p/original/6yhDkPXythZavS6Wk57XQ2sg5AW.jpg"
       },
       "Charles Croughwell": {
         "id": 9654,
@@ -23747,7 +23747,7 @@
     "released": "2014-11-14",
     "duration": 109,
     "imdb_id": "tt3558642",
-    "vote_average": "4.4",
+    "vote_average": "4.5",
     "overview": "This Christmas the pupils of St Bernadette's and their much-loved, madcap teacher Mr. Poppy are back for their biggest adventure yet involving fantastic flashmobs, excitable elves, Christmas carols and of course Archie the donkey! When their new teacher Mr. Shepherd loses his memory and forgets all about Christmas, as well as his fiancée Sophie and the whereabouts of the beloved Archie, it's up to the pupils of St Bernadette's to save the day. Led by the ever enthusiastic Mr Poppy, they embark on a Christmas journey like never before - but time is against them if they are to help Mr Shepherd get to New York in time for his magical yuletide wedding!",
     "genres": ["Comedy", "Family"],
     "imdb_score": "3.6/10",
@@ -24910,7 +24910,7 @@
     "released": "2024-12-05",
     "duration": 50,
     "imdb_id": "tt33427273",
-    "vote_average": "6.8",
+    "vote_average": "6.9",
     "overview": "Pop icon Sabrina Carpenter jingles all the bells in her first-ever variety music special full of holiday hits, unexpected duets and comedic cameos.",
     "genres": ["Music", "Comedy"],
     "imdb_score": "6.4/10",
@@ -27346,7 +27346,7 @@
     "duration": 52,
     "imdb_id": "tt0058536",
     "vote_average": "7.4",
-    "overview": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector.",
+    "overview": "Sam the Snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector.",
     "genres": ["Animation", "Family", "Adventure", "Fantasy", "TV Movie"],
     "imdb_score": "8.0/10",
     "rt_score": "95%",
@@ -33358,7 +33358,7 @@
     "rt_score": "90%",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
-    "director": ["Arthur Rankin Jr.", "Jules Bass"],
+    "director": ["Jules Bass", "Arthur Rankin Jr."],
     "cast": {
       "Shirley Booth": {
         "id": 113284,
