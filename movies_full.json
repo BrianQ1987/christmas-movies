@@ -1954,7 +1954,7 @@
       "James Edmond": {
         "id": 81056,
         "character": "Mr. Harrison",
-        "profile_path": "https://image.tmdb.org/t/p/original/ym0QcbrKNujzDyAU1IHGYUdRWub.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/cJi8dxSrqzYNhTAgU52aNaPrFK2.jpg"
       },
       "Doug McGrath": {
         "id": 62033,
@@ -5228,7 +5228,7 @@
       "Amanda Seyfried": {
         "id": 71070,
         "character": "Ruby",
-        "profile_path": "https://image.tmdb.org/t/p/original/gtBUIpZ3dvLpOMIVORxE6sHSyZj.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/gPNOoCM0Wk2qzUMAonnFY6hI80a.jpg"
       },
       "Alan Arkin": {
         "id": 1903,
@@ -15959,7 +15959,7 @@
     "released": "2025-11-25",
     "duration": 96,
     "imdb_id": "tt24852126",
-    "vote_average": "6",
+    "vote_average": "6.1",
     "overview": "Two down-on-their-luck hourly workers team up to rob a posh London department store on Christmas Eve. Will they steal each other's hearts along the way?",
     "genres": ["Romance", "Crime", "Comedy"],
     "imdb_score": "5.8/10",
@@ -21744,7 +21744,7 @@
     "poster_path": "https://image.tmdb.org/t/p/original/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
     "title": "The Muppet Christmas Carol",
     "released": "1992-12-11",
-    "duration": 89,
+    "duration": 86,
     "imdb_id": "tt0104940",
     "vote_average": "7.5",
     "overview": "The Muppets' rendition of Charles Dickens' classic tale puts a unique twist on that fateful Christmas Eve, when Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes --- and his heart --- to the true meaning of Christmas.",
@@ -22109,7 +22109,7 @@
     "imdb_score": "8.1/10",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
-    "director": ["Peter Harris", "Eric Till"],
+    "director": "Peter Harris",
     "cast": {
       "Jim Henson": {
         "id": 55983,
@@ -29830,7 +29830,7 @@
       "Lily-Rose Depp": {
         "id": 1459885,
         "character": "Sophie",
-        "profile_path": "https://image.tmdb.org/t/p/original/fulxfCO2UjDTVX3lhy4mup4wXqM.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/9aMdogNDAHEbbB8suqRTdTN5loF.jpg"
       },
       "Lucy Punch": {
         "id": 66446,
@@ -33358,7 +33358,7 @@
     "rt_score": "90%",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
-    "director": ["Arthur Rankin Jr.", "Jules Bass"],
+    "director": ["Jules Bass", "Arthur Rankin Jr."],
     "cast": {
       "Shirley Booth": {
         "id": 113284,
