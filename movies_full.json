@@ -726,7 +726,7 @@
       "Marli Siu": {
         "id": 2057222,
         "character": "Lisa",
-        "profile_path": "https://image.tmdb.org/t/p/original/pNi3TfnnJuDz25m93Nr2AKIYV4R.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/bfEiBX5hJtGP4WAtNxKLWCXGoqP.jpg"
       },
       "Sean Connor": {
         "id": 2325795,
@@ -2786,7 +2786,7 @@
     "released": "2018-11-22",
     "duration": 104,
     "imdb_id": "tt2990140",
-    "vote_average": "7.1",
+    "vote_average": "7.2",
     "overview": "Siblings Kate and Teddy try to prove Santa Claus is real, but when they accidentally cause his sleigh to crash, they have to save Christmas.",
     "genres": ["Comedy", "Adventure", "Family", "Fantasy"],
     "imdb_score": "7.0/10",
@@ -13761,7 +13761,7 @@
     "released": "2026-12-02",
     "duration": 107,
     "imdb_id": "tt34691287",
-    "vote_average": "6.1",
+    "vote_average": "6",
     "overview": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
     "genres": ["Romance", "Comedy", "Fantasy"],
     "platforms": "Netflix",
@@ -20369,7 +20369,7 @@
     "rt_score": "50%",
     "platforms": "Disney Plus",
     "logo_paths": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
-    "director": ["Bill Speers", "Toby Shelton", "Bradley Raymond", "Jun Falkenstein", "Alex Mann", "Toby Shelton"],
+    "director": ["Bill Speers", "Toby Shelton", "Jun Falkenstein", "Alex Mann", "Bradley Raymond", "Toby Shelton"],
     "cast": {
       "Kelsey Grammer": {
         "id": 7090,
