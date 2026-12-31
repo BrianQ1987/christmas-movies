@@ -414,7 +414,7 @@
       "Ethan Embry": {
         "id": 58019,
         "character": "Ethan O'Fallon",
-        "profile_path": "https://image.tmdb.org/t/p/original/feYnMlTejbHfkhD1akVVXKWG0u1.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/cOwVYxvB7uaZtS0kKtwJUvjKHOf.jpg"
       },
       "Kevin Nealon": {
         "id": 58478,
@@ -2387,8 +2387,8 @@
     "imdb_score": "7.3/10",
     "rt_score": "94%",
     "meta_score": "94/100",
-    "platforms": ["Channel 4", "Plex"],
-    "logo_paths": ["/tlAJajCYhC6vXXj7rpGAawVRoEc.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
+    "platforms": "Plex",
+    "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
     "director": "Todd Haynes",
     "cast": {
       "Cate Blanchett": {
@@ -9594,8 +9594,8 @@
     "imdb_score": "7.3/10",
     "rt_score": "87%",
     "meta_score": "70/100",
-    "platforms": "Plex",
-    "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
+    "platforms": ["Amazon Prime Video", "Plex"],
+    "logo_paths": ["/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Joe Dante",
     "cast": {
       "Zach Galligan": {
@@ -10149,7 +10149,7 @@
       "Bradley Cooper": {
         "id": 51329,
         "character": "Rocket (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/vRjKkbaH5ZARDnflEyVLY966J5I.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/5Dhy50qOMOHfR1NZifKIfffjV9X.jpg"
       },
       "Sean Gunn": {
         "id": 51663,
@@ -12886,7 +12886,7 @@
       "David Strathairn": {
         "id": 11064,
         "character": "Russell Terziak",
-        "profile_path": "https://image.tmdb.org/t/p/original/w5YM2cGefPnkoyIXCi2UrCQW53r.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/1X48GpdCIa6aNgrzxLOPurhGPVt.jpg"
       },
       "Amy Yasbeck": {
         "id": 1219,
@@ -17371,6 +17371,11 @@
         "id": 2195057,
         "character": "Geoff Mafia Boss (uncredited)",
         "profile_path": "https://image.tmdb.org/t/p/original/5Kab6UmuAfnynI0I4QXkfFIP6PY.jpg"
+      },
+      "John Heartstone": {
+        "id": 1375518,
+        "character": "Christmas Shopper (uncredited)",
+        "profile_path": "https://image.tmdb.org/t/p/original/5ei7MVhCGWhznauEinrFWMNQZeM.jpg"
       }
     }
   },
@@ -21170,8 +21175,8 @@
     "genres": ["Fantasy", "Drama", "Family"],
     "imdb_score": "6.7/10",
     "rt_score": "59%",
-    "platforms": ["Amazon Prime Video", "Disney Plus", "Channel 4", "Plex"],
-    "logo_paths": ["/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png", "/iLCmLLMD70OxdD9URgc9pHUpwV.png", "/tlAJajCYhC6vXXj7rpGAawVRoEc.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
+    "platforms": ["Amazon Prime Video", "Disney Plus", "Plex"],
+    "logo_paths": ["/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png", "/iLCmLLMD70OxdD9URgc9pHUpwV.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Les Mayfield",
     "cast": {
       "Richard Attenborough": {
@@ -21557,7 +21562,7 @@
       "Jon Stewart": {
         "id": 12219,
         "character": "Rollerblader",
-        "profile_path": "https://image.tmdb.org/t/p/original/vb3o1WmC21HYMPktM7hT2eV390J.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/qIpd21j2t6raSIJ7qyQHk6QF7u9.jpg"
       },
       "Garry Shandling": {
         "id": 52865,
@@ -22830,8 +22835,8 @@
     "genres": ["Comedy", "Family"],
     "imdb_score": "6.5/10",
     "rt_score": "54%",
-    "platforms": ["BBC iPlayer", "Netflix", "Disney Plus", "BBC iPlayer"],
-    "logo_paths": ["/s01ixaHuRH3Cga8QhlgGkPF8ZjZ.png", "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png", "/iLCmLLMD70OxdD9URgc9pHUpwV.png", "/s01ixaHuRH3Cga8QhlgGkPF8ZjZ.png"],
+    "platforms": ["BBC iPlayer", "Netflix", "Amazon Prime Video", "Disney Plus", "BBC iPlayer"],
+    "logo_paths": ["/s01ixaHuRH3Cga8QhlgGkPF8ZjZ.png", "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png", "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png", "/iLCmLLMD70OxdD9URgc9pHUpwV.png", "/s01ixaHuRH3Cga8QhlgGkPF8ZjZ.png"],
     "director": "Debbie Isitt",
     "cast": {
       "Martin Freeman": {
@@ -33363,7 +33368,7 @@
     "rt_score": "90%",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
-    "director": ["Arthur Rankin Jr.", "Jules Bass"],
+    "director": ["Jules Bass", "Arthur Rankin Jr."],
     "cast": {
       "Shirley Booth": {
         "id": 113284,
