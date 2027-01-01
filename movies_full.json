@@ -891,8 +891,6 @@
     "imdb_score": "7.1/10",
     "rt_score": "93%",
     "meta_score": "69/100",
-    "platforms": ["Amazon Prime Video", "Channel 4"],
-    "logo_paths": ["/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png", "/tlAJajCYhC6vXXj7rpGAawVRoEc.png"],
     "director": "Sarah Smith",
     "cast": {
       "James McAvoy": {
@@ -933,7 +931,7 @@
       "Laura Linney": {
         "id": 350,
         "character": "North Pole Computer (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/6I31xZxo9Hq6T0OhSwCUjHd8jkB.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/xiPxPwaqgHLSg0qbbibAeq9tFRM.jpg"
       },
       "Eva Longoria": {
         "id": 52605,
@@ -9751,7 +9749,7 @@
       "Frank Welker": {
         "id": 15831,
         "character": "Stripe / Mogwai / Gremlins (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/aC37aQtsfZZDZN5y3paDTLJJHCi.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/afw0enZOr7aOYVbAT1hTHMMw3wF.jpg"
       },
       "Howie Mandel": {
         "id": 77920,
@@ -9776,7 +9774,7 @@
       "Peter Cullen": {
         "id": 19540,
         "character": "Mogwai / Gremlins (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/9Snf4fBUkk5MrAjqtNtgZRJYJbj.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/bBm1pNlEG8JwJmp6f6zrVFMGiKo.jpg"
       },
       "Bob Bergen": {
         "id": 78317,
@@ -12080,8 +12078,8 @@
     "imdb_score": "7.8/10",
     "rt_score": "66%",
     "meta_score": "63/100",
-    "platforms": ["Disney Plus", "Channel 4"],
-    "logo_paths": ["/iLCmLLMD70OxdD9URgc9pHUpwV.png", "/tlAJajCYhC6vXXj7rpGAawVRoEc.png"],
+    "platforms": "Disney Plus",
+    "logo_paths": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
     "director": "Chris Columbus",
     "cast": {
       "Macaulay Culkin": {
@@ -12412,8 +12410,8 @@
     "imdb_score": "6.9/10",
     "rt_score": "35%",
     "meta_score": "46/100",
-    "platforms": ["Disney Plus", "Channel 4"],
-    "logo_paths": ["/iLCmLLMD70OxdD9URgc9pHUpwV.png", "/tlAJajCYhC6vXXj7rpGAawVRoEc.png"],
+    "platforms": "Disney Plus",
+    "logo_paths": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
     "director": "Chris Columbus",
     "cast": {
       "Macaulay Culkin": {
@@ -13385,8 +13383,8 @@
     "imdb_score": "6.4/10",
     "rt_score": "50%",
     "meta_score": "46/100",
-    "platforms": ["Netflix", "Amazon Prime Video", "Disney Plus", "Channel 4", "Plex"],
-    "logo_paths": ["/gkBLKY6aHLKHmlyUlZW21l6hW4X.png", "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png", "/iLCmLLMD70OxdD9URgc9pHUpwV.png", "/tlAJajCYhC6vXXj7rpGAawVRoEc.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
+    "platforms": ["Netflix", "Amazon Prime Video", "Disney Plus", "Plex"],
+    "logo_paths": ["/gkBLKY6aHLKHmlyUlZW21l6hW4X.png", "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png", "/iLCmLLMD70OxdD9URgc9pHUpwV.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Ron Howard",
     "cast": {
       "Jim Carrey": {
@@ -13642,7 +13640,7 @@
       "Frank Welker": {
         "id": 15831,
         "character": "Max the Dog (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/aC37aQtsfZZDZN5y3paDTLJJHCi.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/afw0enZOr7aOYVbAT1hTHMMw3wF.jpg"
       },
       "Anthony Hopkins": {
         "id": 4173,
@@ -14898,7 +14896,7 @@
   "It's a Wonderful Life": {
     "id": 1585,
     "plex": true,
-    "watched": [2020, 2021, 2022, 2023, 2024],
+    "watched": [2020, 2021, 2022, 2023, 2024, 2025],
     "added": 2020,
     "poster_path": "https://image.tmdb.org/t/p/original/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
     "title": "It's a Wonderful Life",
@@ -20374,7 +20372,7 @@
     "rt_score": "50%",
     "platforms": "Disney Plus",
     "logo_paths": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
-    "director": ["Alex Mann", "Toby Shelton", "Jun Falkenstein", "Bradley Raymond", "Bill Speers", "Toby Shelton"],
+    "director": ["Bill Speers", "Toby Shelton", "Jun Falkenstein", "Alex Mann", "Bradley Raymond", "Toby Shelton"],
     "cast": {
       "Kelsey Grammer": {
         "id": 7090,
@@ -20481,7 +20479,7 @@
   "Miracle on 34th Street (1947)": {
     "id": 11881,
     "plex": true,
-    "watched": [2020, 2021, 2022, 2023, 2024, 2025],
+    "watched": [2020, 2021, 2022, 2023, 2024, 2025, 2026],
     "added": 2020,
     "poster_path": "https://image.tmdb.org/t/p/original/vehuIm3y6BeMI7mYjxzaA1H8M0k.jpg",
     "title": "Miracle on 34th Street",
@@ -21749,7 +21747,7 @@
   "The Muppet Christmas Carol": {
     "id": 10437,
     "plex": false,
-    "watched": [2020, 2021, 2022, 2023, 2024, 2025],
+    "watched": [2020, 2021, 2022, 2023, 2024, 2025, 2026],
     "added": 2020,
     "poster_path": "https://image.tmdb.org/t/p/original/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
     "title": "The Muppet Christmas Carol",
@@ -26186,7 +26184,7 @@
   "The Preacher's Wife": {
     "id": 21539,
     "plex": false,
-    "watched": [2021, 2022],
+    "watched": [2021, 2022, 2026],
     "added": 2021,
     "poster_path": "https://image.tmdb.org/t/p/original/z1mU4g9poAgoDQRNLcfNdj3iiMs.jpg",
     "title": "The Preacher's Wife",
@@ -33368,7 +33366,7 @@
     "rt_score": "90%",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
-    "director": ["Arthur Rankin Jr.", "Jules Bass"],
+    "director": ["Jules Bass", "Arthur Rankin Jr."],
     "cast": {
       "Shirley Booth": {
         "id": 113284,
