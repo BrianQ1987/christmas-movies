@@ -9592,8 +9592,8 @@
     "imdb_score": "7.3/10",
     "rt_score": "87%",
     "meta_score": "70/100",
-    "platforms": ["Amazon Prime Video", "Plex"],
-    "logo_paths": ["/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
+    "platforms": ["Netflix", "Amazon Prime Video", "Plex"],
+    "logo_paths": ["/gkBLKY6aHLKHmlyUlZW21l6hW4X.png", "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png", "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg"],
     "director": "Joe Dante",
     "cast": {
       "Zach Galligan": {
@@ -13332,7 +13332,7 @@
     "plex": true,
     "watched": [2020, 2021, 2022, 2024],
     "added": 2020,
-    "poster_path": "https://image.tmdb.org/t/p/original/7ir0iRuPK9OEuH569cp0nF5CJce.jpg",
+    "poster_path": "https://image.tmdb.org/t/p/original/8XhsakyfDtYuovP1K6Wr09QM5qF.jpg",
     "title": "How the Grinch Stole Christmas!",
     "released": "1966-12-18",
     "duration": 25,
@@ -20462,7 +20462,7 @@
       "Frank Welker": {
         "id": 15831,
         "character": "Turkey / Figaro (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/aC37aQtsfZZDZN5y3paDTLJJHCi.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/afw0enZOr7aOYVbAT1hTHMMw3wF.jpg"
       },
       "Mae Whitman": {
         "id": 52404,
@@ -22206,7 +22206,7 @@
     "released": "2008-12-17",
     "duration": 43,
     "imdb_id": "tt1292569",
-    "vote_average": "6",
+    "vote_average": "6.1",
     "overview": "When Gonzo forgets to mail three letters to Santa, he convinces Kermit and the gang to help him deliver the notes to the North Pole. Along the way, they discover that Christmas is the time to be with those you care about most, as they dash home to make a friends Christmas wish come true.",
     "genres": ["Family", "Comedy", "Adventure", "TV Movie"],
     "imdb_score": "6.3/10",
@@ -27908,7 +27908,7 @@
       "Frank Welker": {
         "id": 15831,
         "character": "Reindeers (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/aC37aQtsfZZDZN5y3paDTLJJHCi.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/afw0enZOr7aOYVbAT1hTHMMw3wF.jpg"
       },
       "Kerrigan Mahan": {
         "id": 158322,
@@ -33366,7 +33366,7 @@
     "rt_score": "90%",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
-    "director": ["Jules Bass", "Arthur Rankin Jr."],
+    "director": ["Arthur Rankin Jr.", "Jules Bass"],
     "cast": {
       "Shirley Booth": {
         "id": 113284,
