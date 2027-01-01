@@ -290,7 +290,7 @@
     "It's a Wonderful Life": {
         "id": 1585,
         "plex": true,
-        "watched": [2020, 2021, 2022, 2023, 2024],
+        "watched": [2020, 2021, 2022, 2023, 2024, 2025],
         "added": 2020
     },
     "Jingle All The Way": {
@@ -398,7 +398,7 @@
     "Miracle on 34th Street (1947)": {
         "id": 11881,
         "plex": true,
-        "watched": [2020, 2021, 2022, 2023, 2024, 2025],
+        "watched": [2020, 2021, 2022, 2023, 2024, 2025, 2026],
         "added": 2020
     },
     "The Miracle on 34th Street (1955)": {
@@ -590,7 +590,7 @@
     "The Muppet Christmas Carol": {
         "id": 10437,
         "plex": false,
-        "watched": [2020, 2021, 2022, 2023, 2024, 2025],
+        "watched": [2020, 2021, 2022, 2023, 2024, 2025, 2026],
         "added": 2020
     },
     "The Night Before": {
@@ -614,7 +614,7 @@
     "The Preacher's Wife": {
         "id": 21539,
         "plex": false,
-        "watched": [2021, 2022],
+        "watched": [2021, 2022, 2026],
         "added": 2021
     },
     "The Santa Clause": {
