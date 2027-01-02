@@ -1374,7 +1374,7 @@
       "Kim Novak": {
         "id": 5729,
         "character": "Gillian Holroyd",
-        "profile_path": "https://image.tmdb.org/t/p/original/wQYlkzNBJkvFAY3R0FQZfwLhTDx.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/xvIOwqOD1BXkpFZEwzkb6aamaEL.jpg"
       },
       "Jack Lemmon": {
         "id": 3151,
@@ -2947,7 +2947,7 @@
       "Kari Wahlgren": {
         "id": 116315,
         "character": "Jojo",
-        "profile_path": "https://image.tmdb.org/t/p/original/kc0BOnSdzCfq8w9qoNVEm5K12x1.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/9phhl0oubAKt8D50xLGAb81KPSb.jpg"
       },
       "Debi Derryberry": {
         "id": 73016,
@@ -3119,7 +3119,7 @@
       "Kari Wahlgren": {
         "id": 116315,
         "character": "Jojo (voice)",
-        "profile_path": "https://image.tmdb.org/t/p/original/kc0BOnSdzCfq8w9qoNVEm5K12x1.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/9phhl0oubAKt8D50xLGAb81KPSb.jpg"
       },
       "Camille Marty": {
         "id": 2636188,
@@ -7764,11 +7764,6 @@
         "id": 4189304,
         "character": "Six Chick (uncredited)",
         "profile_path": "https://image.tmdb.org/t/p/original/g8Gwitm4CtZBSYhLeSY4Z3Xwwcg.jpg"
-      },
-      "Emma Hernandez": {
-        "id": 6769426,
-        "character": "Student Jock (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/original/qW9AhIZ1wPAKWGYNoDXKhmIRtTq.jpg"
       }
     }
   },
@@ -11300,7 +11295,7 @@
       "Kate Winslet": {
         "id": 204,
         "character": "Iris",
-        "profile_path": "https://image.tmdb.org/t/p/original/cPRq7uH3PIFcHilP15BrMKunink.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/v0C8nLgbzzLffzo9uAY1UYoh6fu.jpg"
       },
       "Jude Law": {
         "id": 9642,
@@ -14135,7 +14130,7 @@
       "Liza Minnelli": {
         "id": 66776,
         "character": "Veronica and Andrew's Daughter (uncredited)",
-        "profile_path": "https://image.tmdb.org/t/p/original/9t7BfVwIY51fj3gjqCKrQXhMU4Q.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/tApJSDo5fWN85y8g69aO9j6L4FX.jpg"
       },
       "Howard M. Mitchell": {
         "id": 1005425,
@@ -18336,7 +18331,7 @@
       "Saoirse Ronan": {
         "id": 36592,
         "character": "Jo March",
-        "profile_path": "https://image.tmdb.org/t/p/original/w88uhQ5f8CXw9pQx5HtDrDpzQ4x.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/tufcMLkntL9iQTj7hZsILIt0vns.jpg"
       },
       "Emma Watson": {
         "id": 10990,
@@ -24422,7 +24417,7 @@
       "James Remar": {
         "id": 1736,
         "character": "Scott Turner",
-        "profile_path": "https://image.tmdb.org/t/p/original/56LwfMaMge2LmWYI46O6R2Wm0YX.jpg"
+        "profile_path": "https://image.tmdb.org/t/p/original/vPwYQ0L5D9xgHAbkeaTNwBjMbfN.jpg"
       },
       "Aaron Costa Ganis": {
         "id": 1467343,
@@ -32455,7 +32450,7 @@
     "released": "2015-12-04",
     "duration": 56,
     "imdb_id": "tt4537842",
-    "vote_average": "5.2",
+    "vote_average": "5.3",
     "overview": "Bill Murray worries no one will show up to his TV show due to a massive snowstorm in New York City. Through luck and perseverance, guests arrive at Gotham’s Carlyle Hotel to help him — dancing and singing in holiday spirit.",
     "genres": ["Comedy", "Music", "TV Movie"],
     "imdb_score": "5.5/10",
@@ -33366,7 +33361,7 @@
     "rt_score": "90%",
     "platforms": "Plex",
     "logo_paths": "https://image.tmdb.org/t/p/original/swMyOSh6p3ZOTr76yPV6EyQFTik.jpg",
-    "director": ["Arthur Rankin Jr.", "Jules Bass"],
+    "director": ["Jules Bass", "Arthur Rankin Jr."],
     "cast": {
       "Shirley Booth": {
         "id": 113284,
